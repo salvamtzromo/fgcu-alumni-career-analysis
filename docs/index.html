@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FGCU Letterwinners: Dashboards (demo)</title>
+<style>
+:root {
+  --fg: #1d1d1b; --muted: #67655f; --bg: #f5f4f0; --panel: #ffffff; --line: #e2dfd8; --accent: #2c6e9b;
+  --serif: Georgia, 'Times New Roman', serif;
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --fg: #ecebe6; --muted: #a8a59d; --bg: #1c1c1a; --panel: #262624; --line: #3a3936; --accent: #6fa8d6; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 var(--sans); }
+main { max-width: 860px; margin: 0 auto; padding: 40px 20px 48px; }
+h1 { font: 400 32px/1.2 var(--serif); margin: 0 0 8px; }
+.lede { font-size: 17px; margin: 0 0 6px; }
+.meta { color: var(--muted); font-size: 13px; margin: 0 0 28px; }
+.note { border: 1px dashed var(--line); border-radius: 8px; padding: 10px 14px; color: var(--muted); font-size: 13.5px; margin-bottom: 24px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin-bottom: 28px; }
+.card { display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px;
+  color: inherit; text-decoration: none; transition: border-color .15s; }
+.card:hover, .card:focus-visible { border-color: var(--accent); outline: none; }
+.card h2 { font: 400 21px/1.25 var(--serif); margin: 0 0 6px; }
+.card p { margin: 0 0 10px; color: var(--muted); }
+.card span { color: var(--accent); font-weight: 600; font-size: 14px; }
+h3 { font-size: 15px; margin: 0 0 8px; }
+ul { margin: 0 0 24px; padding-left: 20px; }
+li { margin-bottom: 4px; }
+a { color: var(--accent); }
+footer { border-top: 1px solid var(--line); padding-top: 14px; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>FGCU Letterwinners</h1>
+  <p class="lede">Where do former FGCU student-athletes end up, and can we still reach them?</p>
+  <p class="meta">Dashboards from a 15-sport alumni database I built for FGCU Athletics · Salvador Martinez</p>
+
+  <div class="note">These pages run on <b>synthetic data</b>: made-up people with the same structure and the same kinds of
+    messy values as the real file. The real records stay private.</div>
+
+  <div class="cards">
+    <a class="card" href="reach.html">
+      <h2>Alumni Reach</h2>
+      <p>How many former athletes we can contact, by sport and by era, and which data problems still need a look.</p>
+      <span>Open dashboard →</span>
+    </a>
+    <a class="card" href="careers.html">
+      <h2>Where Eagles Go</h2>
+      <p>What alumni do after FGCU, how many stayed in sports, and where they live now. Filter by sport.</p>
+      <span>Open dashboard →</span>
+    </a>
+  </div>
+
+  <h3>Behind the dashboards</h3>
+  <ul>
+    <li><a href="https://github.com/salvamtzromo/fgcu-alumni-career-analysis">Code and README on GitHub</a>: the Python pipeline, PostgreSQL queries and tests</li>
+    <li><a href="https://github.com/salvamtzromo/fgcu-alumni-career-analysis/blob/main/outputs/data_quality_report.md">Data quality report</a>: every check and every flagged row</li>
+    <li><a href="https://github.com/salvamtzromo/fgcu-alumni-career-analysis/blob/main/outputs/classification_report.md">Career classification report</a>: how the rules did against a reviewer</li>
+  </ul>
+
+  <footer>Built by Salvador Martinez · M.S. Data Analytics &amp; AI, Florida Gulf Coast University</footer>
+</main>
+</body>
+</html>

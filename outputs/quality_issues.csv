@@ -1,0 +1,185 @@
+check,sport,source_ref,name,detail,status
+possible_same_person,Women's soccer,WSOC:55,Kelli Harper,Kelli Harper / Keli Harper: Similar names on two sheets with the same student ID,resolved in person_overrides.csv
+possible_same_person,Women's cross country,WXC:32,Keli Harper,Kelli Harper / Keli Harper: Similar names on two sheets with the same student ID,resolved in person_overrides.csv
+same_name_different_people,Softball,SOFT:107,Kate Owens,"Same name on two sheets, but different student IDs",resolved in person_overrides.csv
+same_name_different_people,Women's tennis,WTEN:61,Kate Owens,"Same name on two sheets, but different student IDs",resolved in person_overrides.csv
+inactive_linkedin,Baseball,BASE:37,Parker Brooks,"Profile found, but it looks old or inactive",open
+shared_phone,Baseball,BASE:44,Brandon Castillo,Same phone number as another person,open
+placeholder_value,Baseball,BASE:60,Matt Dalton,hometown = 'Not on roster',open
+id_not_found,Baseball,BASE:64,Jalen Diaz,CHECK MANUALLY,open
+id_not_found,Baseball,BASE:77,Omar Evans,CHECK MANUALLY,open
+inactive_linkedin,Baseball,BASE:84,Wes Foster,"Profile found, but it looks old or inactive",open
+id_not_found,Baseball,BASE:87,Reid Garcia,CHECK MANUALLY,open
+inactive_linkedin,Baseball,BASE:90,Dylan Gibson,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Baseball,BASE:97,Hunter Grant,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Baseball,BASE:105,Connor Hale,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Baseball,BASE:112,Parker Hayes,"Profile found, but it looks old or inactive",open
+placeholder_value,Baseball,BASE:122,Chris Jansen,location = '?',open
+id_not_found,Baseball,BASE:128,Isaac Keller,NO MATCH,open
+letters_vs_seasons,Baseball,BASE:128,Isaac Keller,"4 letters, 3 seasons listed",open
+id_not_found,Baseball,BASE:136,Tommy Klein,NO MATCH,open
+inactive_linkedin,Baseball,BASE:151,Josh Marsh,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Baseball,BASE:165,Caleb Meyer,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Baseball,BASE:182,Miles Murphy,"Profile found, but it looks old or inactive",open
+placeholder_value,Baseball,BASE:186,Jordan Nash,hometown = 'Not on roster',open
+placeholder_value,Baseball,BASE:206,Nate Perez,location = '?',open
+inactive_linkedin,Baseball,BASE:229,Felipe Rojas,"Profile found, but it looks old or inactive",open
+placeholder_value,Baseball,BASE:236,Evan Sanders,hometown = 'Not on roster',open
+shared_phone,Baseball,BASE:237,Isaac Sanders,Same phone number as another person,open
+placeholder_value,Baseball,BASE:271,Josh Tate,hometown = 'Not on roster',open
+id_not_found,Baseball,BASE:276,Derek Torres,CHECK MANUALLY,open
+id_not_found,Baseball,BASE:288,Blake Walsh,NO MATCH,open
+inactive_linkedin,Baseball,BASE:288,Blake Walsh,"Profile found, but it looks old or inactive",open
+placeholder_value,Baseball,BASE:297,Alex Weber,hometown = 'Not on roster',open
+inactive_linkedin,Baseball,BASE:298,Cameron Weber,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Baseball,BASE:313,Josh Young,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Beach volleyball,BVB:5,Kendall Acosta,"Profile found, but it looks old or inactive",open
+placeholder_value,Beach volleyball,BVB:29,Gabby Harper,hometown = 'Not on roster',open
+inactive_linkedin,Beach volleyball,BVB:54,Sara Reed,"Profile found, but it looks old or inactive",open
+id_not_found,Men's basketball,MBB:2,Eli Abbott,NO MATCH,open
+placeholder_value,Men's basketball,MBB:7,Theo Acosta,hometown = 'Not on roster',open
+id_not_found,Men's basketball,MBB:17,Evan Carter,NO MATCH,open
+inactive_linkedin,Men's basketball,MBB:31,Caleb Duarte,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's basketball,MBB:33,Owen Ellis,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's basketball,MBB:34,Tommy Ellis,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's basketball,MBB:49,Cameron Hayes,"Profile found, but it looks old or inactive",open
+placeholder_value,Men's basketball,MBB:69,Seth Lambert,hometown = 'Not on roster',open
+inactive_linkedin,Men's basketball,MBB:83,Derek Molina,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's basketball,MBB:115,Eric Stone,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's basketball,MBB:118,Zach Torres,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's basketball,MBB:119,Caleb Tucker,"Profile found, but it looks old or inactive",open
+id_not_found,Men's basketball,MBB:130,Evan Ward,NO MATCH,open
+inactive_linkedin,Men's basketball,MBB:143,Miles Wolfe,"Profile found, but it looks old or inactive",open
+personal_email_in_school_column,Men's golf,MGOLF:5,Mateo Baker,Move it to the Email column,open
+id_not_found,Men's golf,MGOLF:12,Connor Chen,NO MATCH,open
+id_not_found,Men's golf,MGOLF:17,Mason Collins,CHECK MANUALLY,open
+shared_student_id,Men's golf,MGOLF:22,Jalen Fischer,Same student ID as another person,open
+school_email_in_personal_column,Men's golf,MGOLF:22,Jalen Fischer,@eagle.example.edu address; move it to School Email,open
+inactive_linkedin,Men's golf,MGOLF:37,David Jordan,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's golf,MGOLF:41,Gabe Kim,"Profile found, but it looks old or inactive",open
+id_not_found,Men's golf,MGOLF:47,Felipe Marsh,CHECK MANUALLY,open
+inactive_linkedin,Men's golf,MGOLF:49,Grant Martin,"Profile found, but it looks old or inactive",open
+id_not_found,Men's golf,MGOLF:68,Cameron Perez,NO MATCH,open
+two_phone_numbers,Men's golf,MGOLF:73,Ben Reyes,+1 440 555 0100 / (757) 555-0156,open
+inactive_linkedin,Men's golf,MGOLF:75,Cameron Sanders,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's golf,MGOLF:85,Adrian Torres,"Profile found, but it looks old or inactive",open
+id_not_found,Men's golf,MGOLF:94,Tyler Wolfe,CHECK MANUALLY,open
+inactive_linkedin,Men's soccer,MSOC:15,Ben Brooks,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's soccer,MSOC:17,Ryan Bryant,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's soccer,MSOC:19,Theo Caldwell,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's soccer,MSOC:31,Parker Collins,"Profile found, but it looks old or inactive",open
+id_not_found,Men's soccer,MSOC:40,David Evans,CHECK MANUALLY,open
+inactive_linkedin,Men's soccer,MSOC:68,Seth Hughes,"Profile found, but it looks old or inactive",open
+personal_email_in_school_column,Men's soccer,MSOC:76,Zach Jordan,Move it to the Email column,open
+inactive_linkedin,Men's soccer,MSOC:76,Zach Jordan,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's soccer,MSOC:82,Tyler Lambert,"Profile found, but it looks old or inactive",open
+id_not_found,Men's soccer,MSOC:84,Grant Larsen,NO MATCH,open
+placeholder_value,Men's soccer,MSOC:107,Chris Ortiz,location = '?',open
+id_not_found,Men's soccer,MSOC:115,Jordan Quinn,CHECK MANUALLY,open
+inactive_linkedin,Men's soccer,MSOC:122,Matt Reyes,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's soccer,MSOC:144,David Sullivan,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's soccer,MSOC:151,Eric Torres,"Profile found, but it looks old or inactive",open
+two_phone_numbers,Men's soccer,MSOC:154,David Vargas,314.555.0119 / (772) 555-0105,open
+personal_email_in_school_column,Men's soccer,MSOC:159,Ben Walsh,Move it to the Email column,open
+id_not_found,Men's soccer,MSOC:160,Cameron Walsh,CHECK MANUALLY,open
+inactive_linkedin,Men's soccer,MSOC:160,Cameron Walsh,"Profile found, but it looks old or inactive",open
+letters_vs_seasons,Men's soccer,MSOC:163,Logan Ward,"4 letters, 3 seasons listed",open
+inactive_linkedin,Men's soccer,MSOC:170,Jack West,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's soccer,MSOC:175,Reid Young,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's tennis,MTEN:9,Jose Brooks,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's tennis,MTEN:22,Brandon Dixon,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's tennis,MTEN:36,Dylan Grant,"Profile found, but it looks old or inactive",open
+shared_student_id,Men's tennis,MTEN:46,Alex Keller,Same student ID as another person,open
+id_not_found,Men's tennis,MTEN:75,David Rios,CHECK MANUALLY,open
+inactive_linkedin,Men's tennis,MTEN:78,Josh Santos,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's cross country,MXC:25,Cameron Gibson,"Profile found, but it looks old or inactive",open
+id_not_found,Men's cross country,MXC:27,Mason Gibson,CHECK MANUALLY,open
+id_not_found,Men's cross country,MXC:30,Dante Hansen,CHECK MANUALLY,open
+inactive_linkedin,Men's cross country,MXC:32,Caleb Harper,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Men's cross country,MXC:53,Logan Owens,"Profile found, but it looks old or inactive",open
+school_email_in_personal_column,Men's cross country,MXC:64,David Rojas,@eagle.example.edu address; move it to School Email,open
+inactive_linkedin,Men's cross country,MXC:66,Marcus Shaw,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Softball,SOFT:10,Lauren Alvarez,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Softball,SOFT:11,Megan Alvarez,"Profile found, but it looks old or inactive",open
+id_not_found,Softball,SOFT:13,Bailey Brandt,CHECK MANUALLY,open
+inactive_linkedin,Softball,SOFT:24,Carly Chen,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Softball,SOFT:59,Kayla Hansen,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Softball,SOFT:68,Morgan Jansen,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Softball,SOFT:69,Chloe Jensen,"Profile found, but it looks old or inactive",open
+id_not_found,Softball,SOFT:72,Camila Keller,CHECK MANUALLY,open
+inactive_linkedin,Softball,SOFT:78,Alexis Klein,"Profile found, but it looks old or inactive",open
+school_email_in_personal_column,Softball,SOFT:80,Emily Klein,@eagle.example.edu address; move it to School Email,open
+inactive_linkedin,Softball,SOFT:88,Bella Lowe,"Profile found, but it looks old or inactive",open
+placeholder_value,Softball,SOFT:93,Jenna Medina,location = '?',open
+id_not_found,Softball,SOFT:106,Alexis Owens,CHECK MANUALLY,open
+placeholder_value,Softball,SOFT:110,Kara Porter,hometown = 'Not on roster',open
+inactive_linkedin,Softball,SOFT:125,Kara Rivera,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Softball,SOFT:130,Leah Sanders,"Profile found, but it looks old or inactive",open
+placeholder_value,Softball,SOFT:144,Erin Stone,hometown = 'Not on roster',open
+inactive_linkedin,Softball,SOFT:161,Sofia Vega,"Profile found, but it looks old or inactive",open
+id_not_found,Softball,SOFT:164,Brianna Walsh,CHECK MANUALLY,open
+letters_vs_seasons,Softball,SOFT:164,Brianna Walsh,"4 letters, 3 seasons listed",open
+inactive_linkedin,Swimming & diving,SWIM:9,Claire Baker,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Swimming & diving,SWIM:17,Chloe Caldwell,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Swimming & diving,SWIM:18,Tessa Carter,"Profile found, but it looks old or inactive",open
+id_not_found,Swimming & diving,SWIM:22,Jade Coleman,CHECK MANUALLY,open
+inactive_linkedin,Swimming & diving,SWIM:31,Ana Diaz,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Swimming & diving,SWIM:47,Kara Gibson,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Swimming & diving,SWIM:58,Leah Hale,"Profile found, but it looks old or inactive",open
+id_not_found,Swimming & diving,SWIM:66,Emma Hughes,CHECK MANUALLY,open
+placeholder_value,Swimming & diving,SWIM:74,Megan Keller,hometown = 'Not on roster',open
+id_not_found,Swimming & diving,SWIM:80,Kara Klein,CHECK MANUALLY,open
+id_not_found,Swimming & diving,SWIM:103,Rachel Molina,NO MATCH,open
+inactive_linkedin,Swimming & diving,SWIM:122,Carly Reyes,"Profile found, but it looks old or inactive",open
+letters_vs_seasons,Swimming & diving,SWIM:122,Carly Reyes,"5 letters, 4 seasons listed",open
+inactive_linkedin,Swimming & diving,SWIM:125,Grace Rivera,"Profile found, but it looks old or inactive",open
+shared_student_id,Swimming & diving,SWIM:142,Tori Tate,Same student ID as another person,open
+inactive_linkedin,Swimming & diving,SWIM:151,Madison Vega,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Volleyball,VB:13,Morgan Caldwell,"Profile found, but it looks old or inactive",open
+placeholder_value,Volleyball,VB:39,Sydney Grant,hometown = 'Not on roster',open
+placeholder_value,Volleyball,VB:46,Gabby Harper,hometown = 'Not on roster',open
+inactive_linkedin,Volleyball,VB:69,Julia Owens,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Volleyball,VB:77,Sara Reed,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Volleyball,VB:86,Megan Shaw,"Profile found, but it looks old or inactive",open
+two_phone_numbers,Volleyball,VB:91,Hannah Soto,(612) 555-0164 / (414) 555-0193,open
+inactive_linkedin,Volleyball,VB:98,Ella West,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's basketball,WBB:12,Sydney Brooks,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's basketball,WBB:27,Alexis Duarte,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's basketball,WBB:32,Savannah Evans,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's basketball,WBB:35,Mia Flores,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's basketball,WBB:36,Leah Garcia,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's basketball,WBB:37,Tori Garcia,"Profile found, but it looks old or inactive",open
+placeholder_value,Women's basketball,WBB:41,Isabel Griffin,hometown = 'Not on roster',open
+personal_email_in_school_column,Women's basketball,WBB:87,Paige Reyes,Move it to the Email column,open
+id_not_found,Women's basketball,WBB:92,Reagan Sanders,CHECK MANUALLY,open
+inactive_linkedin,Women's basketball,WBB:97,Megan Shaw,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's basketball,WBB:131,Abby Young,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's golf,WGOLF:6,Savannah Carter,"Profile found, but it looks old or inactive",open
+letters_vs_seasons,Women's golf,WGOLF:8,Maya Duarte,"4 letters, 3 seasons listed",open
+id_not_found,Women's golf,WGOLF:14,Hailey Grant,CHECK MANUALLY,open
+shared_student_id,Women's golf,WGOLF:15,Jenna Hale,Same student ID as another person,open
+inactive_linkedin,Women's golf,WGOLF:23,Rachel Herrera,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's golf,WGOLF:26,Amanda Ibarra,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's golf,WGOLF:35,Ella Medina,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's golf,WGOLF:49,Taylor Santos,"Profile found, but it looks old or inactive",open
+id_not_found,Women's golf,WGOLF:50,Claire Silva,NO MATCH,open
+id_not_found,Women's golf,WGOLF:61,Emily Wolfe,CHECK MANUALLY,open
+inactive_linkedin,Women's soccer,WSOC:24,Jade Cruz,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's soccer,WSOC:43,Megan Garcia,"Profile found, but it looks old or inactive",open
+id_not_found,Women's soccer,WSOC:75,Brianna Molina,CHECK MANUALLY,open
+id_not_found,Women's soccer,WSOC:82,Gabby Perez,CHECK MANUALLY,open
+inactive_linkedin,Women's soccer,WSOC:98,Hannah Rios,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's soccer,WSOC:111,Sydney Sims,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's soccer,WSOC:132,Kate Wolfe,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's tennis,WTEN:19,Ashley Duarte,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's tennis,WTEN:28,Claire Hansen,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's tennis,WTEN:40,Lena Keller,"Profile found, but it looks old or inactive",open
+inactive_linkedin,Women's tennis,WTEN:44,Valentina Lopez,"Profile found, but it looks old or inactive",open
+placeholder_value,Women's tennis,WTEN:52,Brianna Moreno,hometown = 'Not on roster',open
+inactive_linkedin,Women's tennis,WTEN:76,Leah Soto,"Profile found, but it looks old or inactive",open
+placeholder_value,Women's tennis,WTEN:80,Madison Tucker,hometown = 'Not on roster',open
+letters_vs_seasons,Women's cross country,WXC:2,Morgan Abbott,"2 letters, 1 season listed",open
+placeholder_value,Women's cross country,WXC:67,Lena Shaw,hometown = 'Not on roster',open
+id_not_found,Women's cross country,WXC:77,Ella Weber,CHECK MANUALLY,open
+inactive_linkedin,Women's cross country,WXC:78,Emily Weber,"Profile found, but it looks old or inactive",open
+pasted_job,Softball,SOFT:107,Kate Owens,Consultant at Seabreeze Analytics,open

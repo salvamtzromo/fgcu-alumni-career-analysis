@@ -1,0 +1,4 @@
+pandas>=2.2
+pytest>=8.0
+# optional, only for `python -m pipeline.run --llm`
+# anthropic>=0.40

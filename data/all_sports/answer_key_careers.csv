@@ -1,0 +1,719 @@
+source_ref,job,group,owns_business,in_sports
+MSOC:4,Inside Sales at Crescent Foods,SAL,0,0
+MSOC:5,Athlete | Content Creator,PRO,0,1
+MSOC:9,Professional Soccer Player at Cedar Falls Sharks,PRO,0,1
+MSOC:12,Technical Recruiter @ Cypress Realty,HRR,0,0
+MSOC:13,Personal Trainer,COA,0,1
+MSOC:14,Mortgage Loan Officer,FIN,0,0
+MSOC:16,Professional Golfer,PRO,0,1
+MSOC:18,Professional Basketball Player,PRO,0,1
+MSOC:22,Logistics Account Executive at Sandpiper Media,SAL,0,0
+MSOC:25,Footballer at Ashford Mariners,PRO,0,1
+MSOC:33,EA to the CEO,BIZ,0,0
+MSOC:34,Territory Manager - Seabreeze Realty,SAL,0,0
+MSOC:36,Wealth Management Associate,FIN,0,0
+MSOC:37,Tennis Pro,COA,0,1
+MSOC:40,"Owner, Coastal Fitness Studio",COA,1,1
+MSOC:42,Performance Coach,COA,0,1
+MSOC:43,Paralegal,LAW,0,0
+MSOC:44,Inside Sales at Redwood Capital,SAL,0,0
+MSOC:45,Doctor of Chiropractic,HLT,0,0
+MSOC:48,Ops Manager at Meridian Software,BIZ,0,0
+MSOC:50,Logistics Coordinator,BIZ,0,0
+MSOC:52,Real Estate Agent,RE,0,0
+MSOC:62,Hotel Operations Supervisor at Seabreeze & Co,HOS,0,0
+MSOC:63,Chief Operating Officer,BIZ,0,0
+MSOC:65,Commercial Real Estate Associate at Palmetto Bank,RE,0,0
+MSOC:69,Medical Device Sales Rep at Willow & Co,SAL,0,0
+MSOC:70,Retail Sales Associate,HOS,0,0
+MSOC:71,Medical Device Sales Rep at Northwind Wealth,SAL,0,0
+MSOC:72,Data Scientist at Highland Bank,TEC,0,0
+MSOC:74,"Director of Operations, Seaside FC",SPB,0,1
+MSOC:75,Personal Trainer,COA,0,1
+MSOC:78,Pro Beach Volleyball Player,PRO,0,1
+MSOC:84,Footballer at Port Royal Hammerheads,PRO,0,1
+MSOC:85,Professional Golfer,PRO,0,1
+MSOC:88,Medical Device Sales Rep at Westbrook Builders,SAL,0,0
+MSOC:89,Insurance Agent,FIN,0,0
+MSOC:90,Footballer at Cedar Falls Mariners,PRO,0,1
+MSOC:96,Scout - Marlow Ospreys,SPB,0,1
+MSOC:97,Social Media Manager,MKT,0,0
+MSOC:99,Property Manager,RE,0,0
+MSOC:100,AE at Granton Ospreys,SPB,0,1
+MSOC:104,Real Estate Agent,RE,0,0
+MSOC:105,Professional Soccer Player at Northgate Pelicans,PRO,0,1
+MSOC:107,Real Estate Agent,RE,0,0
+MSOC:108,Construction PM,RE,0,0
+MSOC:114,Insurance Agent,FIN,0,0
+MSOC:116,Business Analyst at Northwind Wealth,BIZ,0,0
+MSOC:117,Mortgage Loan Officer,FIN,0,0
+MSOC:121,Commercial Real Estate Associate at Sunline & Co,RE,0,0
+MSOC:124,Medical Assistant at Coral Consulting,HLT,0,0
+MSOC:126,Credit Analyst at Pinecrest Insurance,FIN,0,0
+MSOC:127,Head Volleyball Coach at Marlow High School,COA,0,1
+MSOC:130,Civil Engineer,TEC,0,0
+MSOC:132,Doctor of Chiropractic,HLT,0,0
+MSOC:139,"Owner, Coastal Fitness Studio",COA,1,1
+MSOC:140,Founder & CEO of Keystone Partners,BIZ,1,0
+MSOC:142,Store Manager at Sandpiper Wealth,HOS,0,0
+MSOC:145,Staff Accountant,FIN,0,0
+MSOC:149,Sr. AE | Lighthouse Realty,SAL,0,0
+MSOC:154,Logistics Coordinator,BIZ,0,0
+MSOC:157,Footballer at Port Royal FC,PRO,0,1
+MSOC:161,Logistics AE at Coral Logistics,SAL,0,0
+MSOC:164,Doctor of Chiropractic,HLT,0,0
+MSOC:166,Business Analyst at Redwood Devices,BIZ,0,0
+MSOC:167,People Operations Coordinator,HRR,0,0
+MSOC:172,US Army Officer,LAW,0,0
+MSOC:176,Business Development Representative @ Redwood Consulting,SAL,0,0
+WSOC:5,Assistant Athletic Director,SPB,0,1
+WSOC:6,Professor at Northgate Middle School,EDU,0,0
+WSOC:7,Professional Basketball Player,PRO,0,1
+WSOC:12,Operations Manager at Bayside Capital,BIZ,0,0
+WSOC:15,EA to the CEO,BIZ,0,0
+WSOC:16,IT Support Specialist,TEC,0,0
+WSOC:21,Registered Nurse,HLT,0,0
+WSOC:23,"RN, BSN at Gulf Coast Health",HLT,0,0
+WSOC:27,Hotel Operations Supervisor at Keystone & Co,HOS,0,0
+WSOC:28,Retail Sales Associate,HOS,0,0
+WSOC:34,Recruiter at Falcon Consulting,HRR,0,0
+WSOC:41,"Owner, Harbor & Co",BIZ,1,0
+WSOC:42,Civil Engineer,TEC,0,0
+WSOC:46,Talent Acquisition Specialist,HRR,0,0
+WSOC:47,Probation Officer,LAW,0,0
+WSOC:51,Medical Student,GRD,0,0
+WSOC:60,Consultant at Silverleaf Hotels,BIZ,0,0
+WSOC:64,FGCU Student,STU,0,0
+WSOC:66,Footballer at Northgate Rays,PRO,0,1
+WSOC:67,Attorney at Northwind Health,LAW,0,0
+WSOC:68,Server,HOS,0,0
+WSOC:71,"Owner, Coastal Fitness Studio",COA,1,1
+WSOC:72,Territory Manager - Gulfview Bank,SAL,0,0
+WSOC:75,Data Scientist at Tidewater Insurance,TEC,0,0
+WSOC:77,Leasing Consultant,RE,0,0
+WSOC:78,Physician Assistant,HLT,0,0
+WSOC:86,Professional Basketball Player,PRO,0,1
+WSOC:90,Pro Beach Volleyball Player,PRO,0,1
+WSOC:94,High School Teacher,EDU,0,0
+WSOC:99,Pilates Instructor,COA,0,1
+WSOC:102,Insurance Agent,FIN,0,0
+WSOC:107,Graphic Designer,MKT,0,0
+WSOC:108,FGCU Student,STU,0,0
+WSOC:109,Performance Coach,COA,0,1
+WSOC:114,Mechanical Engineer,TEC,0,0
+WSOC:115,Supply Chain Analyst,BIZ,0,0
+WSOC:117,Store Manager at Silverleaf Builders,HOS,0,0
+WSOC:121,Inside Sales at Sunline Devices,SAL,0,0
+WSOC:122,Resident Physician,HLT,0,0
+WSOC:128,Fin. Advisor at Magnolia Consulting,FIN,0,0
+MXC:3,"Owner, Coastal Fitness Studio",COA,1,1
+MXC:4,Leasing Consultant,RE,0,0
+MXC:5,Commercial Real Estate Associate at Magnolia Insurance,RE,0,0
+MXC:8,Bartender,HOS,0,0
+MXC:11,Professional Basketball Player,PRO,0,1
+MXC:15,Data Scientist at Gulfview Devices,TEC,0,0
+MXC:18,MBA Candidate at Gulf Coast Middle School,GRD,0,0
+MXC:20,Financial Advisor at Silverleaf Capital,FIN,0,0
+MXC:21,Cybersecurity Analyst,TEC,0,0
+MXC:28,Construction Project Manager,RE,0,0
+MXC:29,Professional Baseball Player - Hollow Creek Stingrays,PRO,0,1
+MXC:31,Social Media Manager,MKT,0,0
+MXC:33,Probation Officer,LAW,0,0
+MXC:34,Footballer at Bay City United,PRO,0,1
+MXC:35,Recruiter at Silverleaf Capital,HRR,0,0
+MXC:37,"RN, BSN",HLT,0,0
+MXC:38,Founder & CEO of Summit Ventures,BIZ,1,0
+MXC:39,Real Estate Agent,RE,0,0
+MXC:40,Customer Success Manager at Highland Freight,SAL,0,0
+MXC:41,Audit Senior at Silverleaf Wealth,FIN,0,0
+MXC:42,Police Officer,LAW,0,0
+MXC:43,Logistics Account Executive at Cypress Media,SAL,0,0
+MXC:46,Civil Engineer,TEC,0,0
+MXC:57,Graphic Designer,MKT,0,0
+MXC:59,Territory Manager - Cypress Builders,SAL,0,0
+MXC:61,Audit Senior at Riverbend & Co,FIN,0,0
+MXC:62,Professional Soccer Player at Bay City Hammerheads,PRO,0,1
+MXC:63,PA Student,GRD,0,0
+MXC:64,Associate at Mangrove Media,FIN,0,0
+MXC:65,Account Executive at Bluewater Energy,SAL,0,0
+MXC:68,Attorney at Westbrook Analytics,LAW,0,0
+MXC:76,FGCU Student,STU,0,0
+MXC:78,Data Analyst,TEC,0,0
+MXC:83,Athletic Trainer at Lakeside Health,HLT,0,0
+MXC:84,CPA,FIN,0,0
+MXC:86,Flight Attendant,HOS,0,0
+WXC:3,SWE II at Highland Bank,TEC,0,0
+WXC:9,Territory Manager - Juniper Bank,SAL,0,0
+WXC:10,Occupational Therapist at Gulf Coast Health,HLT,0,0
+WXC:11,Talent Acquisition Specialist,HRR,0,0
+WXC:14,Youth Soccer Coach,COA,0,1
+WXC:19,Pro Beach Volleyball Player,PRO,0,1
+WXC:20,Digital Specialist,MKT,0,0
+WXC:39,Sales Representative,SAL,0,0
+WXC:41,Executive Assistant,BIZ,0,0
+WXC:43,Youth Soccer Coach,COA,0,1
+WXC:44,Server,HOS,0,0
+WXC:53,Communications Manager,MKT,0,0
+WXC:54,Tax Associate at Harbor Logistics,FIN,0,0
+WXC:60,Logistics Coordinator,BIZ,0,0
+WXC:64,High School Teacher,EDU,0,0
+WXC:67,Physician Assistant,HLT,0,0
+WXC:68,Civil Engineer,TEC,0,0
+WXC:69,Business Analyst at Pelican Builders,BIZ,0,0
+WXC:70,Customer Success Manager at Palmetto Capital,SAL,0,0
+WXC:73,Logistics Coordinator,BIZ,0,0
+WXC:80,Inside Sales at Coral Realty,SAL,0,0
+VB:3,"Director of Operations, Oakdale Mariners",SPB,0,1
+VB:4,Police Officer,LAW,0,0
+VB:8,Co-founder at Keystone Partners / Sales Consultant,BIZ,1,0
+VB:12,Communications Manager,MKT,0,0
+VB:15,Senior Financial Analyst - Sandpiper Consulting,FIN,0,0
+VB:16,Data Scientist at Cypress Media,TEC,0,0
+VB:17,Elementary School Teacher,EDU,0,0
+VB:18,Golf Professional at Clearwater Hotels,COA,0,1
+VB:22,Medical Device Sales Rep at Northwind Logistics,SAL,0,0
+VB:24,Head Volleyball Coach at Brookhaven Academy,COA,0,1
+VB:25,Videographer,MKT,0,0
+VB:26,Dental Assistant,HLT,0,0
+VB:28,Graphic Designer,MKT,0,0
+VB:29,Consultant at Meridian Analytics,BIZ,0,0
+VB:30,Digital Marketing Specialist,MKT,0,0
+VB:31,CSM at Harbor Health,SAL,0,0
+VB:32,Assistant Coach at Fairview Academy,COA,0,1
+VB:34,Tax Associate at Mangrove Media,FIN,0,0
+VB:38,Golf Professional at Westbrook Capital,COA,0,1
+VB:41,AE at Cypress Bank,SAL,0,0
+VB:42,Co-founder at Bluefin Holdings / Sales Consultant,BIZ,1,0
+VB:43,Consultant at Evergreen Energy,BIZ,0,0
+VB:45,PA Student,GRD,0,0
+VB:46,Marketing Coordinator at Bayside Devices,MKT,0,0
+VB:52,Brand Manager at Summit Logistics,MKT,0,0
+VB:54,Real Estate Agent | Assistant Coach,RE,0,1
+VB:57,Athlete | Content Creator,PRO,0,1
+VB:59,Audit Senior at Riverbend Devices,FIN,0,0
+VB:61,Probation Officer,LAW,0,0
+VB:64,Property Manager,RE,0,0
+VB:66,Resident Physician,HLT,0,0
+VB:68,Logistics Account Executive at Meridian Medical,SAL,0,0
+VB:71,"Founder, Seabreeze Media",MKT,1,0
+VB:72,Territory Manager at Northwind Logistics,SAL,0,0
+VB:80,JD Candidate,GRD,0,0
+VB:81,Co-founder at Keystone Partners / Sales Consultant,BIZ,1,0
+VB:83,Senior Financial Analyst - Gulfview Realty,FIN,0,0
+VB:91,Territory Manager - Gulfview Energy,SAL,0,0
+VB:92,Personal Trainer,COA,0,1
+VB:96,Account Executive at Evergreen Foods,SAL,0,0
+VB:100,Professional Baseball Player - Cedar Falls Rays,PRO,0,1
+MBB:6,Business Analyst at Oakridge Hotels,BIZ,0,0
+MBB:8,Territory Manager - Cypress Medical,SAL,0,0
+MBB:13,Professional Golfer,PRO,0,1
+MBB:14,Graduate Student at Fairview Middle School,GRD,0,0
+MBB:15,Regional Sales Manager,SAL,0,0
+MBB:16,Mortgage Loan Officer,FIN,0,0
+MBB:17,Logistics Account Executive at Riverbend Media,SAL,0,0
+MBB:20,FGCU Student,STU,0,0
+MBB:22,US Army Officer,LAW,0,0
+MBB:25,Sales Rep at Palm City FC,SPB,0,1
+MBB:27,SWE II at Oakridge Medical,TEC,0,0
+MBB:28,Retail Sales Associate,HOS,0,0
+MBB:29,Store Manager at Evergreen Media,HOS,0,0
+MBB:30,HR Generalist,HRR,0,0
+MBB:35,Performance Coach,COA,0,1
+MBB:36,Wealth Management Associate,FIN,0,0
+MBB:40,Sales Representative,SAL,0,0
+MBB:45,Professional Golfer,PRO,0,1
+MBB:47,General Manager,BIZ,0,0
+MBB:52,General Manager,BIZ,0,0
+MBB:53,Founder & CEO of Keystone Partners,BIZ,1,0
+MBB:55,Videographer,MKT,0,0
+MBB:57,AE at Lake City Pelicans,SPB,0,1
+MBB:63,Retail Sales Associate,HOS,0,0
+MBB:65,Analyst,BIZ,0,0
+MBB:67,Professional Soccer Player at Brookhaven Herons,PRO,0,1
+MBB:68,Probation Officer,LAW,0,0
+MBB:70,Staff Accountant,FIN,0,0
+MBB:72,Business Owner,BIZ,1,0
+MBB:73,Regional Sales Manager,SAL,0,0
+MBB:76,Senior Financial Analyst - Bayside Bank,FIN,0,0
+MBB:79,General Manager,BIZ,0,0
+MBB:86,Personal Trainer,COA,0,1
+MBB:90,Footballer at Palm City Sharks,PRO,0,1
+MBB:91,PA Student,GRD,0,0
+MBB:96,Personal Trainer,COA,0,1
+MBB:102,School Counselor,EDU,0,0
+MBB:103,Coordinator,BIZ,0,0
+MBB:104,Digital Marketing Specialist,MKT,0,0
+MBB:105,Office Manager at Lighthouse Bank,BIZ,0,0
+MBB:107,Strength and Conditioning Coach,COA,0,1
+MBB:111,Event Coordinator,HOS,0,0
+MBB:113,Retail Sales Associate,HOS,0,0
+MBB:117,Retail Sales Associate,HOS,0,0
+MBB:124,Professional Golfer,PRO,0,1
+MBB:127,Professional Basketball Player,PRO,0,1
+MBB:128,Office Manager at Bluewater Software,BIZ,0,0
+MBB:129,Coordinator,BIZ,0,0
+MBB:130,Construction PM,RE,0,0
+MBB:131,FGCU Student,STU,0,0
+MBB:133,Assistant Coach at Ashford High School,COA,0,1
+MBB:136,School Counselor,EDU,0,0
+MBB:137,Marketing Coordinator at Westbrook Wealth,MKT,0,0
+MBB:141,Marketing Coordinator at Riverbend Engineering Group,MKT,0,0
+MBB:144,Store Manager at Juniper Software,HOS,0,0
+WBB:2,General Manager,BIZ,0,0
+WBB:3,Account Executive at Cedar Falls Hammerheads,SPB,0,1
+WBB:8,Physician Assistant at Gulf Coast Health,HLT,0,0
+WBB:9,Hotel Operations Supervisor at Juniper Insurance,HOS,0,0
+WBB:15,Data Scientist at Cypress Media,TEC,0,0
+WBB:16,Personal Trainer at FGCU Athletics,COA,0,1
+WBB:19,Mortgage Loan Officer,FIN,0,0
+WBB:21,Construction Project Manager,RE,0,0
+WBB:24,Tennis Pro,COA,0,1
+WBB:25,Firefighter/EMT,LAW,0,0
+WBB:31,Footballer at Ashford Ospreys,PRO,0,1
+WBB:34,Construction PM,RE,0,0
+WBB:38,People Operations Coordinator,HRR,0,0
+WBB:42,Logistics Account Executive at Oakridge Bank,SAL,0,0
+WBB:45,Realtor at Lakeside Hotels,RE,0,0
+WBB:54,Consultant at Riverbend Wealth,BIZ,0,0
+WBB:59,Professional Basketball Player,PRO,0,1
+WBB:60,"Owner, Coastal Fitness Studio",COA,1,1
+WBB:61,Insurance Agent at Silverleaf Wealth,FIN,0,0
+WBB:62,Performance Coach,COA,0,1
+WBB:66,Firefighter/EMT,LAW,0,0
+WBB:71,"Founder, Seabreeze Media",MKT,1,0
+WBB:76,Ticket Sales Representative at Port Royal Sharks,SPB,0,1
+WBB:78,Regional Sales Manager,SAL,0,0
+WBB:80,Event Coordinator,HOS,0,0
+WBB:82,Civil Engineer,TEC,0,0
+WBB:85,Marketing Coordinator at Gulfview Freight,MKT,0,0
+WBB:86,Real Estate Agent,RE,0,0
+WBB:88,Pilates Instructor,COA,0,1
+WBB:93,Business Owner,BIZ,1,0
+WBB:94,"Policy Analyst, City of Fort Myers",LAW,0,0
+WBB:95,Store Manager at Coral Capital,HOS,0,0
+WBB:98,Digital Marketing Specialist,MKT,0,0
+WBB:99,Executive Assistant,BIZ,0,0
+WBB:100,"Owner, Atlas Group",BIZ,1,0
+WBB:101,Chief Operating Officer,BIZ,0,0
+WBB:102,Bartender,HOS,0,0
+WBB:103,School Counselor,EDU,0,0
+WBB:104,Tennis Pro,COA,0,1
+WBB:108,Chief Operating Officer,BIZ,0,0
+WBB:110,Inside Sales at Redwood Energy,SAL,0,0
+WBB:111,Performance Coach,COA,0,1
+WBB:112,Strength and Conditioning Coach,COA,0,1
+WBB:116,Probation Officer,LAW,0,0
+WBB:117,Head Volleyball Coach at Gulf Coast Academy,COA,0,1
+WBB:119,Business Analyst at Willow Capital,BIZ,0,0
+WBB:120,Sr. AE | Falcon Medical,SAL,0,0
+WBB:122,Personal Trainer,COA,0,1
+WBB:127,Construction PM,RE,0,0
+WBB:128,Customer Success Manager at Crescent Consulting,SAL,0,0
+WBB:129,Youth Soccer Coach,COA,0,1
+WBB:134,Senior Financial Analyst - Seabreeze Hotels,FIN,0,0
+SWIM:2,"Owner, Summit Ventures",BIZ,1,0
+SWIM:7,Medical Assistant at Magnolia Capital,HLT,0,0
+SWIM:10,Graphic Designer,MKT,0,0
+SWIM:13,Operations Manager at Northwind Medical,BIZ,0,0
+SWIM:16,Registered Nurse,HLT,0,0
+SWIM:21,Social Media Manager,MKT,0,0
+SWIM:24,Operations Manager at Meridian Energy,BIZ,0,0
+SWIM:30,Attorney at Horizon Capital,LAW,0,0
+SWIM:32,Performance Coach,COA,0,1
+SWIM:34,Athletic Trainer at Lakeside Hotels,HLT,0,0
+SWIM:39,Footballer at Hollow Creek Pelicans,PRO,0,1
+SWIM:40,Co-founder at Bluefin Holdings / Sales Consultant,BIZ,1,0
+SWIM:41,Sales Representative,SAL,0,0
+SWIM:42,Videographer,MKT,0,0
+SWIM:43,Attorney at Evergreen Freight,LAW,0,0
+SWIM:44,Professional Golfer,PRO,0,1
+SWIM:49,Founder & CEO of Summit Ventures,BIZ,1,0
+SWIM:50,FGCU Student,STU,0,0
+SWIM:52,Founder & CEO of Bluefin Holdings,BIZ,1,0
+SWIM:54,Medical Student,GRD,0,0
+SWIM:55,Territory Manager - Lighthouse Logistics,SAL,0,0
+SWIM:57,Professional Baseball Player - Seaside FC,PRO,0,1
+SWIM:59,FGCU Student,STU,0,0
+SWIM:62,General Manager,BIZ,0,0
+SWIM:64,Server,HOS,0,0
+SWIM:67,Social Media Manager,MKT,0,0
+SWIM:70,Logistics Account Executive at Ironwood Consulting,SAL,0,0
+SWIM:71,Server,HOS,0,0
+SWIM:72,Flight Attendant,HOS,0,0
+SWIM:73,Communications Manager,MKT,0,0
+SWIM:75,Digital Marketing Specialist,MKT,0,0
+SWIM:80,Supply Chain Analyst,BIZ,0,0
+SWIM:81,Medical Student,GRD,0,0
+SWIM:84,Athletic Trainer at Clearwater Builders,HLT,0,0
+SWIM:87,Social Media Manager,MKT,0,0
+SWIM:89,Mechanical Engineer,TEC,0,0
+SWIM:91,Staff Accountant at Silverleaf Wealth,FIN,0,0
+SWIM:94,Consultant at Highland Freight,BIZ,0,0
+SWIM:95,Pro Beach Volleyball Player,PRO,0,1
+SWIM:97,Graphic Designer,MKT,0,0
+SWIM:98,Medical Assistant at Riverbend Foods,HLT,0,0
+SWIM:100,Medical Device Sales Rep at Clearwater Media,SAL,0,0
+SWIM:107,MBA Candidate at Fairview Middle School,GRD,0,0
+SWIM:108,Youth Soccer Coach,COA,0,1
+SWIM:113,Probation Officer,LAW,0,0
+SWIM:117,Chief Operating Officer,BIZ,0,0
+SWIM:120,Graphic Designer,MKT,0,0
+SWIM:124,Substitute Teacher,EDU,0,0
+SWIM:128,Pro Beach Volleyball Player,PRO,0,1
+SWIM:129,Talent Acquisition Specialist,HRR,0,0
+SWIM:131,Professional Soccer Player at Riverside Mariners,PRO,0,1
+SWIM:132,Staff Accountant,FIN,0,0
+SWIM:134,Videographer,MKT,0,0
+SWIM:135,Account Executive at Beacon Freight,SAL,0,0
+SWIM:136,Clinical Lab Technologist,HLT,0,0
+SWIM:137,Event Coordinator,HOS,0,0
+SWIM:140,Technical Recruiter @ Atlas Engineering Group,HRR,0,0
+SWIM:142,Property Manager,RE,0,0
+SWIM:146,Account Executive at Northwind Logistics,SAL,0,0
+SWIM:147,Territory Manager - Westbrook Software,SAL,0,0
+SWIM:150,Director of Golf,COA,0,1
+SWIM:152,Credit Analyst at Pinecrest Engineering Group,FIN,0,0
+SWIM:154,Chief Operating Officer,BIZ,0,0
+SWIM:156,Professional Basketball Player,PRO,0,1
+SWIM:157,Customer Success Manager at Highland Logistics,SAL,0,0
+BASE:3,Event Coordinator,HOS,0,0
+BASE:4,Leadership | Teamwork | Growth,UNK,0,0
+BASE:5,Sales Representative,SAL,0,0
+BASE:10,People Operations Coordinator,HRR,0,0
+BASE:12,Brand Manager at Keystone Hotels,MKT,0,0
+BASE:15,Audit Senior at Silverleaf Wealth,FIN,0,0
+BASE:19,Regional Sales Manager,SAL,0,0
+BASE:23,Hotel Operations Supervisor at Gulfview Consulting,HOS,0,0
+BASE:24,Logistics AE at Ironwood Builders,SAL,0,0
+BASE:26,Elementary School Teacher,EDU,0,0
+BASE:27,Supply Chain Analyst,BIZ,0,0
+BASE:29,Data Scientist at Redwood Analytics,TEC,0,0
+BASE:30,Regional Sales Manager,SAL,0,0
+BASE:33,Professional Golfer,PRO,0,1
+BASE:36,"Director of Operations, Granton Mariners",SPB,0,1
+BASE:44,Inside Sales at Seabreeze Consulting,SAL,0,0
+BASE:45,Broker/Owner at Gulfview Realty,RE,1,0
+BASE:50,Mortgage Loan Officer,FIN,0,0
+BASE:55,Senior AE | Bluewater Logistics,SAL,0,0
+BASE:64,Audit Senior at Beacon & Co,FIN,0,0
+BASE:65,IT Support Specialist,TEC,0,0
+BASE:66,Chief Operating Officer,BIZ,0,0
+BASE:69,Cybersecurity Analyst,TEC,0,0
+BASE:70,Recruiter at Pelican Energy,HRR,0,0
+BASE:71,Tennis Pro,COA,0,1
+BASE:72,Director of Golf at FGCU Athletics,COA,0,1
+BASE:74,Logistics Account Executive at Summit Bank,SAL,0,0
+BASE:78,Regional Sales Manager,SAL,0,0
+BASE:80,Brand Manager at Harbor Devices,MKT,0,0
+BASE:83,Credit Analyst at Bluewater Hotels,FIN,0,0
+BASE:87,Bartender,HOS,0,0
+BASE:91,Sr. AE | Beacon Logistics,SAL,0,0
+BASE:92,Senior Financial Analyst - Westbrook Media,FIN,0,0
+BASE:94,Consultant at Palmetto Consulting,BIZ,0,0
+BASE:98,Project Manager,BIZ,0,0
+BASE:99,"Founder, Seabreeze Media",MKT,1,0
+BASE:103,Financial Advisor at Highland Analytics,FIN,0,0
+BASE:104,Medical Student,GRD,0,0
+BASE:109,Real Estate Agent,RE,0,0
+BASE:110,Project Manager,BIZ,0,0
+BASE:113,High School Teacher,EDU,0,0
+BASE:115,PA Student,GRD,0,0
+BASE:118,Tennis Pro,COA,0,1
+BASE:119,JD Candidate,GRD,0,0
+BASE:121,Regional Sales Manager,SAL,0,0
+BASE:122,Assistant Athletic Director,SPB,0,1
+BASE:123,School Counselor,EDU,0,0
+BASE:126,AE at Northwind Logistics,SAL,0,0
+BASE:127,Retail Sales Associate,HOS,0,0
+BASE:128,Head Volleyball Coach at Gulf Coast Middle School,COA,0,1
+BASE:132,Realtor at Westbrook Insurance,RE,0,0
+BASE:134,Commercial Real Estate Associate at Lakeside Capital,RE,0,0
+BASE:135,Business Development Representative @ Redwood Media,SAL,0,0
+BASE:136,Resident Physician,HLT,0,0
+BASE:139,Physical Therapist at Brightline Analytics,HLT,0,0
+BASE:140,Professional Basketball Player,PRO,0,1
+BASE:141,People Operations Coordinator,HRR,0,0
+BASE:142,Medical Assistant at Cypress Media,HLT,0,0
+BASE:146,Performance Coach,COA,0,1
+BASE:147,Business Owner,BIZ,1,0
+BASE:148,Physician Assistant,HLT,0,0
+BASE:150,Operations Manager at Beacon Software,BIZ,0,0
+BASE:152,Supply Chain Analyst,BIZ,0,0
+BASE:153,Audit Senior at Palmetto Realty,FIN,0,0
+BASE:154,FGCU Student,STU,0,0
+BASE:155,Personal Trainer,COA,0,1
+BASE:157,Inside Sales at Orchard Consulting,SAL,0,0
+BASE:158,Account Executive at Gulfview Freight,SAL,0,0
+BASE:160,Medical Device Sales Rep at Clearwater Wealth,SAL,0,0
+BASE:163,Regional Sales Manager,SAL,0,0
+BASE:168,Talent Acquisition Specialist,HRR,0,0
+BASE:169,Supply Chain Analyst,BIZ,0,0
+BASE:172,Supply Chain Analyst,BIZ,0,0
+BASE:173,Footballer at Oakdale Hammerheads,PRO,0,1
+BASE:176,Substitute Teacher,EDU,0,0
+BASE:177,Attorney at Harbor Bank,LAW,0,0
+BASE:178,Professional Basketball Player,PRO,0,1
+BASE:181,CPA,FIN,0,0
+BASE:183,Senior Account Executive | Silverleaf Devices,SAL,0,0
+BASE:192,"Owner, Keystone Partners",BIZ,1,0
+BASE:193,Wealth Management Associate,FIN,0,0
+BASE:196,Medical Device Sales Rep at Pelican Engineering Group,SAL,0,0
+BASE:198,Regional Sales Manager,SAL,0,0
+BASE:200,Physician Assistant,HLT,0,0
+BASE:202,Business Development Representative @ Silverleaf Analytics,SAL,0,0
+BASE:204,Medical Device Sales Rep at Granite Capital,SAL,0,0
+BASE:206,Property Manager,RE,0,0
+BASE:211,Business Analyst at Brightline Analytics,BIZ,0,0
+BASE:213,Territory Manager - Bluewater Energy,SAL,0,0
+BASE:217,High School Teacher,EDU,0,0
+BASE:219,Dental Assistant,HLT,0,0
+BASE:224,"Owner, Atlas Group",BIZ,1,0
+BASE:225,Sales Representative,SAL,0,0
+BASE:226,Founder & CEO of Keystone Partners,BIZ,1,0
+BASE:233,Senior Financial Analyst - Crescent Logistics,FIN,0,0
+BASE:239,Senior Account Executive | Atlas Consulting,SAL,0,0
+BASE:242,Office Manager at Brightline Freight,BIZ,0,0
+BASE:243,Leasing Consultant,RE,0,0
+BASE:250,Analyst,BIZ,0,0
+BASE:252,Business Development Representative @ Atlas Health,SAL,0,0
+BASE:254,Account Executive at Brookhaven Hammerheads,SPB,0,1
+BASE:257,Attorney at Bluewater Health,LAW,0,0
+BASE:261,Business Development Representative at Northwind Logistics,SAL,0,0
+BASE:264,Performance Coach,COA,0,1
+BASE:272,CPA,FIN,0,0
+BASE:273,"Owner, Harbor & Co",BIZ,1,0
+BASE:279,"Owner, Coastal Fitness Studio",COA,1,1
+BASE:280,Event Coordinator,HOS,0,0
+BASE:282,Regional Sales Manager at Northwind Logistics,SAL,0,0
+BASE:283,FGCU Student,STU,0,0
+BASE:285,Real Estate Agent | Assistant Coach,RE,0,1
+BASE:289,Paralegal,LAW,0,0
+BASE:295,Founder & CEO of Summit Ventures,BIZ,1,0
+BASE:296,Player Agent,SPB,0,1
+BASE:299,Firefighter/EMT,LAW,0,0
+BASE:301,Medical Student,GRD,0,0
+BASE:306,Communications Manager,MKT,0,0
+BASE:307,Personal Trainer,COA,0,1
+BASE:309,Police Officer,LAW,0,0
+BASE:310,Social Media Manager,MKT,0,0
+SOFT:4,Elementary School Teacher,EDU,0,0
+SOFT:7,Sales Representative,SAL,0,0
+SOFT:8,Registered Nurse,HLT,0,0
+SOFT:9,Academic Advisor at Bay City Middle School,EDU,0,0
+SOFT:15,HR Generalist,HRR,0,0
+SOFT:17,Project Manager,BIZ,0,0
+SOFT:18,Chief Operating Officer,BIZ,0,0
+SOFT:21,Staff Accountant,FIN,0,0
+SOFT:22,Inside Sales at Gulfview Insurance,SAL,0,0
+SOFT:37,Dental Assistant,HLT,0,0
+SOFT:38,Digital Specialist,MKT,0,0
+SOFT:39,"Owner, Bluefin Holdings",BIZ,1,0
+SOFT:40,Real Estate Agent,RE,0,0
+SOFT:44,Mortgage Loan Officer,FIN,0,0
+SOFT:47,Audit Senior at Bayside Bank,FIN,0,0
+SOFT:48,Strength and Conditioning Coach,COA,0,1
+SOFT:60,Senior Financial Analyst - Harbor Foods,FIN,0,0
+SOFT:64,Police Officer,LAW,0,0
+SOFT:65,General Manager,BIZ,0,0
+SOFT:70,Ticket Sales Representative at Kingsport Sharks,SPB,0,1
+SOFT:71,Ops Manager at Coral Energy,BIZ,0,0
+SOFT:74,Event Coordinator,HOS,0,0
+SOFT:75,Pro Beach Volleyball Player,PRO,0,1
+SOFT:76,Digital Marketing Specialist,MKT,0,0
+SOFT:77,Professional Soccer Player at Cedar Falls Pelicans,PRO,0,1
+SOFT:79,Dental Assistant,HLT,0,0
+SOFT:80,Consultant at Seabreeze Analytics,BIZ,0,0
+SOFT:83,General Contractor,RE,0,0
+SOFT:86,Social Media Manager,MKT,0,0
+SOFT:92,Academic Advisor at Palm City Middle School,EDU,0,0
+SOFT:93,MBA Candidate at Marlow Middle School,GRD,0,0
+SOFT:94,Doctor of Chiropractic,HLT,0,0
+SOFT:97,Admissions Counselor,EDU,0,0
+SOFT:98,Inside Sales at Atlas Bank,SAL,0,0
+SOFT:99,Hotel Operations Supervisor at Oakridge Health,HOS,0,0
+SOFT:100,Regional Sales Manager,SAL,0,0
+SOFT:102,Bartender,HOS,0,0
+SOFT:105,Athletic Trainer at Brightline Media,HLT,0,0
+SOFT:107,Consultant at Seabreeze Analytics,EXC,0,0
+SOFT:108,"Owner, Coastal Fitness Studio",COA,1,1
+SOFT:110,Police Officer,LAW,0,0
+SOFT:112,Resident Physician,HLT,0,0
+SOFT:115,Elementary School Teacher,EDU,0,0
+SOFT:116,Account Executive at Orchard Logistics,SAL,0,0
+SOFT:117,Leasing Consultant,RE,0,0
+SOFT:118,Restaurant General Manager,HOS,0,0
+SOFT:120,Graphic Designer,MKT,0,0
+SOFT:121,Insurance Agent,FIN,0,0
+SOFT:122,Occupational Therapist,HLT,0,0
+SOFT:126,Territory Manager - Atlas Software,SAL,0,0
+SOFT:127,Probation Officer,LAW,0,0
+SOFT:129,Resident Physician,HLT,0,0
+SOFT:134,Senior Financial Analyst - Gulfview Realty,FIN,0,0
+SOFT:135,Content Creator,MKT,0,0
+SOFT:136,Academic Advisor at Gulf Coast Middle School,EDU,0,0
+SOFT:141,Attorney at Palmetto Foods,LAW,0,0
+SOFT:142,Digital Specialist,MKT,0,0
+SOFT:145,Professional Golfer,PRO,0,1
+SOFT:146,Firefighter/EMT,LAW,0,0
+SOFT:152,Scout - Northgate Sharks,SPB,0,1
+SOFT:153,Founder & CEO of Atlas Group,BIZ,1,0
+SOFT:154,Audit Senior at Harbor Devices,FIN,0,0
+SOFT:155,Professor at Port Royal Middle School,EDU,0,0
+SOFT:156,Doctor of Chiropractic,HLT,0,0
+SOFT:157,Physical Therapist at Summit Builders,HLT,0,0
+SOFT:163,Substitute Teacher,EDU,0,0
+SOFT:164,Tax Associate at Tidewater Devices,FIN,0,0
+SOFT:169,Data Analyst,TEC,0,0
+SOFT:170,FGCU Student,STU,0,0
+SOFT:172,Registered Nurse,HLT,0,0
+SOFT:174,SWE II at Brightline & Co,TEC,0,0
+SOFT:175,Customer Success Manager at Northwind Logistics,SAL,0,0
+SOFT:180,Recruiter at Magnolia Hotels,HRR,0,0
+SOFT:181,Attorney at Meridian Hotels,LAW,0,0
+SOFT:184,Elementary School Teacher,EDU,0,0
+SOFT:185,Data Analyst,TEC,0,0
+BVB:3,Server,HOS,0,0
+BVB:4,Teacher / Head Volleyball Coach,EDU,0,1
+BVB:6,AE at Coral Health,SAL,0,0
+BVB:8,Sales Representative,SAL,0,0
+BVB:10,Communications Manager,MKT,0,0
+BVB:11,Medical Device Sales Rep at Northwind Logistics,SAL,0,0
+BVB:12,Head Volleyball Coach at Brookhaven Academy,COA,0,1
+BVB:13,Graphic Designer,MKT,0,0
+BVB:15,Consultant at Meridian Analytics,BIZ,0,0
+BVB:16,Digital Marketing Specialist,MKT,0,0
+BVB:17,CSM at Harbor Health,SAL,0,0
+BVB:18,Assistant Coach at Fairview Academy,COA,0,1
+BVB:19,FGCU Student,STU,0,0
+BVB:23,Golf Professional at Westbrook Capital,COA,0,1
+BVB:27,AE at Cypress Bank,SAL,0,0
+BVB:28,PA Student,GRD,0,0
+BVB:29,Marketing Coordinator at Bayside Devices,MKT,0,0
+BVB:30,Hotel Operations Supervisor at Gulfview Devices,HOS,0,0
+BVB:38,Audit Senior at Silverleaf Wealth,FIN,0,0
+BVB:40,Graphic Designer,MKT,0,0
+BVB:43,Property Manager,RE,0,0
+BVB:45,Resident Physician,HLT,0,0
+BVB:49,Flight Attendant,HOS,0,0
+BVB:56,Co-founder at Keystone Partners / Sales Consultant,BIZ,1,0
+BVB:59,Business Analyst at Magnolia Software,BIZ,0,0
+BVB:62,General Manager,BIZ,0,0
+BVB:64,Sales Representative,SAL,0,0
+BVB:67,Senior Financial Analyst - Bayside Logistics,FIN,0,0
+MGOLF:3,Clinical Lab Technologist,HLT,0,0
+MGOLF:7,Personal Trainer,COA,0,1
+MGOLF:8,PA Student,GRD,0,0
+MGOLF:9,Registered Nurse,HLT,0,0
+MGOLF:10,Mortgage Loan Officer,FIN,0,0
+MGOLF:13,Marketing Coordinator at Magnolia Wealth,MKT,0,0
+MGOLF:14,Videographer,MKT,0,0
+MGOLF:21,Software Engineer at Harbor Health,TEC,0,0
+MGOLF:23,Professional Soccer Player at Northgate Stingrays,PRO,0,1
+MGOLF:26,Wealth Management Associate,FIN,0,0
+MGOLF:29,"RN, BSN",HLT,0,0
+MGOLF:30,Scout - Northgate Herons,SPB,0,1
+MGOLF:33,High School Teacher,EDU,0,0
+MGOLF:38,Flight Attendant,HOS,0,0
+MGOLF:40,EA to the CEO,BIZ,0,0
+MGOLF:46,FGCU Student,STU,0,0
+MGOLF:51,Performance Coach,COA,0,1
+MGOLF:52,Strength and Conditioning Coach,COA,0,1
+MGOLF:55,Hotel Operations Supervisor at Highland Media,HOS,0,0
+MGOLF:56,Coordinator,BIZ,0,0
+MGOLF:58,Professional Soccer Player at Ashford Hammerheads,PRO,0,1
+MGOLF:61,Real Estate Agent | Assistant Coach,RE,0,1
+MGOLF:64,Medical Device Sales Rep at Clearwater Logistics,SAL,0,0
+MGOLF:66,Digital Marketing Specialist,MKT,0,0
+MGOLF:67,Professional Basketball Player,PRO,0,1
+MGOLF:68,Communications Manager,MKT,0,0
+MGOLF:72,Property Manager,RE,0,0
+MGOLF:73,Physician Assistant at Gulf Coast Health,HLT,0,0
+MGOLF:80,S&C Coach,COA,0,1
+MGOLF:82,Customer Success Manager at Atlas Engineering Group,SAL,0,0
+MGOLF:89,General Contractor,RE,0,0
+MGOLF:90,Tennis Pro,COA,0,1
+WGOLF:5,Civil Engineer,TEC,0,0
+WGOLF:9,Footballer at Seaside United,PRO,0,1
+WGOLF:11,Golf Professional at Juniper Insurance,COA,0,1
+WGOLF:22,Business Analyst at Mangrove Freight,BIZ,0,0
+WGOLF:24,"Owner, Coastal Fitness Studio",COA,1,1
+WGOLF:33,HR Generalist,HRR,0,0
+WGOLF:36,CPA,FIN,0,0
+WGOLF:42,IT Support Specialist,TEC,0,0
+WGOLF:44,MBA Candidate at Oakdale High School,GRD,0,0
+WGOLF:45,Assistant Coach at Riverside Middle School,COA,0,1
+WGOLF:47,People Operations Coordinator,HRR,0,0
+WGOLF:48,FGCU Student,STU,0,0
+WGOLF:50,Tennis Pro,COA,0,1
+WGOLF:55,Professor at Marlow Middle School,EDU,0,0
+WGOLF:58,Occupational Therapist,HLT,0,0
+WGOLF:59,Server,HOS,0,0
+WGOLF:60,Consultant at Tidewater Hotels,BIZ,0,0
+WGOLF:61,IT Support Specialist,TEC,0,0
+MTEN:2,Recruiter at Lakeside Wealth,HRR,0,0
+MTEN:5,Medical Student,GRD,0,0
+MTEN:6,Mortgage Loan Officer,FIN,0,0
+MTEN:7,Professional Golfer,PRO,0,1
+MTEN:10,Elementary School Teacher,EDU,0,0
+MTEN:11,Consultant at Lakeside Capital,BIZ,0,0
+MTEN:12,Dental Assistant,HLT,0,0
+MTEN:14,Credit Analyst at Palmetto Builders,FIN,0,0
+MTEN:16,Senior Financial Analyst - Riverbend Energy,FIN,0,0
+MTEN:23,Regional Sales Manager,SAL,0,0
+MTEN:25,Fin. Advisor at Keystone Energy,FIN,0,0
+MTEN:27,Senior Financial Analyst at Silverleaf Wealth,FIN,0,0
+MTEN:35,Consultant at Pelican Realty,BIZ,0,0
+MTEN:37,Supply Chain Analyst,BIZ,0,0
+MTEN:43,Videographer,MKT,0,0
+MTEN:47,Assistant Coach at Northgate Middle School,COA,0,1
+MTEN:50,Real Estate Agent,RE,0,0
+MTEN:51,Attorney at Bluewater Health,LAW,0,0
+MTEN:53,Graphic Designer,MKT,0,0
+MTEN:56,Insurance Agent,FIN,0,0
+MTEN:57,Territory Manager - Cypress Analytics,SAL,0,0
+MTEN:58,Tax Associate at Silverleaf Wealth,FIN,0,0
+MTEN:59,Regional Sales Manager,SAL,0,0
+MTEN:60,Coordinator,BIZ,0,0
+MTEN:61,Staff Accountant,FIN,0,0
+MTEN:66,FGCU Student,STU,0,0
+MTEN:69,Project Manager,BIZ,0,0
+MTEN:71,PhD Candidate,GRD,0,0
+MTEN:77,Fin. Advisor at Sunline Health,FIN,0,0
+MTEN:79,Wealth Management Associate,FIN,0,0
+MTEN:82,Tax Associate at Ironwood Wealth,FIN,0,0
+MTEN:85,Audit Senior at Coral Engineering Group,FIN,0,0
+MTEN:86,Audit Senior at Oakridge Analytics,FIN,0,0
+MTEN:88,Commercial Real Estate Associate at Pinecrest Consulting,RE,0,0
+MTEN:90,Project Manager,BIZ,0,0
+WTEN:6,Supply Chain Analyst,BIZ,0,0
+WTEN:7,Mechanical Engineer,TEC,0,0
+WTEN:10,Bartender,HOS,0,0
+WTEN:12,General Manager,BIZ,0,0
+WTEN:14,Insurance Agent,FIN,0,0
+WTEN:16,FGCU Student,STU,0,0
+WTEN:17,Probation Officer,LAW,0,0
+WTEN:18,Athlete | Content Creator,PRO,0,1
+WTEN:20,Performance Coach,COA,0,1
+WTEN:22,Business Analyst at Keystone Capital,BIZ,0,0
+WTEN:24,Account Executive at Oakridge Consulting,SAL,0,0
+WTEN:25,Staff Accountant,FIN,0,0
+WTEN:29,Footballer at Lake City Herons,PRO,0,1
+WTEN:33,Senior Account Executive | Sandpiper Health,SAL,0,0
+WTEN:37,Pro Beach Volleyball Player,PRO,0,1
+WTEN:38,Elementary School Teacher,EDU,0,0
+WTEN:41,Data Scientist at Oakridge Builders,TEC,0,0
+WTEN:43,Project Manager,BIZ,0,0
+WTEN:46,CPA,FIN,0,0
+WTEN:47,Senior Financial Analyst - Willow Analytics,FIN,0,0
+WTEN:48,Account Executive at Tidewater Foods,SAL,0,0
+WTEN:50,Territory Manager - Harbor Builders,SAL,0,0
+WTEN:55,Logistics Account Executive at Redwood & Co,SAL,0,0
+WTEN:57,Inside Sales at Willow Analytics,SAL,0,0
+WTEN:62,Supply Chain Analyst,BIZ,0,0
+WTEN:63,Co-founder at Bluefin Holdings / Sales Consultant,BIZ,1,0
+WTEN:66,Content Creator,MKT,0,0
+WTEN:68,Coordinator,BIZ,0,0
+WTEN:73,MBA Candidate at Ashford Academy,GRD,0,0
+WTEN:79,Financial Advisor at Tidewater Insurance,FIN,0,0
+WTEN:82,Brand Manager at Tidewater Realty,MKT,0,0
+WTEN:88,Business Analyst at Highland Realty,BIZ,0,0

@@ -1,0 +1,33 @@
+source_ref,job,rule_result,reason,llm_suggestion,llm_confidence,reviewer_group
+MSOC:33,EA to the CEO,,rules could not place it,,,BIZ
+MSOC:48,Ops Manager at Meridian Software,,rules could not place it,,,BIZ
+WSOC:15,EA to the CEO,,rules could not place it,,,BIZ
+WSOC:23,"RN, BSN at Gulf Coast Health",,rules could not place it,,,HLT
+WSOC:128,Fin. Advisor at Magnolia Consulting,,rules could not place it,,,FIN
+MXC:37,"RN, BSN",,rules could not place it,,,HLT
+MXC:64,Associate at Mangrove Media,,rules could not place it,,,FIN
+WXC:3,SWE II at Highland Bank,,rules could not place it,,,TEC
+WXC:20,Digital Specialist,,rules could not place it,,,MKT
+VB:31,CSM at Harbor Health,,rules could not place it,,,SAL
+VB:41,AE at Cypress Bank,,rules could not place it,,,SAL
+MBB:27,SWE II at Oakridge Medical,,rules could not place it,,,TEC
+MBB:65,Analyst,,rules could not place it,,,BIZ
+MBB:103,Coordinator,,rules could not place it,,,BIZ
+MBB:129,Coordinator,,rules could not place it,,,BIZ
+WBB:120,Sr. AE | Falcon Medical,,rules could not place it,,,SAL
+BASE:4,Leadership | Teamwork | Growth,,rules could not place it,,,UNK
+BASE:126,AE at Northwind Logistics,,rules could not place it,,,SAL
+BASE:250,Analyst,,rules could not place it,,,BIZ
+SOFT:38,Digital Specialist,,rules could not place it,,,MKT
+SOFT:71,Ops Manager at Coral Energy,,rules could not place it,,,BIZ
+SOFT:107,Consultant at Seabreeze Analytics,BIZ,flagged by a data quality check,,,EXC
+SOFT:142,Digital Specialist,,rules could not place it,,,MKT
+SOFT:174,SWE II at Brightline & Co,,rules could not place it,,,TEC
+BVB:6,AE at Coral Health,,rules could not place it,,,SAL
+MGOLF:29,"RN, BSN",,rules could not place it,,,HLT
+MGOLF:40,EA to the CEO,,rules could not place it,,,BIZ
+MGOLF:56,Coordinator,,rules could not place it,,,BIZ
+MTEN:25,Fin. Advisor at Keystone Energy,,rules could not place it,,,FIN
+MTEN:60,Coordinator,,rules could not place it,,,BIZ
+MTEN:77,Fin. Advisor at Sunline Health,,rules could not place it,,,FIN
+WTEN:68,Coordinator,,rules could not place it,,,BIZ

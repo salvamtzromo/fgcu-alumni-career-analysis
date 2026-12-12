@@ -1,0 +1,3 @@
+action,source_ref,target_ref,note
+merge,WXC:32,WSOC:55,Keli and Kelli Harper are the same athlete (same student ID)
+split,WTEN:61,,Two different people named Kate Owens (different student IDs and years)

@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+:root {
+  --color-fg: #1d1d1b; --color-fg-muted: #67655f; --color-bg: #f5f4f0; --color-panel: #ffffff;
+  --color-border-line: #e2dfd8; --color-ok: #2e7d4f; --color-warn: #b7791f; --color-bad: #b42318;
+  --font-serif: Georgia, 'Times New Roman', serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --cds-font-size-caption: 12.5px; --cds-font-size-body: 14px; --cds-font-size-heading: 17px; --cds-font-size-title: 30px;
+  --cds-font-weight-medium: 600;
+  --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 14px; --cds-gap-lg: 22px; --cds-gap-xl: 32px;
+  --cds-pad-xs: 4px; --cds-pad-sm: 8px; --cds-pad-md: 12px; --cds-pad-lg: 18px; --cds-pad-xl: 24px;
+  --cds-radius: 10px;
+  --cds-chart-muted: #d6d2c9; --cds-chart-reference: #7d7a73; --cds-chart-grid: #ece9e3; --cds-chart-axis: #c9c5bc;
+  --cds-text-secondary: #67655f;
+  --cds-surface-popover: #ffffff; --cds-border: #dcd8d0; --cds-shadow-popover: 0 6px 20px rgba(0, 0, 0, .12);
+  --series-1: #2c6e9b; --series-2: #d08a2f; --series-3: #5f8f5a;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-fg: #ecebe6; --color-fg-muted: #a8a59d; --color-bg: #1c1c1a; --color-panel: #262624;
+    --color-border-line: #3a3936; --color-bad: #f07167;
+    --cds-chart-muted: #4a4844; --cds-chart-reference: #a8a59d; --cds-text-secondary: #a8a59d;
+    --cds-surface-popover: #2f2e2b; --cds-border: #44423e; --cds-shadow-popover: 0 6px 20px rgba(0, 0, 0, .5);
+    --series-1: #6fa8d6; --series-2: #e3a35a; --series-3: #8fbf88;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--color-bg); color: var(--color-fg); font-family: var(--font-sans); font-size: var(--cds-font-size-body); line-height: 1.45; }
+.app-root { max-width: 1120px; margin: 0 auto; padding: 28px 20px 40px; }
+.app-select { font: inherit; font-size: var(--cds-font-size-body); color: var(--color-fg); background-color: var(--color-panel);
+  border: 1px solid var(--color-border-line); border-radius: 8px; padding: 6px 10px; }
+@media print { body { background: #fff; } .app-root { max-width: none; padding: 0; } }
+
+.demo-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 12.5px; color: var(--color-fg-muted);
+  border: 1px dashed var(--color-border-line); border-radius: 8px; padding: 8px 12px; margin-bottom: 22px; }
+.demo-bar a { color: var(--color-fg); }
+</style>
+<style>
+.ard { display: flex; flex-direction: column; gap: var(--cds-gap-lg); font-variant-numeric: tabular-nums; }
+.ard-head h1 { font-family: var(--font-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-xs); }
+.ard-lede { font-size: var(--cds-font-size-heading); margin: 0 0 var(--cds-gap-xs); }
+.ard-meta { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0; }
+.ard-controls { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cds-gap-sm); }
+.ard-controls label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.ard-clear { font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg); background-color: transparent; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 4px 10px; cursor: pointer; }
+.ard-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--cds-gap-md); }
+.ard-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+.ard-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+.ard-big { font-family: var(--font-serif); font-weight: 400; font-size: var(--cds-font-size-title); line-height: 1.15; margin-top: var(--cds-gap-xs); min-height: 1.15em; white-space: nowrap; }
+.ard-pct { font-family: var(--font-sans); font-size: var(--cds-font-size-body); color: var(--color-fg-muted); margin-left: 6px; }
+.ard-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-xs); }
+.ard-card h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.ard-hint { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-md); }
+.ard-chart { position: relative; min-height: 420px; }
+.ard-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-md); }
+.ard-mixbar { position: relative; min-height: 22px; }
+.ard-era { position: relative; min-height: 96px; }
+.ard-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 10px; font-size: var(--cds-font-size-caption); max-width: 260px; z-index: 2; white-space: normal; }
+.ard-tip b { display: block; }
+.ard-tip span { display: block; color: var(--cds-text-secondary); }
+.ard-legend { display: grid; gap: 6px; margin-top: var(--cds-gap-md); font-size: var(--cds-font-size-body); }
+.ard-legend-row { display: grid; grid-template-columns: 12px 1fr auto; gap: 8px; align-items: center; }
+.ard-swatch { width: 12px; height: 12px; border-radius: 2px; }
+.ard-legend-note { padding-left: 20px; margin-top: -4px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.ard-channels { margin-top: var(--cds-gap-md); border-top: 1px solid var(--color-border-line); padding-top: var(--cds-gap-sm); }
+.ard-channels-title { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-bottom: 4px; }
+.ard-channels-row { display: flex; justify-content: space-between; gap: 12px; padding: 3px 0; font-size: var(--cds-font-size-body); }
+.ard-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-sm) 0 0; }
+.ard-list { margin: 0 0 var(--cds-gap-md); padding-left: 18px; }
+.ard-list li { margin-bottom: 6px; }
+.ard-red { background-color: #FFC7CE; color: #9C0006; padding: 1px 6px; border-radius: 3px; font-weight: var(--cds-font-weight-medium); }
+.ard-table-wrap { overflow-x: auto; }
+.ard-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-body); }
+.ard-table th { text-align: left; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); border-bottom: 1px solid var(--color-border-line); padding: 6px 8px; }
+.ard-table td { border-bottom: 1px solid var(--color-border-line); padding: 8px; vertical-align: top; }
+.ard-details summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-body); }
+.ard-details p { margin: var(--cds-gap-sm) 0 0; font-size: var(--cds-font-size-body); }
+.ard-src { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; }
+.ard svg text { font-family: var(--font-sans); }
+.ard-bar, .ard-seg, .ard-erarow { cursor: default; outline: none; }
+.ard-bar { cursor: pointer; }
+.ard-bar:focus-visible .ard-fill { stroke: var(--color-fg); stroke-width: 1.5px; }
+.ard-fail { font-size: var(--cds-font-size-caption); color: var(--color-bad); }
+</style>
+</head>
+<body>
+<main class="app-root">
+<div class="demo-bar"><span>Demo with synthetic data: made-up people, same structure as the real FGCU file.</span>
+<span><a href="./">All dashboards</a> · <a href="https://github.com/salvamtzromo/fgcu-alumni-career-analysis">Code on GitHub</a></span></div>
+<div class="ard">
+  <header class="ard-head" id="overview">
+    <h1>Alumni Reach Dashboard</h1>
+    <p class="ard-lede"><span class="ard-if-all">Across all sports</span><span class="ard-if-one" hidden>In <span data-draw="scope-sport">—</span></span>, we have contact info for <b data-draw="lede-contact">—</b> of <b data-draw="lede-athletes">—</b> athletes (<b data-draw="lede-pct">—</b>%).</p>
+    <p class="ard-meta">FGCU Letterwinners demo · Built by Salvador Martinez · Generated {{GENERATED}}</p>
+  </header>
+
+  <div class="ard-controls" id="filters">
+    <label for="ard-sport">Show</label>
+    <select id="ard-sport" class="app-select" data-draw="sport-picker" aria-label="Sport" data-source="sports"></select>
+    <button type="button" class="ard-clear" hidden>Show all sports</button>
+  </div>
+
+  <section class="ard-tiles" id="headline">
+    <div class="ard-card" id="tile-athletes" data-embeddable>
+      <div class="ard-label">Athletes</div>
+      <div class="ard-big app-skeleton" data-draw="k-athletes">—</div>
+      <div class="ard-sub"><span class="ard-if-all">Two-sport athletes counted once</span><span class="ard-if-one" hidden>On this sport’s letterwinner list</span></div>
+    </div>
+    <div class="ard-card" id="tile-contact" data-embeddable>
+      <div class="ard-label">Have contact info</div>
+      <div class="ard-big"><span class="app-skeleton" data-draw="k-contact">—</span><span class="ard-pct"><span data-draw="k-contact-pct">—</span>%</span></div>
+      <div class="ard-sub">LinkedIn, phone or personal email</div>
+    </div>
+    <div class="ard-card" id="tile-missing" data-embeddable>
+      <div class="ard-label">No contact info yet</div>
+      <div class="ard-big"><span class="app-skeleton" data-draw="k-missing">—</span><span class="ard-pct"><span data-draw="k-missing-pct">—</span>%</span></div>
+      <div class="ard-sub">Still to find</div>
+    </div>
+  </section>
+
+  <section class="ard-card" id="by-sport" data-embeddable>
+    <h2>Contact info by sport</h2>
+    <p class="ard-hint">Percent of each sport’s athletes we have contact info for. The dashed line is all sports together. Click a sport to focus on it, and click it again to go back to all sports.</p>
+    <div class="ard-chart app-skeleton" data-draw="sport-chart" data-source="sports share"></div>
+  </section>
+
+  <div class="ard-grid2">
+    <section class="ard-card" id="how" data-embeddable>
+      <h2>How we can contact them</h2>
+      <p class="ard-hint">Showing <span class="ard-if-all">all sports</span><span class="ard-if-one" hidden><span data-draw="scope-sport">—</span></span></p>
+      <div class="ard-mixbar app-skeleton" data-draw="mix-bar" data-source="sports"></div>
+      <div class="ard-legend">
+        <div class="ard-legend-row"><span class="ard-swatch ard-sw-1"></span><span>Phone or personal email</span><b data-draw="mix-direct">—</b></div>
+        <div class="ard-legend-row"><span class="ard-swatch ard-sw-2"></span><span>LinkedIn only</span><b data-draw="mix-li">—</b></div>
+        <div class="ard-legend-note"><span data-draw="mix-li-inactive">—</span> of these profiles look old or inactive</div>
+        <div class="ard-legend-row"><span class="ard-swatch ard-sw-3"></span><span>No contact info yet</span><b data-draw="mix-none">—</b></div>
+        <div class="ard-legend-note"><span data-draw="mix-fgcu">—</span> of these only have an old FGCU student email</div>
+      </div>
+      <div class="ard-channels">
+        <div class="ard-channels-title">Contact on file (many people have more than one)</div>
+        <div class="ard-channels-row"><span>LinkedIn profile</span><b data-draw="ch-li">—</b></div>
+        <div class="ard-channels-row"><span>Phone number</span><b data-draw="ch-phone">—</b></div>
+        <div class="ard-channels-row"><span>Personal email</span><b data-draw="ch-email">—</b></div>
+      </div>
+    </section>
+
+    <section class="ard-card" id="eras" data-embeddable>
+      <h2>Contact info by when they last played</h2>
+      <p class="ard-hint">Showing <span class="ard-if-all">all sports</span><span class="ard-if-one" hidden><span data-draw="scope-sport">—</span></span></p>
+      <div class="ard-era app-skeleton" data-draw="era-chart" data-source="eras era_share"></div>
+      <p class="ard-note">Season years come from the original lists and weren’t checked.</p>
+    </section>
+  </div>
+
+  <section class="ard-card" id="checks" data-embeddable>
+    <h2>Things to double-check</h2>
+    <ul class="ard-list">
+      <li>Student IDs marked <span class="ard-red">NO MATCH</span> or <span class="ard-red">CHECK MANUALLY</span> could not be found in school records.</li>
+      <li>Every check and every flagged row is in the <a href="https://github.com/salvamtzromo/fgcu-alumni-career-analysis/blob/main/outputs/data_quality_report.md">data quality report</a>. The table shows a few examples.</li>
+      <li>Anything left blank in the Excel file couldn’t be found.</li>
+    </ul>
+    <div class="ard-table-wrap">
+      <table class="ard-table" data-source="checks" data-row-key="who">
+        <thead><tr><th data-field="sport">Sport</th><th data-field="who">Who</th><th data-field="what">What to check</th></tr></thead>
+        <tbody data-draw="checks-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details class="ard-details" id="about">
+    <summary>What the numbers mean</summary>
+    <p>Contact info means at least one of these: a LinkedIn profile, a phone number or a personal email. An old FGCU student email doesn’t count.</p>
+    <p>Phone or personal email counts everyone with at least one of those, even if they also have LinkedIn. LinkedIn only means a LinkedIn profile and nothing else.</p>
+    <p>All sports counts athletes who played two sports once. In the chart by sport, they count in both of their sports.</p>
+    <p>A LinkedIn profile with no current job or location listed looks old or inactive, but it still counts as contact info.</p>
+  </details>
+  <p class="ard-src">Source: synthetic data from scripts/generate_all_sports_data.py. No real people.</p>
+</div>
+</main>
+<script type="application/json" id="app-data">{{DATA}}</script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script>
+window.app = (function () {
+  var sources = JSON.parse(document.getElementById('app-data').textContent);
+  var calcs = {}, draws = [], listeners = [], params = { sport: '' };
+  var api = {
+    colors: ['var(--series-1)', 'var(--series-2)', 'var(--series-3)'],
+    params: function () { return Object.assign({}, params); },
+    setParams: function (p) { Object.keys(p).forEach(function (k) { params[k] = p[k] === null ? '' : p[k]; }); render(); },
+    data: function (id) {
+      if (sources[id]) return { status: 'ok', data: sources[id] };
+      if (calcs[id]) {
+        var c = calcs[id];
+        if (!('value' in c)) c.value = c.fn.apply(null, c.inputs.map(function (i) { return api.data(i).data; }));
+        return { status: 'ok', data: c.value };
+      }
+      return { status: 'missing', data: [] };
+    },
+    calc: function (id, spec) { calcs[id] = spec; },
+    draw: function (name, fn) { draws.push([name, fn]); },
+    onData: function (fn) { listeners.push(fn); },
+    start: function () {
+      render();
+      var t;
+      window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(render, 120); });
+    }
+  };
+  function shown(el) { for (var e = el; e; e = e.parentElement) { if (e.hidden) return false; } return true; }
+  function render() {
+    listeners.forEach(function (fn) { fn(); });
+    draws.forEach(function (d) {
+      document.querySelectorAll('[data-draw="' + d[0] + '"]').forEach(function (el) { if (shown(el)) d[1](el); });
+    });
+  }
+  return api;
+})();
+</script>
+<script>
+const ALL = 'All sports';
+const fmt = d3.format(',');
+const enc = (v) => String(v).replace(/%/g, '%25').replace(/&/g, '%26').replace(/=/g, '%3D');
+const picked = () => app.params().sport || '';
+const scopeName = () => picked() || ALL;
+const lowerFirst = (s) => s.charAt(0).toLowerCase() + s.slice(1);
+
+app.calc('share', {
+  inputs: ['sports'],
+  title: 'Percent with contact info',
+  description: 'For each sport, athletes with and without contact info as whole percents of its athletes',
+  fn: (sports) => sports.map((r) => ({
+    sport: r.sport,
+    pct_contact: Math.round(100 * r.with_contact / r.athletes),
+    pct_missing: Math.round(100 * r.no_contact / r.athletes)
+  }))
+});
+
+app.calc('era_share', {
+  inputs: ['eras'],
+  title: 'Percent with contact info by era',
+  description: 'For each sport and era, athletes with contact info as a whole percent of its athletes',
+  fn: (eras) => eras.map((r) => ({
+    sport: r.sport,
+    era: r.era,
+    pct: r.athletes > 0 ? Math.round(100 * r.with_contact / r.athletes) : null
+  }))
+});
+
+function stateOf(...sources) {
+  const s = sources.map((id) => app.data(id).status);
+  if (s.every((x) => x === 'ok')) return 'ok';
+  if (s.includes('error') || s.includes('missing')) return 'fail';
+  if (s.includes('loading')) return 'loading';
+  return 'wait';
+}
+
+function settle(el, state) {
+  if (state !== 'loading') el.classList.remove('app-skeleton');
+}
+
+function chartReady(el, ...sources) {
+  const st = stateOf(...sources);
+  settle(el, st);
+  if (st === 'ok') return true;
+  if (st === 'fail') {
+    const f = document.createElement('span');
+    f.className = 'ard-fail';
+    f.textContent = 'This part couldn’t load.';
+    el.replaceChildren(f);
+  } else if (st === 'loading') {
+    el.replaceChildren();
+  } else {
+    el.replaceChildren('—');
+  }
+  return false;
+}
+
+function markEl(source, field, where, text) {
+  const e = document.createElement('span');
+  e.dataset.source = source;
+  e.dataset.field = field;
+  e.dataset.where = where;
+  e.textContent = text;
+  return e;
+}
+
+function tipIn(el) {
+  const tip = document.createElement('div');
+  tip.className = 'ard-tip';
+  tip.hidden = true;
+  el.appendChild(tip);
+  return {
+    show(clientX, clientY, title, line, note, below) {
+      const head = document.createElement('b');
+      head.textContent = title;
+      const l1 = document.createElement('div');
+      l1.textContent = line;
+      const parts = [head, l1];
+      if (note) {
+        const n = document.createElement('span');
+        n.textContent = note;
+        parts.push(n);
+      }
+      tip.replaceChildren(...parts);
+      tip.hidden = false;
+      const box = el.getBoundingClientRect();
+      const px = clientX - box.left, py = clientY - box.top;
+      tip.style.left = Math.min(Math.max(0, px + 12), Math.max(0, el.clientWidth - tip.offsetWidth)) + 'px';
+      let top = below ? el.clientHeight + 6 : py + 16;
+      if (!below && top + tip.offsetHeight > el.clientHeight) top = Math.max(0, py - tip.offsetHeight - 10);
+      tip.style.top = top + 'px';
+    },
+    hide() { tip.hidden = true; }
+  };
+}
+
+function numberDraw(name, source, field) {
+  app.draw(name, (el) => {
+    const st = stateOf(source);
+    settle(el, st);
+    const sport = scopeName();
+    const r = st === 'ok' ? app.data(source).data.find((x) => x.sport === sport) : null;
+    if (!r || r[field] === null || r[field] === undefined) { el.replaceChildren('—'); return; }
+    const text = source === 'share' ? String(r[field]) : fmt(r[field]);
+    el.replaceChildren(markEl(source, field, 'sport=' + enc(sport), text));
+  });
+}
+
+numberDraw('lede-contact', 'sports', 'with_contact');
+numberDraw('lede-athletes', 'sports', 'athletes');
+numberDraw('lede-pct', 'share', 'pct_contact');
+numberDraw('k-athletes', 'sports', 'athletes');
+numberDraw('k-contact', 'sports', 'with_contact');
+numberDraw('k-contact-pct', 'share', 'pct_contact');
+numberDraw('k-missing', 'sports', 'no_contact');
+numberDraw('k-missing-pct', 'share', 'pct_missing');
+numberDraw('mix-direct', 'sports', 'phone_or_email');
+numberDraw('mix-li', 'sports', 'linkedin_only');
+numberDraw('mix-li-inactive', 'sports', 'linkedin_only_inactive');
+numberDraw('mix-none', 'sports', 'no_contact');
+numberDraw('mix-fgcu', 'sports', 'fgcu_email_only');
+numberDraw('ch-li', 'sports', 'linkedin');
+numberDraw('ch-phone', 'sports', 'phone');
+numberDraw('ch-email', 'sports', 'personal_email');
+
+app.draw('scope-sport', (el) => {
+  const sport = picked();
+  el.textContent = sport ? lowerFirst(sport) : '—';
+});
+
+app.draw('sport-picker', (sel) => {
+  const d = app.data('sports');
+  const names = d.status === 'ok'
+    ? d.data.map((r) => r.sport).filter((s) => s !== ALL).sort((a, b) => a.localeCompare(b))
+    : [];
+  sel.replaceChildren(new Option('All sports', ''), ...names.map((n) => new Option(n, n)));
+  sel.value = picked();
+  sel.onchange = () => app.setParams({ sport: sel.value || null });
+});
+
+app.draw('sport-chart', (el) => {
+  if (!chartReady(el, 'sports', 'share')) return;
+  const sports = app.data('sports').data;
+  const pctOf = new Map(app.data('share').data.map((r) => [r.sport, r.pct_contact]));
+  const all = sports.find((r) => r.sport === ALL);
+  const rows = sports.filter((r) => r.sport !== ALL)
+    .sort((a, b) => (b.with_contact / b.athletes) - (a.with_contact / a.athletes) || b.athletes - a.athletes);
+  const sel = picked();
+  const W = Math.max(280, el.clientWidth);
+  const wide = W >= 560;
+  const rowH = 26, y0 = 28;
+  const H = y0 + rows.length * rowH + 4;
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg')
+    .attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+    .attr('role', 'img').attr('aria-label', 'Percent of each sport’s athletes with contact info, highest to lowest');
+  const probe = svg.append('text').attr('font-size', 13);
+  let labelW = 0;
+  rows.forEach((r) => { probe.text(r.sport); labelW = Math.max(labelW, probe.node().getComputedTextLength()); });
+  probe.text(wide ? '100% · 999 of 999' : '100%');
+  const valW = probe.node().getComputedTextLength();
+  probe.remove();
+  const x0 = Math.ceil(labelW) + 12;
+  const bw = Math.max(40, W - x0 - Math.ceil(valW) - 22);
+  const focusOn = (d) => !sel || d.sport === sel;
+  const toggle = (d) => app.setParams({ sport: d.sport === picked() ? null : d.sport });
+
+  const g = svg.selectAll('g.ard-bar').data(rows).join('g')
+    .attr('class', 'ard-bar').attr('tabindex', 0).attr('role', 'button')
+    .attr('aria-label', (d) => `${d.sport}: ${pctOf.get(d.sport)}% have contact info`)
+    .attr('transform', (d, i) => `translate(0,${y0 + i * rowH})`);
+  g.append('rect').attr('x', 0).attr('y', 0).attr('width', W).attr('height', rowH).style('fill', 'transparent');
+  g.append('text').attr('x', x0 - 10).attr('y', 15).attr('text-anchor', 'end').attr('font-size', 13)
+    .style('fill', (d) => focusOn(d) ? 'var(--color-fg)' : 'var(--color-fg-muted)')
+    .text((d) => d.sport);
+  g.append('rect').attr('x', x0).attr('y', 4).attr('width', bw).attr('height', 15).attr('rx', 2)
+    .style('fill', 'var(--color-border-line)').style('opacity', 0.6);
+  g.append('rect').attr('class', 'ard-fill').attr('x', x0).attr('y', 4).attr('height', 15).attr('rx', 2)
+    .attr('width', (d) => (d.with_contact / d.athletes) * bw)
+    .style('fill', (d) => focusOn(d) ? app.colors[0] : 'var(--cds-chart-muted)');
+  const val = g.append('text').attr('x', x0 + bw + 10).attr('y', 15).attr('font-size', 13)
+    .style('fill', 'var(--color-fg)');
+  val.append('tspan').attr('font-weight', 600).text((d) => `${pctOf.get(d.sport)}%`);
+  if (wide) val.append('tspan').style('fill', 'var(--color-fg-muted)').text((d) => ` · ${fmt(d.with_contact)} of ${fmt(d.athletes)}`);
+
+  if (all) {
+    const xa = x0 + (all.with_contact / all.athletes) * bw;
+    svg.append('line').attr('x1', xa).attr('x2', xa).attr('y1', y0 - 4).attr('y2', H - 2)
+      .attr('stroke-dasharray', '4 3').style('stroke', 'var(--cds-chart-reference)').style('stroke-width', '1.2px')
+      .style('pointer-events', 'none');
+    svg.append('text').attr('x', xa).attr('y', y0 - 10).attr('text-anchor', 'middle').attr('font-size', 11.5)
+      .style('fill', 'var(--cds-text-secondary)').text(`All sports ${pctOf.get(ALL)}%`);
+  }
+
+  const tip = tipIn(el);
+  const show = (cx, cy, d) => tip.show(cx, cy, d.sport,
+    `${fmt(d.with_contact)} of ${fmt(d.athletes)} have contact info (${pctOf.get(d.sport)}%)`,
+    `${fmt(d.athletes - d.with_contact)} still missing · click to ${d.sport === picked() ? 'show all sports' : 'focus on this sport'}`);
+  g.on('mousemove', (event, d) => show(event.clientX, event.clientY, d))
+    .on('mouseleave', () => tip.hide())
+    .on('focus', function (event, d) { const r = this.getBoundingClientRect(); show(r.left + x0, r.top + 10, d); })
+    .on('blur', () => tip.hide())
+    .on('click', (event, d) => toggle(d))
+    .on('keydown', (event, d) => {
+      if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); toggle(d); }
+    });
+});
+
+app.draw('mix-bar', (el) => {
+  if (!chartReady(el, 'sports')) return;
+  const sport = scopeName();
+  const r = app.data('sports').data.find((x) => x.sport === sport);
+  if (!r || !r.athletes) { el.replaceChildren('—'); return; }
+  const parts = [
+    { key: 'phone_or_email', label: 'Phone or personal email', color: app.colors[0] },
+    { key: 'linkedin_only', label: 'LinkedIn only', color: app.colors[1] || app.colors[0] },
+    { key: 'no_contact', label: 'No contact info yet', color: 'var(--cds-chart-muted)' }
+  ];
+  const W = Math.max(200, el.clientWidth), H = 22;
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg')
+    .attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+    .attr('role', 'img')
+    .attr('aria-label', `${sport}: ${r.phone_or_email} with a phone or personal email, ${r.linkedin_only} with LinkedIn only, ${r.no_contact} with no contact info`);
+  const tip = tipIn(el);
+  let x = 0;
+  parts.forEach((p) => {
+    const w = (r[p.key] / r.athletes) * W;
+    if (w > 0) {
+      svg.append('rect').attr('class', 'ard-seg').attr('x', x).attr('y', 0).attr('width', Math.max(1, w - 2)).attr('height', H).attr('rx', 2)
+        .style('fill', p.color)
+        .on('mousemove', (event) => tip.show(event.clientX, event.clientY, p.label, `${fmt(r[p.key])} of ${fmt(r.athletes)} athletes`, null, true))
+        .on('mouseleave', () => tip.hide());
+    }
+    x += w;
+  });
+});
+
+app.draw('era-chart', (el) => {
+  if (!chartReady(el, 'eras', 'era_share')) return;
+  const sport = scopeName();
+  const rows = app.data('eras').data.filter((r) => r.sport === sport);
+  const pctOf = new Map(app.data('era_share').data.filter((r) => r.sport === sport).map((r) => [r.era, r.pct]));
+  if (!rows.length) { el.replaceChildren('—'); return; }
+  const W = Math.max(240, el.clientWidth);
+  const wide = W >= 380;
+  const rowH = 30, H = rows.length * rowH;
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg')
+    .attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+    .attr('role', 'img').attr('aria-label', `${sport}: percent with contact info by when they last played`);
+  const probe = svg.append('text').attr('font-size', 13);
+  let labelW = 0;
+  rows.forEach((r) => { probe.text(r.era); labelW = Math.max(labelW, probe.node().getComputedTextLength()); });
+  probe.text(wide ? '100% · 999 of 999' : '100%');
+  const valW = probe.node().getComputedTextLength();
+  probe.remove();
+  const x0 = Math.ceil(labelW) + 12;
+  const bw = Math.max(40, W - x0 - Math.ceil(valW) - 20);
+  const pctText = (d) => (pctOf.get(d.era) === null || pctOf.get(d.era) === undefined ? '—' : `${pctOf.get(d.era)}%`);
+  const g = svg.selectAll('g.ard-erarow').data(rows).join('g')
+    .attr('class', 'ard-erarow')
+    .attr('transform', (d, i) => `translate(0,${i * rowH})`);
+  g.append('rect').attr('x', 0).attr('y', 0).attr('width', W).attr('height', rowH).style('fill', 'transparent');
+  g.append('text').attr('x', x0 - 10).attr('y', 18).attr('text-anchor', 'end').attr('font-size', 13)
+    .style('fill', 'var(--color-fg)').text((d) => d.era);
+  g.append('rect').attr('x', x0).attr('y', 7).attr('width', bw).attr('height', 14).attr('rx', 2)
+    .style('fill', 'var(--color-border-line)').style('opacity', 0.6);
+  g.append('rect').attr('x', x0).attr('y', 7).attr('height', 14).attr('rx', 2)
+    .attr('width', (d) => (d.athletes > 0 ? (d.with_contact / d.athletes) * bw : 0))
+    .style('fill', app.colors[0]);
+  const val = g.append('text').attr('x', x0 + bw + 10).attr('y', 18).attr('font-size', 13).style('fill', 'var(--color-fg)');
+  val.append('tspan').attr('font-weight', 600).text(pctText);
+  if (wide) val.append('tspan').style('fill', 'var(--color-fg-muted)').text((d) => (d.athletes > 0 ? ` · ${fmt(d.with_contact)} of ${fmt(d.athletes)}` : ' · no athletes'));
+  const tip = tipIn(el);
+  g.on('mousemove', (event, d) => tip.show(event.clientX, event.clientY, d.era,
+      d.athletes > 0 ? `${fmt(d.with_contact)} of ${fmt(d.athletes)} have contact info (${pctText(d)})` : 'No athletes in this period',
+      d.athletes > 0 ? `${fmt(d.athletes - d.with_contact)} still missing` : null))
+    .on('mouseleave', () => tip.hide());
+});
+
+app.draw('checks-rows', (tb) => {
+  const st = stateOf('checks');
+  if (st !== 'ok') {
+    if (st === 'fail') {
+      const tr = document.createElement('tr');
+      const td = document.createElement('td');
+      td.colSpan = 3;
+      td.className = 'ard-fail';
+      td.textContent = 'This list couldn’t load.';
+      tr.appendChild(td);
+      tb.replaceChildren(tr);
+    } else {
+      tb.replaceChildren();
+    }
+    return;
+  }
+  tb.replaceChildren(...app.data('checks').data.map((r) => {
+    const tr = document.createElement('tr');
+    ['sport', 'who', 'what'].forEach((k) => {
+      const td = document.createElement('td');
+      td.textContent = r[k];
+      tr.appendChild(td);
+    });
+    return tr;
+  }));
+});
+
+document.querySelectorAll('.ard-clear').forEach((b) => b.addEventListener('click', () => app.setParams({ sport: null })));
+app.onData(() => {
+  const one = !!picked();
+  document.querySelectorAll('.ard-if-all').forEach((e) => { e.hidden = one; });
+  document.querySelectorAll('.ard-if-one').forEach((e) => { e.hidden = !one; });
+  document.querySelectorAll('.ard-clear').forEach((b) => { b.hidden = !one; });
+  const colors = [app.colors[0], app.colors[1] || app.colors[0], 'var(--cds-chart-muted)'];
+  [1, 2, 3].forEach((i) => document.querySelectorAll('.ard-sw-' + i).forEach((s) => { s.style.backgroundColor = colors[i - 1]; }));
+});
+</script>
+<script>app.start();</script>
+</body>
+</html>

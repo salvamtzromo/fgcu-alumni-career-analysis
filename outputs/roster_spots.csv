@@ -1,0 +1,1915 @@
+person_id,sport,source_ref,full_name,first_season,last_season,seasons_listed,letters,grad_term,major,uin
+994,Baseball,BASE:2,Kevin Abbott,2005,2005,1,1,Fall 2007,Criminal Justice,819726426
+995,Baseball,BASE:3,Diego Acosta,2016,2019,4,4,Fall 2019,Economics,814871565
+996,Baseball,BASE:4,Hunter Acosta,2018,2019,2,2,Fall 2020,Nursing,812334896
+997,Baseball,BASE:5,Luis Acosta,2001,2003,3,3,Fall 2003,Management,816115193
+998,Baseball,BASE:6,Luis Alvarez,2020,2020,1,1,Fall 2022,Communication,818452899
+999,Baseball,BASE:7,Marcus Alvarez,2024,2026,3,3,Fall 2026,Biology,815403726
+1000,Baseball,BASE:8,Mason Alvarez,2019,2022,4,4,Summer 2023,Economics,817579065
+1001,Baseball,BASE:9,Miles Alvarez,2003,2006,4,4,Spring 2006,Accounting,812648730
+1002,Baseball,BASE:10,Sean Alvarez,2013,2014,2,2,Fall 2014,Computer Science,816709672
+1003,Baseball,BASE:11,Carlos Baker,2000,2003,4,4,Spring 2003,Supply Chain Management,814138834
+1004,Baseball,BASE:12,Chris Baker,2002,2004,3,3,Summer 2005,Finance,818037297
+1005,Baseball,BASE:13,David Baker,2011,2014,4,4,n/a,Health Science,814992611
+1006,Baseball,BASE:14,Isaac Baker,2005,2008,4,4,n/a,Communication,814850032
+1007,Baseball,BASE:15,Liam Baker,2003,2005,3,3,Spring 2006,Criminal Justice,815225193
+1008,Baseball,BASE:16,Luis Baker,2011,2013,3,3,Fall 2015,Criminal Justice,819712946
+1009,Baseball,BASE:17,Trey Baker,2011,2011,1,1,n/a,Management,817804834
+1010,Baseball,BASE:18,Tyler Baker,2005,2008,4,4,Fall 2008,Economics,813459621
+1011,Baseball,BASE:19,Diego Bennett,2015,2015,1,1,Spring 2015,Hospitality Management,819986395
+1012,Baseball,BASE:20,Eric Bennett,2014,2015,2,2,Summer 2017,Civil Engineering,815220526
+1013,Baseball,BASE:21,Gabe Bennett,2022,2023,2,2,n/a,Hospitality Management,815996713
+1014,Baseball,BASE:22,Grant Bennett,2013,2015,3,3,n/a,Civil Engineering,812654211
+1015,Baseball,BASE:23,Matt Bennett,2025,2025,1,1,Summer 2025,Economics,816549612
+1016,Baseball,BASE:24,Nate Bennett,2020,2022,3,3,Summer 2024,Finance,810860072
+1017,Baseball,BASE:25,Theo Bennett,2009,2012,4,4,Summer 2012,Psychology,811090672
+1018,Baseball,BASE:26,Wes Bennett,2018,2021,4,4,Fall 2022,Nursing,813160762
+1019,Baseball,BASE:27,Brandon Brandt,2021,2021,1,1,Summer 2022,Economics,811185553
+1020,Baseball,BASE:28,Bryce Brandt,2013,2016,4,4,Fall 2016,Biology,811090826
+1021,Baseball,BASE:29,Cole Brandt,2020,2023,4,4,Spring 2024,Exercise Science,812302231
+1022,Baseball,BASE:30,Jose Brandt,2012,2012,1,1,Summer 2012,Nursing,817737976
+1023,Baseball,BASE:31,Mason Brandt,2016,2019,4,4,Fall 2019,Supply Chain Management,818649596
+1024,Baseball,BASE:32,Nate Brandt,2009,2011,3,3,Fall 2012,Management,812719250
+1025,Baseball,BASE:33,Andre Brooks,2006,2009,4,4,n/a,Nursing,814060193
+1026,Baseball,BASE:34,Cameron Brooks,2006,2006,1,1,n/a,Supply Chain Management,812237783
+1027,Baseball,BASE:35,Hunter Brooks,2016,2018,3,3,Summer 2018,Criminal Justice,815077809
+1028,Baseball,BASE:36,Owen Brooks,2024,2026,3,3,Fall 2026,Health Science,814484294
+1029,Baseball,BASE:37,Parker Brooks,2013,2015,3,3,Spring 2015,Communication,813042648
+1030,Baseball,BASE:38,Jake Bryant,2023,2024,2,2,Fall 2026,Nursing,812382199
+1031,Baseball,BASE:39,Derek Caldwell,2022,2024,3,3,Summer 2024,Marketing,814262137
+1032,Baseball,BASE:40,Dylan Caldwell,2019,2021,3,3,Summer 2023,Civil Engineering,811050994
+1033,Baseball,BASE:41,Eli Caldwell,2013,2013,1,1,Summer 2015,Finance,812818689
+1034,Baseball,BASE:42,Jordan Caldwell,2005,2008,4,4,Fall 2008,Supply Chain Management,811646130
+1035,Baseball,BASE:43,Max Caldwell,2014,2015,2,2,Summer 2015,Integrated Studies,816381894
+1036,Baseball,BASE:44,Brandon Castillo,2023,2025,3,3,Spring 2025,Hospitality Management,819232645
+1037,Baseball,BASE:45,Parker Castillo,2023,2026,4,4,Fall 2026,Psychology,813221388
+1038,Baseball,BASE:46,Felipe Chen,2013,2013,1,1,Summer 2014,Hospitality Management,815324495
+1039,Baseball,BASE:47,Evan Coleman,2009,2011,3,3,Spring 2011,Nursing,813486716
+1040,Baseball,BASE:48,Grant Coleman,2002,2005,4,4,Fall 2006,Marketing,810171300
+1041,Baseball,BASE:49,Jake Coleman,2010,2013,4,4,Fall 2013,Biology,819927767
+1042,Baseball,BASE:50,Dante Collins,2009,2010,2,2,Summer 2011,Integrated Studies,817466287
+1043,Baseball,BASE:51,Ethan Collins,2020,2023,4,4,Fall 2024,Economics,818341058
+1044,Baseball,BASE:52,Tommy Collins,2008,2010,3,3,Summer 2010,Economics,819859796
+1045,Baseball,BASE:53,Eric Cruz,2019,2022,4,4,Fall 2023,Criminal Justice,819455470
+1046,Baseball,BASE:54,Reid Cruz,2006,2008,3,3,Spring 2009,Nursing,816097184
+1047,Baseball,BASE:55,Chris Dalton,2026,2026,1,1,Fall 2026,Economics,819359830
+1048,Baseball,BASE:56,Eli Dalton,2006,2008,3,3,n/a,Accounting,813468347
+1049,Baseball,BASE:57,Eric Dalton,2016,2018,3,3,Spring 2018,Health Science,815094712
+1050,Baseball,BASE:58,Josh Dalton,2006,2009,4,4,Spring 2009,Integrated Studies,817896634
+1051,Baseball,BASE:59,Logan Dalton,2010,2011,2,2,Spring 2012,Exercise Science,818483490
+1052,Baseball,BASE:60,Matt Dalton,2022,2023,2,2,Fall 2023,Psychology,816690487
+1053,Baseball,BASE:61,Theo Dalton,2004,2007,4,4,Fall 2007,Finance,817723211
+1054,Baseball,BASE:62,Blake Diaz,2008,2009,2,2,Summer 2011,Communication,813964757
+1055,Baseball,BASE:63,Felipe Diaz,2017,2019,3,3,Fall 2019,Marketing,813823389
+1056,Baseball,BASE:64,Jalen Diaz,2024,2024,1,1,Fall 2024,Criminal Justice,CHECK MANUALLY
+1057,Baseball,BASE:65,Nate Diaz,2018,2019,2,2,Summer 2019,Nursing,815173971
+1058,Baseball,BASE:66,Ethan Dixon,2023,2025,3,3,Spring 2025,Economics,810735963
+1059,Baseball,BASE:67,Lucas Dixon,2018,2019,2,2,Spring 2019,Communication,819139986
+1060,Baseball,BASE:68,Tommy Dixon,2022,2023,2,2,Summer 2023,Criminal Justice,818777917
+1061,Baseball,BASE:69,Victor Dixon,2015,2017,3,3,n/a,Biology,810127051
+1062,Baseball,BASE:70,Ryan Duarte,2012,2015,4,4,Summer 2015,Marketing,818775159
+1063,Baseball,BASE:71,Sean Duarte,2019,2020,2,2,Spring 2022,Supply Chain Management,818555997
+1064,Baseball,BASE:72,Tyler Duarte,2011,2012,2,2,Spring 2013,Accounting,813688175
+1065,Baseball,BASE:73,Cole Ellis,2010,2013,4,4,Fall 2013,Biology,818688786
+1066,Baseball,BASE:74,Connor Ellis,2006,2006,1,1,Spring 2006,Elementary Education,812331094
+1067,Baseball,BASE:75,Jalen Ellis,2005,2005,1,1,Summer 2006,Nursing,819821130
+1068,Baseball,BASE:76,Miles Ellis,2023,2024,2,2,Fall 2024,Communication,816068272
+1069,Baseball,BASE:77,Omar Evans,2006,2006,1,1,Fall 2007,Psychology,CHECK MANUALLY
+1070,Baseball,BASE:78,Owen Evans,2026,2026,1,1,Fall 2026,Exercise Science,812548073
+1071,Baseball,BASE:79,Ben Fischer,2022,2025,4,4,Spring 2025,Civil Engineering,815254507
+1072,Baseball,BASE:80,Cole Fischer,2021,2022,2,2,Spring 2024,Economics,815979364
+1073,Baseball,BASE:81,Jake Fischer,2009,2009,1,1,Fall 2010,Accounting,819799721
+1074,Baseball,BASE:82,Pablo Fleming,2012,2012,1,1,Spring 2014,Biology,811167536
+1075,Baseball,BASE:83,Felipe Flores,2020,2023,4,4,Summer 2023,Marketing,815289357
+1076,Baseball,BASE:84,Wes Foster,2008,2010,3,3,Spring 2010,Accounting,811821974
+1077,Baseball,BASE:85,Bryce Garcia,2017,2018,2,2,Summer 2018,Civil Engineering,812675114
+1078,Baseball,BASE:86,Eli Garcia,2014,2016,3,3,Summer 2017,Criminal Justice,817039473
+1079,Baseball,BASE:87,Reid Garcia,2005,2008,4,4,n/a,Nursing,CHECK MANUALLY
+1080,Baseball,BASE:88,Aaron Gibson,2005,2007,3,3,n/a,Health Science,817773476
+1081,Baseball,BASE:89,Ben Gibson,2002,2004,3,3,Fall 2004,Accounting,817221122
+1082,Baseball,BASE:90,Dylan Gibson,2015,2017,3,3,n/a,Integrated Studies,815565286
+1083,Baseball,BASE:91,Grant Gibson,2024,2025,2,2,Summer 2025,Civil Engineering,813319247
+1084,Baseball,BASE:92,Jake Gibson,2024,2026,3,3,Fall 2026,Psychology,817881565
+1085,Baseball,BASE:93,Bryce Gomez,2011,2014,4,4,Spring 2014,Civil Engineering,811241080
+1086,Baseball,BASE:94,Omar Gomez,2009,2011,3,3,Summer 2011,Nursing,818641010
+1087,Baseball,BASE:95,Caleb Grant,2005,2006,2,2,n/a,Accounting,815438235
+1088,Baseball,BASE:96,Gabe Grant,2016,2017,2,2,n/a,Accounting,810892230
+1089,Baseball,BASE:97,Hunter Grant,2017,2020,4,4,Spring 2021,Marketing,819524336
+1090,Baseball,BASE:98,Jake Grant,2007,2009,3,3,n/a,Finance,813423747
+1091,Baseball,BASE:99,Eli Griffin,2015,2015,1,1,Summer 2015,Psychology,810668623
+1092,Baseball,BASE:100,Grant Griffin,2013,2013,1,1,Spring 2014,Nursing,817502447
+1093,Baseball,BASE:101,Omar Griffin,2004,2005,2,2,n/a,Elementary Education,817313523
+1094,Baseball,BASE:102,Reid Griffin,2012,2015,4,4,Fall 2017,Communication,811375742
+1095,Baseball,BASE:103,Victor Griffin,2021,2021,1,1,Spring 2021,Economics,814681552
+1096,Baseball,BASE:104,Andre Hale,2023,2025,3,3,Summer 2026,Computer Science,819885067
+1097,Baseball,BASE:105,Connor Hale,2016,2017,2,2,Fall 2017,Communication,818575122
+1098,Baseball,BASE:106,Jack Hale,2016,2019,4,4,Spring 2021,Computer Science,814843345
+1099,Baseball,BASE:107,Jose Hale,2004,2007,4,4,Spring 2009,Hospitality Management,819624483
+1100,Baseball,BASE:108,Omar Hale,2006,2007,2,2,Fall 2008,Computer Science,815476560
+1101,Baseball,BASE:109,Miles Hansen,2025,2026,2,2,Summer 2026,Criminal Justice,818042876
+1102,Baseball,BASE:110,Adrian Hayes,2026,2026,1,1,Spring 2026,Economics,819215577
+1103,Baseball,BASE:111,Lucas Hayes,2011,2011,1,1,Fall 2011,Supply Chain Management,818965012
+1104,Baseball,BASE:112,Parker Hayes,2006,2009,4,4,Summer 2009,Criminal Justice,812984591
+1105,Baseball,BASE:113,Lucas Herrera,2008,2011,4,4,Fall 2012,Supply Chain Management,817348055
+1106,Baseball,BASE:114,Adrian Holland,2003,2006,4,4,n/a,Health Science,814148924
+1107,Baseball,BASE:115,Eric Holland,2017,2017,1,1,Fall 2018,Marketing,812285632
+1108,Baseball,BASE:116,Isaac Holland,2010,2011,2,2,Summer 2012,Biology,817639348
+1109,Baseball,BASE:117,Cameron Hughes,2006,2009,4,4,n/a,Health Science,812678851
+1110,Baseball,BASE:118,Grant Hughes,2005,2008,4,4,n/a,Management,813235136
+1111,Baseball,BASE:119,Kevin Hughes,2004,2004,1,1,n/a,Criminal Justice,812603268
+1112,Baseball,BASE:120,Pablo Hughes,2019,2022,4,4,Spring 2022,Accounting,816753973
+1113,Baseball,BASE:121,Brandon Ibarra,2018,2019,2,2,Summer 2019,Integrated Studies,814096335
+1114,Baseball,BASE:122,Chris Jansen,2007,2010,4,4,Spring 2010,Psychology,817149206
+1115,Baseball,BASE:123,Kevin Jansen,2004,2007,4,4,Fall 2008,Integrated Studies,812879704
+1116,Baseball,BASE:124,Kyle Jansen,2019,2020,2,2,Summer 2020,Management,810175289
+1117,Baseball,BASE:125,Max Jordan,2010,2012,3,3,n/a,Economics,818292617
+1118,Baseball,BASE:126,Parker Jordan,2016,2018,3,3,Fall 2018,Accounting,819783872
+1119,Baseball,BASE:127,Wes Jordan,2007,2010,4,4,n/a,Criminal Justice,812358342
+1120,Baseball,BASE:128,Isaac Keller,2022,2024,3,4,Spring 2024,Integrated Studies,NO MATCH
+1121,Baseball,BASE:129,Sam Keller,2008,2008,1,1,Spring 2008,Marketing,811943419
+1122,Baseball,BASE:130,Sean Keller,2009,2009,1,1,Summer 2009,Management,811257518
+1123,Baseball,BASE:131,Jake Kim,2006,2007,2,2,n/a,Exercise Science,810189881
+1124,Baseball,BASE:132,Sean Kim,2016,2019,4,4,n/a,Finance,813078580
+1125,Baseball,BASE:133,Carlos Klein,2008,2011,4,4,Spring 2012,Nursing,812240712
+1126,Baseball,BASE:134,Evan Klein,2014,2017,4,4,Spring 2017,Criminal Justice,816179773
+1127,Baseball,BASE:135,Kyle Klein,2019,2022,4,4,Fall 2022,Exercise Science,814558205
+1128,Baseball,BASE:136,Tommy Klein,2008,2008,1,1,n/a,Criminal Justice,NO MATCH
+1129,Baseball,BASE:137,Blake Lambert,2007,2009,3,3,n/a,Economics,819977596
+1130,Baseball,BASE:138,Bryce Lambert,2022,2025,4,4,Fall 2025,Criminal Justice,812318024
+1131,Baseball,BASE:139,Sam Lambert,2006,2007,2,2,n/a,Elementary Education,810137932
+1132,Baseball,BASE:140,Theo Lambert,2023,2025,3,3,n/a,Marketing,816674674
+1133,Baseball,BASE:141,Carlos Larsen,2017,2019,3,3,Spring 2020,Elementary Education,811238373
+1134,Baseball,BASE:142,Diego Larsen,2018,2021,4,4,Spring 2021,Biology,814875987
+1135,Baseball,BASE:143,Ethan Larsen,2006,2006,1,1,n/a,Psychology,813315201
+1136,Baseball,BASE:144,Reid Larsen,2013,2016,4,4,Spring 2017,Health Science,816225682
+1137,Baseball,BASE:145,Ryan Larsen,2020,2023,4,4,Spring 2024,Exercise Science,818823417
+1138,Baseball,BASE:146,Wes Larsen,2004,2005,2,2,n/a,Elementary Education,813411935
+1139,Baseball,BASE:147,Diego Lopez,2024,2024,1,1,Spring 2025,Elementary Education,812838917
+1140,Baseball,BASE:148,Evan Lowe,2009,2011,3,3,Summer 2013,Health Science,816623867
+1141,Baseball,BASE:149,Felipe Lowe,2006,2007,2,2,Fall 2008,Civil Engineering,813313491
+1142,Baseball,BASE:150,Dylan Marsh,2010,2010,1,1,Fall 2010,Economics,811858096
+1143,Baseball,BASE:151,Josh Marsh,2008,2008,1,1,Fall 2008,Accounting,812259810
+1144,Baseball,BASE:152,Noah Marsh,2023,2026,4,4,Spring 2026,Management,813262966
+1145,Baseball,BASE:153,Trey Marsh,2014,2017,4,4,Fall 2017,Psychology,818061907
+1146,Baseball,BASE:154,Daniel Martin,2024,2026,3,3,Spring 2028,Civil Engineering,815594478
+1147,Baseball,BASE:155,Mason Martin,2007,2009,3,3,n/a,Finance,815574030
+1148,Baseball,BASE:156,Mateo Martin,2002,2003,2,2,Summer 2004,Psychology,814285483
+1149,Baseball,BASE:157,Sean Martin,2017,2018,2,2,Fall 2018,Psychology,810637777
+1150,Baseball,BASE:158,Theo Martin,2015,2017,3,3,Fall 2017,Nursing,810355003
+1151,Baseball,BASE:159,Victor Martin,2007,2008,2,2,n/a,Psychology,818313192
+1152,Baseball,BASE:160,Zach Martin,2012,2012,1,1,Summer 2012,Exercise Science,814674843
+1153,Baseball,BASE:161,Derek Medina,2021,2024,4,4,Summer 2026,Elementary Education,816624724
+1154,Baseball,BASE:162,Isaac Medina,2002,2005,4,4,Fall 2005,Communication,814708162
+1155,Baseball,BASE:163,Max Medina,2008,2011,4,4,Summer 2012,Hospitality Management,812936385
+1156,Baseball,BASE:164,Tommy Medina,2015,2016,2,2,Summer 2016,Communication,811093234
+1157,Baseball,BASE:165,Caleb Meyer,2011,2012,2,2,Summer 2013,Accounting,813057213
+1158,Baseball,BASE:166,Carlos Meyer,2017,2018,2,2,Spring 2019,Nursing,819060704
+1159,Baseball,BASE:167,Josh Meyer,2022,2025,4,4,Spring 2026,Biology,813365352
+1160,Baseball,BASE:168,Liam Meyer,2018,2021,4,4,Summer 2022,Accounting,810670034
+1161,Baseball,BASE:169,Trey Meyer,2021,2023,3,3,Spring 2023,Integrated Studies,816378769
+1162,Baseball,BASE:170,Andre Miller,2019,2021,3,3,Spring 2021,Elementary Education,813825037
+1163,Baseball,BASE:171,Bryce Miller,2011,2012,2,2,Spring 2012,Health Science,812972021
+1164,Baseball,BASE:172,David Miller,2021,2024,4,4,n/a,Integrated Studies,817169932
+1165,Baseball,BASE:173,Eric Miller,2025,2026,2,2,Spring 2026,Integrated Studies,810396076
+1166,Baseball,BASE:174,Miles Miller,2015,2016,2,2,Summer 2016,Civil Engineering,813563596
+1167,Baseball,BASE:175,Noah Miller,2016,2018,3,3,Summer 2020,Psychology,815675526
+1168,Baseball,BASE:176,Alex Molina,2010,2010,1,1,Fall 2011,Integrated Studies,810493659
+1169,Baseball,BASE:177,Isaac Molina,2006,2006,1,1,Spring 2008,Criminal Justice,810094510
+1170,Baseball,BASE:178,Josh Moreno,2005,2005,1,1,Summer 2005,Criminal Justice,812139901
+1171,Baseball,BASE:179,Sean Moreno,2004,2007,4,4,Spring 2009,Health Science,811495145
+1172,Baseball,BASE:180,Theo Moreno,2021,2023,3,3,Spring 2024,Computer Science,815885654
+1173,Baseball,BASE:181,Bryce Murphy,2017,2020,4,4,Fall 2022,Health Science,813153382
+1174,Baseball,BASE:182,Miles Murphy,2024,2026,3,3,Fall 2026,Exercise Science,815134836
+1175,Baseball,BASE:183,Theo Murphy,2017,2019,3,3,Spring 2021,Nursing,815905219
+1176,Baseball,BASE:184,Tommy Murphy,2006,2007,2,2,Summer 2007,Economics,814005736
+1177,Baseball,BASE:185,Jalen Nash,2002,2003,2,2,n/a,Nursing,815476551
+1178,Baseball,BASE:186,Jordan Nash,2007,2008,2,2,Spring 2009,Exercise Science,811414073
+1179,Baseball,BASE:187,Chase Nguyen,2007,2010,4,4,Spring 2010,Marketing,812702852
+1180,Baseball,BASE:188,Eli Nguyen,2004,2005,2,2,Fall 2005,Economics,816240110
+1181,Baseball,BASE:189,Eric Nguyen,2007,2007,1,1,n/a,Accounting,817187693
+1182,Baseball,BASE:190,Nate Nguyen,2003,2006,4,4,Fall 2007,Accounting,817812949
+1183,Baseball,BASE:191,Cameron Novak,2010,2010,1,1,Fall 2011,Integrated Studies,815134001
+1184,Baseball,BASE:192,Adrian Ortiz,2004,2006,3,3,Spring 2006,Integrated Studies,815209670
+1185,Baseball,BASE:193,Chase Ortiz,2009,2012,4,4,Summer 2013,Elementary Education,812640800
+1186,Baseball,BASE:194,Eric Ortiz,2021,2021,1,1,Summer 2023,Accounting,819435164
+1187,Baseball,BASE:195,Evan Ortiz,2010,2011,2,2,Summer 2011,Economics,817048292
+1188,Baseball,BASE:196,Zach Ortiz,2003,2006,4,4,Fall 2006,Management,817524851
+1189,Baseball,BASE:197,Adrian Owens,2002,2004,3,3,Fall 2004,Exercise Science,817858298
+1190,Baseball,BASE:198,Ben Owens,2003,2004,2,2,n/a,Finance,814047464
+1191,Baseball,BASE:199,Jake Owens,2014,2015,2,2,Spring 2015,Nursing,818070184
+1192,Baseball,BASE:200,Luis Owens,2016,2016,1,1,Spring 2018,Health Science,819491163
+1193,Baseball,BASE:201,Matt Owens,2003,2004,2,2,Fall 2005,Integrated Studies,811750556
+1194,Baseball,BASE:202,Noah Owens,2013,2014,2,2,Spring 2014,Exercise Science,811559131
+1195,Baseball,BASE:203,Trey Owens,2004,2007,4,4,n/a,Computer Science,813813299
+1196,Baseball,BASE:204,Dylan Perez,2002,2003,2,2,n/a,Criminal Justice,812285652
+1197,Baseball,BASE:205,Lucas Perez,2007,2009,3,3,Fall 2010,Hospitality Management,810643511
+1198,Baseball,BASE:206,Nate Perez,2015,2015,1,1,Fall 2016,Exercise Science,810287022
+1199,Baseball,BASE:207,Blake Porter,2013,2013,1,1,Spring 2013,Management,818355864
+1200,Baseball,BASE:208,Chris Porter,2021,2022,2,2,n/a,Supply Chain Management,818549245
+1201,Baseball,BASE:209,Matt Porter,2011,2013,3,3,Spring 2014,Computer Science,814261585
+1202,Baseball,BASE:210,Wes Porter,2025,2025,1,1,Summer 2025,Biology,815267974
+1203,Baseball,BASE:211,Julian Quinn,2022,2023,2,2,Summer 2023,Management,817022483
+1204,Baseball,BASE:212,Kevin Quinn,2016,2016,1,1,Fall 2016,Civil Engineering,813119576
+1205,Baseball,BASE:213,Nick Quinn,2012,2013,2,2,n/a,Management,810938356
+1206,Baseball,BASE:214,Pablo Quinn,2012,2013,2,2,Summer 2014,Criminal Justice,813052830
+1207,Baseball,BASE:215,Felipe Ramos,2003,2004,2,2,n/a,Finance,819166070
+1208,Baseball,BASE:216,Liam Ramos,2017,2020,4,4,Spring 2021,Nursing,812543868
+1209,Baseball,BASE:217,Reid Ramos,2003,2006,4,4,Spring 2006,Management,815518586
+1210,Baseball,BASE:218,Trey Ramos,2022,2023,2,2,Fall 2024,Criminal Justice,815848870
+1211,Baseball,BASE:219,Adrian Reed,2003,2005,3,3,Spring 2006,Accounting,813272709
+1212,Baseball,BASE:220,Jose Reed,2007,2010,4,4,Summer 2011,Management,818357795
+1213,Baseball,BASE:221,Ryan Reed,2007,2008,2,2,Spring 2008,Psychology,813368735
+1214,Baseball,BASE:222,Aaron Reyes,2001,2003,3,3,Summer 2004,Supply Chain Management,816003716
+1215,Baseball,BASE:223,Eli Reyes,2004,2004,1,1,Spring 2005,Psychology,817093397
+1216,Baseball,BASE:224,Noah Reyes,2020,2023,4,4,n/a,Management,816386030
+1217,Baseball,BASE:225,Dante Rios,2025,2026,2,2,Spring 2027,Civil Engineering,811988429
+1218,Baseball,BASE:226,Owen Rios,2016,2017,2,2,Spring 2017,Biology,817815155
+1219,Baseball,BASE:227,Victor Rios,2022,2025,4,4,Fall 2026,Management,818384132
+1220,Baseball,BASE:228,Diego Rivera,2020,2021,2,2,Fall 2023,Psychology,819276294
+1221,Baseball,BASE:229,Felipe Rojas,2009,2011,3,3,Spring 2011,Marketing,819490227
+1222,Baseball,BASE:230,Julian Rojas,2003,2004,2,2,n/a,Economics,815926164
+1223,Baseball,BASE:231,Omar Rojas,2011,2011,1,1,Fall 2012,Health Science,814982555
+1224,Baseball,BASE:232,Cole Russo,2022,2024,3,3,Summer 2025,Economics,814236979
+1225,Baseball,BASE:233,Eli Russo,2018,2018,1,1,Fall 2018,Economics,812939738
+1226,Baseball,BASE:234,Evan Russo,2014,2015,2,2,Summer 2015,Exercise Science,814401452
+1227,Baseball,BASE:235,Eric Sanders,2017,2020,4,4,Spring 2020,Elementary Education,811005632
+1228,Baseball,BASE:236,Evan Sanders,2017,2018,2,2,n/a,Integrated Studies,818060053
+1229,Baseball,BASE:237,Isaac Sanders,2023,2026,4,4,Spring 2026,Health Science,814105520
+1230,Baseball,BASE:238,Jalen Sanders,2009,2011,3,3,Summer 2011,Integrated Studies,819727577
+1231,Baseball,BASE:239,Miles Sanders,2006,2007,2,2,Summer 2009,Health Science,810533115
+1232,Baseball,BASE:240,Reid Sanders,2023,2025,3,3,Fall 2025,Marketing,819960209
+1233,Baseball,BASE:241,Gabe Santos,2017,2017,1,1,n/a,Marketing,813518739
+1234,Baseball,BASE:242,Miles Santos,2006,2008,3,3,Fall 2009,Communication,817794727
+1235,Baseball,BASE:243,Theo Santos,2013,2015,3,3,n/a,Psychology,817682770
+1236,Baseball,BASE:244,Cameron Schmidt,2005,2005,1,1,n/a,Hospitality Management,813940833
+1237,Baseball,BASE:245,David Schmidt,2004,2006,3,3,n/a,Marketing,813582346
+1238,Baseball,BASE:246,Derek Schmidt,2011,2012,2,2,Summer 2013,Computer Science,817313801
+1239,Baseball,BASE:247,Diego Schmidt,2008,2008,1,1,Summer 2009,Economics,819034073
+1240,Baseball,BASE:248,Eric Shaw,2012,2015,4,4,Spring 2016,Accounting,812955183
+1241,Baseball,BASE:249,Felipe Shaw,2000,2003,4,4,Spring 2003,Computer Science,812481746
+1242,Baseball,BASE:250,Tommy Shaw,2023,2025,3,3,Fall 2026,Criminal Justice,815019211
+1243,Baseball,BASE:251,Aaron Silva,2009,2012,4,4,Summer 2012,Management,810712817
+1244,Baseball,BASE:252,Dante Silva,2026,2026,1,1,Fall 2026,Finance,817850524
+1245,Baseball,BASE:253,Hunter Sims,2024,2026,3,3,Fall 2026,Finance,817875992
+1246,Baseball,BASE:254,Kyle Sims,2013,2016,4,4,Fall 2017,Biology,810737849
+1247,Baseball,BASE:255,Omar Sims,2016,2018,3,3,Spring 2019,Nursing,818292121
+1248,Baseball,BASE:256,Diego Soto,2024,2026,3,3,Summer 2026,Criminal Justice,813474850
+1249,Baseball,BASE:257,Bryce Stone,2019,2022,4,4,Fall 2022,Elementary Education,817406608
+1250,Baseball,BASE:258,Kyle Stone,2016,2018,3,3,Spring 2019,Elementary Education,816428695
+1251,Baseball,BASE:259,Liam Stone,2012,2015,4,4,Summer 2015,Health Science,818786605
+1252,Baseball,BASE:260,Lucas Stone,2017,2019,3,3,Fall 2019,Health Science,816651344
+1253,Baseball,BASE:261,Reid Stone,2016,2016,1,1,Summer 2018,Health Science,810582571
+1254,Baseball,BASE:262,Jake Sullivan,2010,2011,2,2,Summer 2012,Management,811497842
+1255,Baseball,BASE:263,Jordan Sullivan,2013,2014,2,2,Summer 2014,Marketing,819933434
+1256,Baseball,BASE:264,Jose Sullivan,2020,2021,2,2,Summer 2023,Economics,810481553
+1257,Baseball,BASE:265,Logan Sullivan,2020,2023,4,4,Summer 2024,Criminal Justice,815593798
+1258,Baseball,BASE:266,Nate Sullivan,2004,2006,3,3,n/a,Biology,813299893
+1259,Baseball,BASE:267,Parker Sullivan,2010,2012,3,3,Summer 2014,Biology,819462383
+1260,Baseball,BASE:268,Blake Tate,2005,2008,4,4,Summer 2008,Health Science,819142664
+1261,Baseball,BASE:269,Connor Tate,2023,2026,4,4,Summer 2026,Nursing,810199604
+1262,Baseball,BASE:270,Diego Tate,2024,2025,2,2,Fall 2025,Computer Science,813076978
+1263,Baseball,BASE:271,Josh Tate,2011,2014,4,4,n/a,Accounting,816917784
+1264,Baseball,BASE:272,Luis Tate,2009,2009,1,1,n/a,Elementary Education,811466961
+1265,Baseball,BASE:273,Mason Tate,2019,2022,4,4,Spring 2023,Exercise Science,817040406
+1266,Baseball,BASE:274,Sam Tate,2024,2024,1,1,Fall 2025,Hospitality Management,817305988
+1267,Baseball,BASE:275,Cole Torres,2020,2023,4,4,Summer 2023,Elementary Education,815696101
+1268,Baseball,BASE:276,Derek Torres,2009,2012,4,4,Fall 2012,Marketing,CHECK MANUALLY
+1269,Baseball,BASE:277,Diego Torres,2003,2006,4,4,Summer 2007,Supply Chain Management,818037873
+1270,Baseball,BASE:278,Dylan Torres,2013,2014,2,2,Spring 2015,Communication,816026350
+1271,Baseball,BASE:279,Jose Torres,2017,2018,2,2,Summer 2020,Management,816812992
+1272,Baseball,BASE:280,Derek Tucker,2013,2016,4,4,Fall 2017,Management,813230911
+1273,Baseball,BASE:281,Owen Tucker,2003,2004,2,2,Summer 2005,Supply Chain Management,814921222
+1274,Baseball,BASE:282,Zach Vargas,2022,2023,2,2,Fall 2025,Marketing,817401018
+1275,Baseball,BASE:283,Aaron Vega,2023,2026,4,4,Spring 2028,Management,815319529
+1276,Baseball,BASE:284,Ryan Vega,2013,2013,1,1,Summer 2013,Hospitality Management,814608206
+1277,Baseball,BASE:285,Sam Vega,2021,2024,4,4,Summer 2024,Supply Chain Management,817209598
+1278,Baseball,BASE:286,Ben Wagner,2007,2010,4,4,n/a,Criminal Justice,814251408
+1279,Baseball,BASE:287,Felipe Wagner,2019,2021,3,3,Summer 2021,Accounting,812024382
+1280,Baseball,BASE:288,Blake Walsh,2016,2019,4,4,n/a,Civil Engineering,NO MATCH
+1281,Baseball,BASE:289,Grant Walsh,2021,2021,1,1,Summer 2023,Health Science,815153815
+1282,Baseball,BASE:290,Jack Walsh,2019,2022,4,4,Fall 2022,Biology,818717730
+1283,Baseball,BASE:291,Kyle Walsh,2025,2026,2,2,Spring 2026,Biology,810405003
+1284,Baseball,BASE:292,Brandon Ward,2017,2017,1,1,Fall 2018,Communication,814932859
+1285,Baseball,BASE:293,Bryce Ward,2008,2009,2,2,Summer 2009,Management,816651206
+1286,Baseball,BASE:294,Jalen Ward,2002,2005,4,4,Summer 2005,Accounting,818121892
+1287,Baseball,BASE:295,Marcus Ward,2009,2011,3,3,Spring 2011,Economics,818872529
+1288,Baseball,BASE:296,Nick Ward,2017,2017,1,1,Spring 2017,Exercise Science,814653300
+1289,Baseball,BASE:297,Alex Weber,2007,2008,2,2,Fall 2008,Marketing,813731726
+1290,Baseball,BASE:298,Cameron Weber,2005,2008,4,4,Fall 2008,Exercise Science,813918707
+1291,Baseball,BASE:299,Carlos Weber,2016,2017,2,2,Summer 2018,Management,811985853
+1292,Baseball,BASE:300,Miles Weber,2019,2019,1,1,Spring 2020,Nursing,815543516
+1293,Baseball,BASE:301,Chase Wells,2009,2012,4,4,Summer 2012,Biology,814107345
+1294,Baseball,BASE:302,Diego Wells,2015,2017,3,3,n/a,Accounting,812626644
+1295,Baseball,BASE:303,Jordan Wells,2016,2016,1,1,Summer 2016,Supply Chain Management,817266344
+1296,Baseball,BASE:304,Mason Wells,2015,2017,3,3,Fall 2018,Exercise Science,816537622
+1297,Baseball,BASE:305,Omar Wells,2023,2025,3,3,Fall 2026,Finance,816881127
+1298,Baseball,BASE:306,Owen Wells,2003,2004,2,2,Spring 2006,Computer Science,812764245
+1299,Baseball,BASE:307,Brandon West,2013,2015,3,3,Fall 2017,Criminal Justice,813337483
+1300,Baseball,BASE:308,Logan West,2008,2008,1,1,Summer 2010,Hospitality Management,814503542
+1301,Baseball,BASE:309,Isaac Wolfe,2012,2014,3,3,n/a,Elementary Education,819883492
+1302,Baseball,BASE:310,Liam Wolfe,2006,2009,4,4,n/a,Elementary Education,812912625
+1303,Baseball,BASE:311,Nate Wolfe,2004,2007,4,4,Fall 2007,Communication,810684164
+1304,Baseball,BASE:312,Jordan Young,2000,2003,4,4,Fall 2004,Criminal Justice,816881342
+1305,Baseball,BASE:313,Josh Young,2010,2013,4,4,n/a,Accounting,814131932
+1306,Baseball,BASE:314,Mason Young,2009,2011,3,3,n/a,Economics,818555039
+1307,Baseball,BASE:315,Derek Zimmer,2009,2009,1,1,n/a,Communication,812755292
+1308,Baseball,BASE:316,Evan Zimmer,2014,2015,2,2,n/a,Health Science,815070167
+1309,Baseball,BASE:317,Pablo Zimmer,2019,2019,1,1,Fall 2019,Management,813926815
+466,Beach volleyball,BVB:2,Isabel Abbott,2012,2015,4,4,Spring 2015,Economics,813793126
+1491,Beach volleyball,BVB:3,Hannah Acosta,2020,2023,4,4,Spring 2023,Management,815084794
+1492,Beach volleyball,BVB:4,Julia Acosta,2012,2015,4,4,Summer 2015,Psychology,814443269
+1493,Beach volleyball,BVB:5,Kendall Acosta,2015,2015,1,1,n/a,Integrated Studies,811402892
+1494,Beach volleyball,BVB:6,Isabel Baker,2017,2019,3,3,Fall 2019,Exercise Science,811208638
+1495,Beach volleyball,BVB:7,Leah Baker,2017,2019,3,3,Fall 2021,Exercise Science,815687642
+1496,Beach volleyball,BVB:8,Sofia Baker,2015,2018,4,4,n/a,Marketing,813891642
+474,Beach volleyball,BVB:9,Kylie Brooks,2019,2019,1,1,n/a,Biology,815281773
+476,Beach volleyball,BVB:10,Brianna Caldwell,2026,2026,1,1,Spring 2026,Nursing,818309711
+486,Beach volleyball,BVB:11,Sofia Cruz,2018,2019,2,2,Summer 2020,Nursing,811080686
+488,Beach volleyball,BVB:12,Sofia Diaz,2015,2017,3,3,n/a,Finance,810206033
+492,Beach volleyball,BVB:13,Rachel Duarte,2016,2016,1,1,n/a,Computer Science,817723762
+1497,Beach volleyball,BVB:14,Zoe Duarte,2018,2021,4,4,Summer 2022,Communication,810075722
+493,Beach volleyball,BVB:15,Amber Evans,2016,2017,2,2,Fall 2017,Criminal Justice,818183688
+494,Beach volleyball,BVB:16,Zoe Evans,2019,2022,4,4,Summer 2023,Communication,817547819
+495,Beach volleyball,BVB:17,Kara Fischer,2014,2017,4,4,Summer 2017,Exercise Science,816162797
+496,Beach volleyball,BVB:18,Kylie Fleming,2011,2013,3,3,n/a,Elementary Education,812842907
+1498,Beach volleyball,BVB:19,Paige Flores,2024,2026,3,3,Spring 2027,Elementary Education,814763627
+1499,Beach volleyball,BVB:20,Jenna Garcia,2015,2016,2,2,Fall 2016,Criminal Justice,811140255
+1500,Beach volleyball,BVB:21,Julia Garcia,2014,2017,4,4,Spring 2017,Psychology,819402734
+501,Beach volleyball,BVB:22,Kayla Gibson,2015,2018,4,4,n/a,Psychology,811289412
+502,Beach volleyball,BVB:23,Lily Gomez,2025,2026,2,2,Fall 2026,Integrated Studies,816407838
+1501,Beach volleyball,BVB:24,Madison Gomez,2020,2020,1,1,Spring 2022,Economics,816655655
+504,Beach volleyball,BVB:25,Brooke Griffin,2021,2021,1,1,Spring 2022,Marketing,813453459
+1502,Beach volleyball,BVB:26,Mia Griffin,2016,2019,4,4,Fall 2020,Management,819416303
+505,Beach volleyball,BVB:27,Nina Griffin,2023,2023,1,1,Spring 2023,Supply Chain Management,817752043
+509,Beach volleyball,BVB:28,Brooke Harper,2020,2020,1,1,Fall 2020,Criminal Justice,818444814
+510,Beach volleyball,BVB:29,Gabby Harper,2013,2016,4,4,Spring 2016,Communication,814346186
+1503,Beach volleyball,BVB:30,Brianna Herrera,2023,2024,2,2,Summer 2024,Supply Chain Management,812340064
+1504,Beach volleyball,BVB:31,Leah Herrera,2011,2013,3,3,Spring 2013,Biology,811781366
+1505,Beach volleyball,BVB:32,Tessa Jansen,2014,2015,2,2,n/a,Health Science,815752803
+1506,Beach volleyball,BVB:33,Riley Klein,2012,2014,3,3,Fall 2016,Elementary Education,817943407
+520,Beach volleyball,BVB:34,Taylor Lambert,2011,2014,4,4,Fall 2014,Elementary Education,815710279
+1507,Beach volleyball,BVB:35,Morgan Lopez,2021,2022,2,2,n/a,Supply Chain Management,811444677
+1508,Beach volleyball,BVB:36,Valentina Lowe,2011,2013,3,3,Spring 2013,Marketing,812721771
+524,Beach volleyball,BVB:37,Hannah Marsh,2014,2017,4,4,Spring 2019,Finance,817254733
+1509,Beach volleyball,BVB:38,Kate Miller,2017,2018,2,2,Spring 2019,Communication,816992876
+1510,Beach volleyball,BVB:39,Emma Moreno,2024,2024,1,1,n/a,Marketing,814788131
+1511,Beach volleyball,BVB:40,Nina Moreno,2019,2019,1,1,Spring 2021,Supply Chain Management,817885445
+1512,Beach volleyball,BVB:41,Amanda Murphy,2019,2021,3,3,Fall 2021,Management,818465634
+1513,Beach volleyball,BVB:42,Lily Nash,2015,2017,3,3,Summer 2017,Nursing,812773376
+528,Beach volleyball,BVB:43,Jade Novak,2018,2019,2,2,Summer 2020,Integrated Studies,814257622
+529,Beach volleyball,BVB:44,Leah Novak,2014,2014,1,1,Summer 2015,Exercise Science,814977698
+530,Beach volleyball,BVB:45,Mia Novak,2020,2023,4,4,Summer 2024,Civil Engineering,810040001
+531,Beach volleyball,BVB:46,Isabel Ortiz,2017,2018,2,2,Spring 2018,Supply Chain Management,816615795
+1514,Beach volleyball,BVB:47,Jess Owens,2013,2014,2,2,Fall 2015,Marketing,814144661
+1515,Beach volleyball,BVB:48,Alexis Patel,2022,2023,2,2,Fall 2024,Hospitality Management,811110590
+1516,Beach volleyball,BVB:49,Mackenzie Patel,2022,2023,2,2,Fall 2025,Exercise Science,815418408
+1517,Beach volleyball,BVB:50,Rachel Patel,2013,2013,1,1,n/a,Health Science,815203095
+1518,Beach volleyball,BVB:51,Kendall Porter,2015,2015,1,1,Summer 2016,Civil Engineering,811290318
+539,Beach volleyball,BVB:52,Mia Quinn,2021,2022,2,2,Summer 2022,Communication,813718904
+540,Beach volleyball,BVB:53,Sydney Ramos,2021,2021,1,1,Summer 2022,Hospitality Management,811378904
+541,Beach volleyball,BVB:54,Sara Reed,2010,2013,4,4,Fall 2014,Criminal Justice,819315274
+1519,Beach volleyball,BVB:55,Kara Russo,2020,2022,3,3,Fall 2022,Hospitality Management,812269186
+545,Beach volleyball,BVB:56,Luisa Russo,2022,2023,2,2,Fall 2023,Nursing,818033452
+553,Beach volleyball,BVB:57,Morgan Silva,2020,2021,2,2,Summer 2022,Management,819381223
+1520,Beach volleyball,BVB:58,Mackenzie Sims,2014,2014,1,1,Fall 2016,Marketing,810283170
+1521,Beach volleyball,BVB:59,Lauren Sullivan,2019,2020,2,2,Spring 2020,Hospitality Management,817043242
+1522,Beach volleyball,BVB:60,Lauren Torres,2011,2013,3,3,Summer 2013,Economics,819795085
+559,Beach volleyball,BVB:61,Alyssa Wagner,2010,2013,4,4,Spring 2014,Psychology,819296921
+1523,Beach volleyball,BVB:62,Bella Walsh,2017,2019,3,3,Summer 2019,Finance,810132769
+1524,Beach volleyball,BVB:63,Jenna Ward,2019,2021,3,3,Spring 2022,Criminal Justice,810542613
+1525,Beach volleyball,BVB:64,Amanda West,2024,2026,3,3,Summer 2026,Economics,813286507
+1526,Beach volleyball,BVB:65,Amber Wolfe,2025,2026,2,2,Fall 2027,Marketing,813229914
+1527,Beach volleyball,BVB:66,Alexis Young,2011,2013,3,3,n/a,Elementary Education,812847720
+1528,Beach volleyball,BVB:67,Brooke Young,2018,2020,3,3,Spring 2021,Accounting,810336423
+565,Men's basketball,MBB:2,Eli Abbott,2003,2005,3,3,Summer 2007,Psychology,NO MATCH
+566,Men's basketball,MBB:3,Jack Abbott,2016,2016,1,1,Spring 2017,Biology,810970015
+567,Men's basketball,MBB:4,Omar Abbott,2024,2026,3,3,Spring 2026,Biology,812263164
+568,Men's basketball,MBB:5,Ethan Acosta,2021,2024,4,4,Fall 2024,Exercise Science,817190156
+569,Men's basketball,MBB:6,Pablo Acosta,2004,2005,2,2,Summer 2005,Criminal Justice,819746890
+570,Men's basketball,MBB:7,Theo Acosta,2021,2022,2,2,Spring 2022,Finance,817767209
+571,Men's basketball,MBB:8,Sam Alvarez,2012,2014,3,3,Fall 2015,Management,817100981
+572,Men's basketball,MBB:9,Eric Brandt,2008,2008,1,1,Fall 2010,Elementary Education,815886368
+573,Men's basketball,MBB:10,Evan Brandt,2004,2006,3,3,Summer 2006,Criminal Justice,813690066
+574,Men's basketball,MBB:11,Adrian Brooks,2006,2009,4,4,n/a,Nursing,816947600
+575,Men's basketball,MBB:12,Dante Brooks,2021,2022,2,2,Fall 2023,Psychology,812492093
+576,Men's basketball,MBB:13,Eli Bryant,2021,2021,1,1,Summer 2022,Management,814905255
+577,Men's basketball,MBB:14,Brandon Caldwell,2010,2011,2,2,Spring 2011,Health Science,813497070
+578,Men's basketball,MBB:15,Caleb Caldwell,2002,2005,4,4,Summer 2005,Economics,815979758
+579,Men's basketball,MBB:16,Tyler Caldwell,2016,2019,4,4,Summer 2020,Computer Science,812071824
+580,Men's basketball,MBB:17,Evan Carter,2009,2011,3,3,Spring 2013,Management,NO MATCH
+581,Men's basketball,MBB:18,Julian Carter,2011,2012,2,2,Fall 2014,Hospitality Management,812515990
+582,Men's basketball,MBB:19,Nick Chen,2020,2023,4,4,Spring 2024,Marketing,811387789
+583,Men's basketball,MBB:20,Chase Collins,2026,2026,1,1,Still enrolled,Health Science,811933087
+584,Men's basketball,MBB:21,Eric Collins,2011,2011,1,1,Fall 2011,Computer Science,812823259
+585,Men's basketball,MBB:22,Julian Collins,2005,2007,3,3,n/a,Integrated Studies,817530848
+586,Men's basketball,MBB:23,Connor Dalton,2002,2005,4,4,Summer 2005,Exercise Science,810009739
+587,Men's basketball,MBB:24,Jalen Dalton,2018,2020,3,3,n/a,Elementary Education,812737738
+588,Men's basketball,MBB:25,Dante Diaz,2018,2018,1,1,n/a,Criminal Justice,819443577
+589,Men's basketball,MBB:26,Sam Diaz,2001,2003,3,3,Spring 2004,Nursing,815824228
+590,Men's basketball,MBB:27,Wes Diaz,2009,2010,2,2,Spring 2010,Hospitality Management,819412796
+591,Men's basketball,MBB:28,Chase Dixon,2007,2007,1,1,Fall 2007,Economics,816281307
+592,Men's basketball,MBB:29,Zach Dixon,2013,2013,1,1,Spring 2014,Supply Chain Management,817250882
+593,Men's basketball,MBB:30,Aaron Duarte,2022,2022,1,1,n/a,Supply Chain Management,812811839
+594,Men's basketball,MBB:31,Caleb Duarte,2020,2023,4,4,Summer 2023,Health Science,818966799
+595,Men's basketball,MBB:32,Nate Duarte,2006,2009,4,4,n/a,Hospitality Management,810068737
+596,Men's basketball,MBB:33,Owen Ellis,2021,2021,1,1,Summer 2023,Marketing,819587510
+597,Men's basketball,MBB:34,Tommy Ellis,2003,2004,2,2,n/a,Elementary Education,813582466
+598,Men's basketball,MBB:35,Isaac Flores,2020,2022,3,3,n/a,Exercise Science,812462672
+599,Men's basketball,MBB:36,Omar Flores,2019,2022,4,4,n/a,Accounting,819599472
+600,Men's basketball,MBB:37,Bryce Gibson,2010,2010,1,1,Fall 2011,Elementary Education,814877767
+601,Men's basketball,MBB:38,Ethan Gomez,2024,2025,2,2,Spring 2025,Accounting,819163902
+602,Men's basketball,MBB:39,Logan Griffin,2001,2004,4,4,Summer 2004,Integrated Studies,819876932
+603,Men's basketball,MBB:40,Lucas Griffin,2022,2024,3,3,Summer 2024,Finance,813585783
+604,Men's basketball,MBB:41,Parker Griffin,2003,2004,2,2,n/a,Nursing,818582063
+605,Men's basketball,MBB:42,Ryan Griffin,2016,2019,4,4,n/a,Elementary Education,817840461
+606,Men's basketball,MBB:43,Gabe Hale,2009,2011,3,3,Spring 2011,Civil Engineering,811332429
+607,Men's basketball,MBB:44,Nick Hale,2019,2022,4,4,Fall 2023,Computer Science,811937111
+608,Men's basketball,MBB:45,Trey Hansen,2002,2004,3,3,Summer 2004,Criminal Justice,814986684
+609,Men's basketball,MBB:46,Andre Harper,2007,2008,2,2,n/a,Communication,813656096
+610,Men's basketball,MBB:47,Ethan Harper,2021,2022,2,2,Summer 2023,Management,810603775
+611,Men's basketball,MBB:48,Tommy Harper,2001,2003,3,3,n/a,Computer Science,814530819
+612,Men's basketball,MBB:49,Cameron Hayes,2010,2012,3,3,Fall 2013,Economics,817530242
+613,Men's basketball,MBB:50,Dante Hayes,2005,2006,2,2,Summer 2007,Marketing,814451866
+614,Men's basketball,MBB:51,Max Herrera,2014,2017,4,4,Summer 2018,Biology,816681397
+615,Men's basketball,MBB:52,Parker Herrera,2001,2003,3,3,Spring 2004,Hospitality Management,817781237
+616,Men's basketball,MBB:53,Julian Holland,2018,2021,4,4,Summer 2022,Health Science,811789367
+617,Men's basketball,MBB:54,Wes Holland,2013,2013,1,1,Summer 2014,Health Science,819771772
+618,Men's basketball,MBB:55,Tyler Hughes,2024,2025,2,2,Summer 2026,Exercise Science,814045768
+619,Men's basketball,MBB:56,Chris Ibarra,2011,2014,4,4,Fall 2016,Exercise Science,817466884
+620,Men's basketball,MBB:57,Tyler Jordan,2024,2025,2,2,Summer 2026,Marketing,812884816
+621,Men's basketball,MBB:58,Adrian Keller,2022,2024,3,3,Summer 2025,Marketing,818064808
+622,Men's basketball,MBB:59,Cole Kim,2007,2007,1,1,Summer 2007,Biology,812017360
+623,Men's basketball,MBB:60,Connor Kim,2024,2026,3,3,n/a,Biology,811921347
+624,Men's basketball,MBB:61,Hunter Kim,2003,2005,3,3,Fall 2005,Management,816801326
+625,Men's basketball,MBB:62,Julian Kim,2018,2021,4,4,Fall 2021,Economics,816932193
+626,Men's basketball,MBB:63,Chase Klein,2019,2021,3,3,Spring 2021,Computer Science,813289774
+627,Men's basketball,MBB:64,Isaac Klein,2021,2023,3,3,Spring 2025,Management,812893148
+628,Men's basketball,MBB:65,Omar Klein,2023,2025,3,3,Summer 2026,Marketing,812707371
+629,Men's basketball,MBB:66,Sean Klein,2012,2012,1,1,Summer 2013,Marketing,819494168
+630,Men's basketball,MBB:67,Ben Lambert,2021,2024,4,4,n/a,Communication,817239851
+631,Men's basketball,MBB:68,Cameron Lambert,2006,2007,2,2,n/a,Civil Engineering,819399913
+632,Men's basketball,MBB:69,Seth Lambert,2022,2022,1,1,Spring 2023,Computer Science,818985692
+633,Men's basketball,MBB:70,David Larsen,2009,2012,4,4,Spring 2012,Marketing,818016042
+634,Men's basketball,MBB:71,Mateo Larsen,2002,2003,2,2,n/a,Integrated Studies,812975631
+635,Men's basketball,MBB:72,Pablo Lopez,2007,2007,1,1,Fall 2009,Civil Engineering,816198255
+636,Men's basketball,MBB:73,Diego Marsh,2015,2016,2,2,Fall 2018,Psychology,810256406
+637,Men's basketball,MBB:74,Evan Marsh,2010,2013,4,4,n/a,Supply Chain Management,810949743
+638,Men's basketball,MBB:75,Luis Marsh,2008,2009,2,2,n/a,Finance,817980476
+639,Men's basketball,MBB:76,Evan Martin,2012,2012,1,1,Summer 2014,Management,813369807
+640,Men's basketball,MBB:77,Logan Martin,2010,2013,4,4,n/a,Accounting,810584399
+641,Men's basketball,MBB:78,Mateo Medina,2008,2009,2,2,n/a,Biology,819257333
+642,Men's basketball,MBB:79,Zach Medina,2023,2024,2,2,Summer 2025,Civil Engineering,812999038
+643,Men's basketball,MBB:80,Kevin Miller,2009,2009,1,1,n/a,Accounting,811037192
+644,Men's basketball,MBB:81,Logan Miller,2006,2007,2,2,Summer 2008,Hospitality Management,813625456
+645,Men's basketball,MBB:82,Matt Miller,2017,2018,2,2,Summer 2018,Supply Chain Management,818531266
+646,Men's basketball,MBB:83,Derek Molina,2015,2018,4,4,Summer 2018,Biology,819343214
+647,Men's basketball,MBB:84,Logan Molina,2018,2021,4,4,Fall 2022,Marketing,816623272
+648,Men's basketball,MBB:85,Cameron Moreno,2016,2016,1,1,Fall 2017,Civil Engineering,818219445
+649,Men's basketball,MBB:86,Blake Murphy,2012,2015,4,4,Spring 2015,Hospitality Management,815133872
+650,Men's basketball,MBB:87,Ethan Nash,2005,2005,1,1,Summer 2006,Criminal Justice,816711747
+651,Men's basketball,MBB:88,Noah Nash,2013,2016,4,4,Spring 2016,Exercise Science,813211645
+652,Men's basketball,MBB:89,Sean Nash,2019,2019,1,1,n/a,Criminal Justice,816175111
+653,Men's basketball,MBB:90,Omar Nguyen,2021,2023,3,3,Fall 2025,Finance,811754564
+654,Men's basketball,MBB:91,Parker Nguyen,2008,2009,2,2,n/a,Civil Engineering,813165903
+655,Men's basketball,MBB:92,Sam Nguyen,2026,2026,1,1,Summer 2026,Health Science,818728750
+656,Men's basketball,MBB:93,Derek Novak,2013,2014,2,2,Summer 2016,Exercise Science,819360426
+657,Men's basketball,MBB:94,Sam Novak,2008,2011,4,4,Spring 2012,Supply Chain Management,812021594
+658,Men's basketball,MBB:95,Sam Ortiz,2015,2015,1,1,Summer 2016,Marketing,811531645
+659,Men's basketball,MBB:96,Eric Patel,2023,2023,1,1,Summer 2024,Integrated Studies,811688356
+660,Men's basketball,MBB:97,Gabe Patel,2011,2014,4,4,Fall 2014,Supply Chain Management,818733269
+661,Men's basketball,MBB:98,Parker Patel,2008,2009,2,2,Summer 2011,Nursing,815701095
+662,Men's basketball,MBB:99,Sean Porter,2004,2006,3,3,Fall 2008,Health Science,815507216
+663,Men's basketball,MBB:100,Jake Quinn,2011,2012,2,2,Summer 2013,Exercise Science,816299811
+664,Men's basketball,MBB:101,Josh Reed,2008,2009,2,2,Summer 2010,Management,816299115
+665,Men's basketball,MBB:102,Eric Rivera,2019,2022,4,4,Fall 2022,Health Science,814485657
+666,Men's basketball,MBB:103,Isaac Rivera,2018,2020,3,3,Summer 2020,Accounting,811650317
+667,Men's basketball,MBB:104,Ethan Rojas,2023,2025,3,3,Spring 2025,Biology,816458813
+668,Men's basketball,MBB:105,Wes Rojas,2009,2012,4,4,Spring 2013,Criminal Justice,810475762
+669,Men's basketball,MBB:106,Diego Russo,2013,2013,1,1,n/a,Civil Engineering,812411928
+670,Men's basketball,MBB:107,Dylan Russo,2018,2018,1,1,Summer 2018,Computer Science,810573529
+671,Men's basketball,MBB:108,Tyler Russo,2023,2023,1,1,Fall 2024,Marketing,810523210
+672,Men's basketball,MBB:109,Lucas Santos,2008,2008,1,1,Summer 2008,Health Science,818831735
+673,Men's basketball,MBB:110,Jose Schmidt,2010,2012,3,3,n/a,Psychology,817626215
+674,Men's basketball,MBB:111,Daniel Shaw,2001,2004,4,4,n/a,Civil Engineering,814849282
+675,Men's basketball,MBB:112,Dante Shaw,2012,2012,1,1,Fall 2013,Communication,813346573
+676,Men's basketball,MBB:113,Pablo Sims,2009,2010,2,2,Fall 2010,Civil Engineering,814414367
+677,Men's basketball,MBB:114,Logan Soto,2017,2020,4,4,Summer 2020,Health Science,818603680
+678,Men's basketball,MBB:115,Eric Stone,2014,2016,3,3,Fall 2017,Management,813038736
+679,Men's basketball,MBB:116,Tyler Stone,2020,2020,1,1,Spring 2021,Hospitality Management,814683541
+680,Men's basketball,MBB:117,Victor Tate,2005,2007,3,3,Spring 2008,Communication,818298576
+681,Men's basketball,MBB:118,Zach Torres,2022,2022,1,1,Fall 2023,Accounting,813782708
+682,Men's basketball,MBB:119,Caleb Tucker,2008,2008,1,1,Summer 2010,Accounting,812197847
+683,Men's basketball,MBB:120,Lucas Tucker,2016,2018,3,3,Fall 2018,Integrated Studies,819962736
+684,Men's basketball,MBB:121,Carlos Vargas,2012,2014,3,3,Spring 2014,Civil Engineering,811609550
+685,Men's basketball,MBB:122,Chase Vargas,2002,2003,2,2,Summer 2004,Psychology,819112588
+686,Men's basketball,MBB:123,Pablo Vargas,2022,2024,3,3,Summer 2024,Nursing,818814926
+687,Men's basketball,MBB:124,Tommy Vargas,2002,2004,3,3,n/a,Exercise Science,812249451
+688,Men's basketball,MBB:125,Tyler Vargas,2021,2023,3,3,Spring 2024,Accounting,813770343
+689,Men's basketball,MBB:126,Lucas Vega,2002,2005,4,4,Fall 2006,Computer Science,815006736
+690,Men's basketball,MBB:127,Andre Walsh,2005,2007,3,3,Spring 2008,Nursing,813644275
+691,Men's basketball,MBB:128,Dylan Walsh,2006,2009,4,4,Fall 2009,Accounting,815203712
+692,Men's basketball,MBB:129,Andre Ward,2010,2013,4,4,Fall 2015,Integrated Studies,813874071
+693,Men's basketball,MBB:130,Evan Ward,2014,2016,3,3,Summer 2017,Finance,NO MATCH
+694,Men's basketball,MBB:131,Grant Ward,2025,2026,2,2,Spring 2028,Integrated Studies,811100918
+695,Men's basketball,MBB:132,Chris Weber,2024,2026,3,3,Summer 2026,Nursing,814574563
+696,Men's basketball,MBB:133,Mason Weber,2022,2024,3,3,Summer 2024,Communication,812578663
+383,Men's basketball,MBB:134,Mateo Weber,2004,2004,1,1,Fall 2005,Biology,813121111
+697,Men's basketball,MBB:135,Chris Wells,2022,2025,4,4,Fall 2026,Civil Engineering,817745619
+698,Men's basketball,MBB:136,Ryan Wells,2008,2008,1,1,Spring 2010,Health Science,816608138
+699,Men's basketball,MBB:137,Carlos West,2023,2023,1,1,Summer 2023,Elementary Education,817806396
+387,Men's basketball,MBB:138,Dylan West,2008,2009,2,2,n/a,Elementary Education,818156563
+700,Men's basketball,MBB:139,Sam West,2019,2022,4,4,Spring 2023,Elementary Education,811815739
+701,Men's basketball,MBB:140,Jake Wolfe,2020,2021,2,2,Spring 2021,Accounting,813848932
+702,Men's basketball,MBB:141,Jordan Wolfe,2020,2023,4,4,Summer 2025,Civil Engineering,812697083
+703,Men's basketball,MBB:142,Luis Wolfe,2011,2012,2,2,Fall 2014,Computer Science,812121003
+704,Men's basketball,MBB:143,Miles Wolfe,2006,2008,3,3,Fall 2008,Elementary Education,815900540
+705,Men's basketball,MBB:144,Trey Wolfe,2009,2012,4,4,Spring 2012,Economics,814155474
+706,Men's basketball,MBB:145,Victor Zimmer,2003,2003,1,1,n/a,Marketing,818056118
+1529,Men's golf,MGOLF:2,Max Abbott,2014,2015,2,2,n/a,Economics,813992735
+1530,Men's golf,MGOLF:3,David Alvarez,2015,2016,2,2,Summer 2018,Integrated Studies,815590365
+1531,Men's golf,MGOLF:4,Kyle Baker,2002,2004,3,3,n/a,Computer Science,816386835
+1532,Men's golf,MGOLF:5,Mateo Baker,2022,2025,4,4,Spring 2026,Exercise Science,810325911
+1533,Men's golf,MGOLF:6,Seth Bennett,2020,2021,2,2,Spring 2021,Hospitality Management,813963221
+1534,Men's golf,MGOLF:7,Theo Brandt,2005,2008,4,4,Fall 2010,Civil Engineering,815243485
+1535,Men's golf,MGOLF:8,Felipe Brooks,2018,2018,1,1,Summer 2018,Finance,811774812
+1536,Men's golf,MGOLF:9,Ben Bryant,2014,2016,3,3,Summer 2018,Integrated Studies,817315764
+1537,Men's golf,MGOLF:10,Miles Caldwell,2017,2020,4,4,Fall 2020,Integrated Studies,811476381
+1538,Men's golf,MGOLF:11,Ryan Carter,2008,2008,1,1,n/a,Finance,818778020
+1539,Men's golf,MGOLF:12,Connor Chen,2014,2017,4,4,Fall 2018,Exercise Science,NO MATCH
+1540,Men's golf,MGOLF:13,Parker Chen,2024,2025,2,2,Fall 2026,Computer Science,812657048
+1541,Men's golf,MGOLF:14,Diego Coleman,2009,2012,4,4,Spring 2014,Biology,812239597
+1542,Men's golf,MGOLF:15,Noah Coleman,2016,2019,4,4,Fall 2020,Nursing,818118135
+1543,Men's golf,MGOLF:16,Bryce Collins,2016,2019,4,4,Summer 2021,Marketing,813391675
+1544,Men's golf,MGOLF:17,Mason Collins,2010,2013,4,4,Summer 2013,Psychology,CHECK MANUALLY
+1545,Men's golf,MGOLF:18,Jordan Diaz,2003,2005,3,3,Spring 2005,Exercise Science,818152959
+1546,Men's golf,MGOLF:19,Jose Diaz,2017,2019,3,3,Summer 2019,Economics,815661315
+1547,Men's golf,MGOLF:20,Ethan Evans,2020,2023,4,4,Fall 2023,Management,819626975
+1548,Men's golf,MGOLF:21,Nick Evans,2011,2012,2,2,n/a,Criminal Justice,818629397
+1549,Men's golf,MGOLF:22,Jalen Fischer,2012,2015,4,4,Fall 2016,Supply Chain Management,812537506
+1550,Men's golf,MGOLF:23,Tyler Flores,2020,2023,4,4,Fall 2025,Accounting,817168217
+1551,Men's golf,MGOLF:24,Mateo Foster,2013,2014,2,2,Fall 2014,Communication,818943638
+1552,Men's golf,MGOLF:25,Eric Garcia,2005,2006,2,2,Spring 2006,Hospitality Management,816135901
+1553,Men's golf,MGOLF:26,Gabe Gibson,2007,2010,4,4,n/a,Nursing,815471995
+1554,Men's golf,MGOLF:27,Jose Gibson,2010,2012,3,3,Spring 2012,Economics,814178772
+1555,Men's golf,MGOLF:28,Dante Gomez,2017,2017,1,1,n/a,Management,811621092
+1556,Men's golf,MGOLF:29,Jalen Hansen,2010,2011,2,2,n/a,Criminal Justice,811265458
+1557,Men's golf,MGOLF:30,Daniel Harper,2021,2021,1,1,Fall 2022,Computer Science,810716436
+1558,Men's golf,MGOLF:31,Mason Harper,2013,2016,4,4,Spring 2016,Marketing,811016885
+1559,Men's golf,MGOLF:32,Aaron Hayes,2011,2013,3,3,Spring 2014,Economics,815095888
+1560,Men's golf,MGOLF:33,Liam Herrera,2003,2004,2,2,n/a,Civil Engineering,811558888
+1561,Men's golf,MGOLF:34,Connor Holland,2007,2007,1,1,n/a,Management,812266466
+1562,Men's golf,MGOLF:35,Noah Hughes,2016,2018,3,3,Summer 2019,Finance,814904636
+1563,Men's golf,MGOLF:36,Wes Ibarra,2022,2025,4,4,Fall 2026,Marketing,813214801
+1564,Men's golf,MGOLF:37,David Jordan,2016,2017,2,2,Fall 2019,Computer Science,810686818
+1565,Men's golf,MGOLF:38,Jake Jordan,2009,2012,4,4,Summer 2012,Psychology,813828319
+1566,Men's golf,MGOLF:39,Dante Keller,2009,2009,1,1,Summer 2010,Exercise Science,815337650
+1567,Men's golf,MGOLF:40,Mateo Keller,2011,2011,1,1,n/a,Computer Science,810829004
+1568,Men's golf,MGOLF:41,Gabe Kim,2004,2007,4,4,Summer 2007,Criminal Justice,816512953
+1569,Men's golf,MGOLF:42,Grant Kim,2021,2023,3,3,Fall 2024,Psychology,815491922
+1570,Men's golf,MGOLF:43,Isaac Lambert,2005,2005,1,1,n/a,Health Science,814629482
+1571,Men's golf,MGOLF:44,Parker Lambert,2006,2007,2,2,Summer 2009,Exercise Science,813192927
+1572,Men's golf,MGOLF:45,Trey Larsen,2005,2006,2,2,Spring 2008,Exercise Science,813900251
+1573,Men's golf,MGOLF:46,Chris Lowe,2024,2026,3,3,Spring 2028,Integrated Studies,819609814
+1574,Men's golf,MGOLF:47,Felipe Marsh,2019,2021,3,3,Summer 2021,Communication,CHECK MANUALLY
+1575,Men's golf,MGOLF:48,Derek Martin,2026,2026,1,1,Still enrolled,Nursing,810475589
+1576,Men's golf,MGOLF:49,Grant Martin,2009,2012,4,4,Fall 2014,Marketing,819853804
+1577,Men's golf,MGOLF:50,Connor Medina,2009,2012,4,4,Spring 2012,Psychology,812831681
+1578,Men's golf,MGOLF:51,Tyler Medina,2023,2025,3,3,Summer 2025,Supply Chain Management,819582136
+1579,Men's golf,MGOLF:52,Chris Molina,2018,2020,3,3,Fall 2020,Criminal Justice,813527827
+1580,Men's golf,MGOLF:53,Pablo Moreno,2001,2004,4,4,Fall 2005,Criminal Justice,818253632
+1581,Men's golf,MGOLF:54,Andre Murphy,2001,2004,4,4,Summer 2004,Integrated Studies,813534866
+1582,Men's golf,MGOLF:55,Carlos Murphy,2012,2012,1,1,Spring 2013,Management,819017414
+1583,Men's golf,MGOLF:56,Nick Murphy,2008,2011,4,4,Spring 2011,Marketing,816193604
+1584,Men's golf,MGOLF:57,Mason Nash,2022,2023,2,2,Summer 2023,Supply Chain Management,816472985
+1585,Men's golf,MGOLF:58,Matt Nguyen,2022,2022,1,1,Summer 2022,Psychology,815632009
+1586,Men's golf,MGOLF:59,Seth Nguyen,2019,2021,3,3,Spring 2023,Computer Science,813817004
+1587,Men's golf,MGOLF:60,Connor Novak,2002,2004,3,3,Summer 2004,Communication,813928326
+1588,Men's golf,MGOLF:61,Nick Novak,2011,2014,4,4,Summer 2014,Biology,818962234
+1589,Men's golf,MGOLF:62,Gabe Ortiz,2023,2026,4,4,Spring 2026,Management,812468171
+1590,Men's golf,MGOLF:63,Cole Owens,2009,2011,3,3,Spring 2011,Health Science,815279920
+1591,Men's golf,MGOLF:64,Owen Owens,2001,2004,4,4,Spring 2004,Biology,811544910
+1592,Men's golf,MGOLF:65,Daniel Patel,2015,2018,4,4,Summer 2018,Accounting,812100447
+1593,Men's golf,MGOLF:66,Felipe Patel,2015,2018,4,4,n/a,Civil Engineering,811151307
+1594,Men's golf,MGOLF:67,Lucas Patel,2019,2021,3,3,Summer 2022,Exercise Science,811261911
+1595,Men's golf,MGOLF:68,Cameron Perez,2009,2011,3,3,n/a,Hospitality Management,NO MATCH
+1596,Men's golf,MGOLF:69,Reid Porter,2001,2004,4,4,Fall 2004,Finance,815426126
+1597,Men's golf,MGOLF:70,Lucas Ramos,2016,2019,4,4,Fall 2019,Communication,810156609
+1598,Men's golf,MGOLF:71,Kevin Reed,2005,2006,2,2,n/a,Hospitality Management,812970064
+1599,Men's golf,MGOLF:72,Trey Reed,2024,2025,2,2,Spring 2026,Supply Chain Management,811835183
+1600,Men's golf,MGOLF:73,Ben Reyes,2023,2024,2,2,Summer 2026,Hospitality Management,814381388
+1601,Men's golf,MGOLF:74,Reid Reyes,2003,2006,4,4,Summer 2007,Accounting,817828303
+1602,Men's golf,MGOLF:75,Cameron Sanders,2015,2016,2,2,Spring 2018,Hospitality Management,814890229
+1603,Men's golf,MGOLF:76,Eli Santos,2022,2025,4,4,Fall 2026,Management,815476619
+1604,Men's golf,MGOLF:77,Marcus Santos,2018,2019,2,2,Fall 2021,Health Science,817940869
+1605,Men's golf,MGOLF:78,Seth Santos,2008,2010,3,3,Summer 2011,Civil Engineering,812496341
+1606,Men's golf,MGOLF:79,David Shaw,2019,2021,3,3,Spring 2023,Hospitality Management,819659755
+1607,Men's golf,MGOLF:80,Jalen Shaw,2010,2013,4,4,Fall 2014,Marketing,814876879
+1608,Men's golf,MGOLF:81,Julian Shaw,2012,2015,4,4,Fall 2015,Finance,817035928
+1609,Men's golf,MGOLF:82,Marcus Sims,2014,2015,2,2,Summer 2016,Elementary Education,814779737
+1610,Men's golf,MGOLF:83,Cameron Stone,2003,2006,4,4,Spring 2006,Computer Science,816972620
+1611,Men's golf,MGOLF:84,Chase Tate,2005,2006,2,2,Spring 2007,Finance,819583814
+1612,Men's golf,MGOLF:85,Adrian Torres,2005,2005,1,1,Spring 2006,Economics,819243014
+1613,Men's golf,MGOLF:86,Kyle Torres,2012,2013,2,2,Fall 2015,Criminal Justice,815995687
+1614,Men's golf,MGOLF:87,Luis Wagner,2010,2011,2,2,Summer 2011,Psychology,817683443
+1615,Men's golf,MGOLF:88,Omar Wagner,2016,2017,2,2,Spring 2018,Health Science,817523724
+1616,Men's golf,MGOLF:89,Matt Walsh,2016,2018,3,3,Summer 2018,Marketing,816295310
+1617,Men's golf,MGOLF:90,Miles Walsh,2010,2011,2,2,Spring 2011,Hospitality Management,810865723
+1618,Men's golf,MGOLF:91,Aaron Ward,2004,2007,4,4,n/a,Civil Engineering,812303909
+1619,Men's golf,MGOLF:92,Adrian Weber,2009,2010,2,2,n/a,Health Science,819800191
+1620,Men's golf,MGOLF:93,David Wells,2007,2007,1,1,Summer 2007,Health Science,813283412
+1621,Men's golf,MGOLF:94,Tyler Wolfe,2015,2016,2,2,Fall 2016,Nursing,CHECK MANUALLY
+1622,Men's golf,MGOLF:95,Carlos Young,2021,2021,1,1,Spring 2021,Supply Chain Management,817465455
+1623,Men's golf,MGOLF:96,Alex Zimmer,2021,2023,3,3,Spring 2024,Nursing,818396333
+1,Men's soccer,MSOC:2,Isaac Abbott,2003,2004,2,2,Fall 2004,Computer Science,816248334
+2,Men's soccer,MSOC:3,Tyler Abbott,2006,2009,4,4,Fall 2011,Civil Engineering,813090127
+3,Men's soccer,MSOC:4,Eli Acosta,2024,2026,3,3,Fall 2026,Economics,816110315
+4,Men's soccer,MSOC:5,Mateo Acosta,2008,2010,3,3,Summer 2011,Accounting,815859970
+5,Men's soccer,MSOC:6,Nate Acosta,2023,2023,1,1,Fall 2024,Communication,814384030
+6,Men's soccer,MSOC:7,Noah Acosta,2020,2023,4,4,Summer 2023,Integrated Studies,812834058
+7,Men's soccer,MSOC:8,Parker Acosta,2001,2003,3,3,Summer 2004,Economics,819566654
+8,Men's soccer,MSOC:9,Bryce Alvarez,2016,2018,3,3,n/a,Marketing,814424409
+9,Men's soccer,MSOC:10,Nick Alvarez,2007,2008,2,2,Spring 2008,Finance,817657983
+10,Men's soccer,MSOC:11,Noah Baker,2006,2008,3,3,Spring 2009,Computer Science,814679177
+11,Men's soccer,MSOC:12,Ryan Baker,2008,2010,3,3,Fall 2012,Civil Engineering,811082751
+12,Men's soccer,MSOC:13,Evan Bennett,2020,2020,1,1,Fall 2021,Elementary Education,815549763
+13,Men's soccer,MSOC:14,Felipe Bennett,2012,2013,2,2,Summer 2013,Integrated Studies,816982020
+14,Men's soccer,MSOC:15,Ben Brooks,2005,2006,2,2,Summer 2007,Elementary Education,810641308
+15,Men's soccer,MSOC:16,Dylan Bryant,2021,2021,1,1,Spring 2021,Supply Chain Management,813430218
+16,Men's soccer,MSOC:17,Ryan Bryant,2013,2014,2,2,n/a,Accounting,815971311
+17,Men's soccer,MSOC:18,Jack Caldwell,2016,2018,3,3,Summer 2018,Management,810497850
+18,Men's soccer,MSOC:19,Theo Caldwell,2004,2006,3,3,Summer 2007,Supply Chain Management,812595140
+19,Men's soccer,MSOC:20,Nick Carter,2009,2010,2,2,Spring 2011,Communication,819027643
+20,Men's soccer,MSOC:21,Brandon Chen,2010,2011,2,2,Fall 2012,Computer Science,812706184
+21,Men's soccer,MSOC:22,Gabe Chen,2011,2012,2,2,Spring 2014,Supply Chain Management,811360233
+22,Men's soccer,MSOC:23,Luis Chen,2012,2012,1,1,Fall 2012,Psychology,816131671
+23,Men's soccer,MSOC:24,Ryan Chen,2022,2023,2,2,Spring 2024,Computer Science,810139995
+24,Men's soccer,MSOC:25,Kyle Coleman,2017,2020,4,4,Fall 2020,Health Science,810874297
+25,Men's soccer,MSOC:26,Adrian Collins,2002,2004,3,3,Summer 2005,Nursing,817059759
+26,Men's soccer,MSOC:27,Ben Collins,2004,2005,2,2,Summer 2006,Integrated Studies,814882013
+27,Men's soccer,MSOC:28,Connor Collins,2014,2017,4,4,Summer 2018,Criminal Justice,818130886
+28,Men's soccer,MSOC:29,Derek Collins,2021,2022,2,2,Spring 2023,Management,813954895
+29,Men's soccer,MSOC:30,Jack Collins,2005,2008,4,4,n/a,Hospitality Management,811287748
+30,Men's soccer,MSOC:31,Parker Collins,2006,2009,4,4,Summer 2009,Supply Chain Management,819550236
+31,Men's soccer,MSOC:32,Nick Cruz,2012,2014,3,3,Summer 2016,Biology,813464878
+32,Men's soccer,MSOC:33,Jordan Dalton,2003,2005,3,3,n/a,Biology,814829404
+33,Men's soccer,MSOC:34,Seth Dalton,2024,2024,1,1,Spring 2024,Accounting,817066654
+34,Men's soccer,MSOC:35,Ben Diaz,2004,2007,4,4,Spring 2008,Accounting,810090712
+35,Men's soccer,MSOC:36,Blake Dixon,2005,2006,2,2,n/a,Criminal Justice,816125721
+36,Men's soccer,MSOC:37,Mason Dixon,2002,2004,3,3,n/a,Elementary Education,817885068
+37,Men's soccer,MSOC:38,Isaac Duarte,2009,2009,1,1,n/a,Nursing,813163304
+38,Men's soccer,MSOC:39,Alex Ellis,2001,2004,4,4,Spring 2006,Exercise Science,815492312
+39,Men's soccer,MSOC:40,David Evans,2010,2013,4,4,Summer 2015,Accounting,CHECK MANUALLY
+40,Men's soccer,MSOC:41,Carlos Fischer,2014,2017,4,4,Spring 2017,Nursing,811338808
+41,Men's soccer,MSOC:42,Dylan Fischer,2020,2022,3,3,Fall 2022,Communication,813165888
+42,Men's soccer,MSOC:43,Jordan Fleming,2016,2017,2,2,Fall 2018,Management,816099164
+43,Men's soccer,MSOC:44,Cameron Flores,2012,2014,3,3,Spring 2014,Integrated Studies,816765388
+44,Men's soccer,MSOC:45,Dante Flores,2022,2023,2,2,Fall 2023,Hospitality Management,818945158
+45,Men's soccer,MSOC:46,Marcus Flores,2003,2006,4,4,Fall 2007,Psychology,813126454
+46,Men's soccer,MSOC:47,Chris Foster,2002,2004,3,3,n/a,Integrated Studies,813771548
+47,Men's soccer,MSOC:48,Daniel Garcia,2024,2024,1,1,Fall 2024,Elementary Education,810192077
+48,Men's soccer,MSOC:49,Jalen Garcia,2006,2006,1,1,n/a,Biology,817953665
+49,Men's soccer,MSOC:50,Matt Garcia,2010,2012,3,3,n/a,Integrated Studies,814634684
+50,Men's soccer,MSOC:51,Parker Garcia,2023,2023,1,1,Summer 2023,Supply Chain Management,819816401
+51,Men's soccer,MSOC:52,Chase Gibson,2015,2017,3,3,Fall 2018,Management,818524872
+52,Men's soccer,MSOC:53,Diego Gibson,2016,2018,3,3,Spring 2019,Exercise Science,819521736
+53,Men's soccer,MSOC:54,Diego Gomez,2015,2017,3,3,Fall 2017,Hospitality Management,812240363
+54,Men's soccer,MSOC:55,Isaac Gomez,2013,2015,3,3,Fall 2015,Computer Science,818031142
+55,Men's soccer,MSOC:56,Luis Gomez,2018,2021,4,4,Spring 2021,Accounting,812748485
+56,Men's soccer,MSOC:57,Isaac Grant,2025,2026,2,2,Summer 2026,Accounting,810291917
+57,Men's soccer,MSOC:58,Jose Grant,2012,2015,4,4,Spring 2015,Computer Science,814436084
+58,Men's soccer,MSOC:59,Kyle Grant,2016,2019,4,4,Spring 2020,Accounting,819391956
+59,Men's soccer,MSOC:60,Ben Harper,2025,2025,1,1,Fall 2025,Civil Engineering,812535640
+60,Men's soccer,MSOC:61,Eli Harper,2012,2014,3,3,n/a,Psychology,812857512
+61,Men's soccer,MSOC:62,Jordan Harper,2017,2019,3,3,n/a,Integrated Studies,814568358
+62,Men's soccer,MSOC:63,Kevin Harper,2014,2016,3,3,Spring 2018,Computer Science,811720418
+63,Men's soccer,MSOC:64,Seth Hayes,2023,2023,1,1,Spring 2024,Integrated Studies,817100696
+64,Men's soccer,MSOC:65,Cole Holland,2018,2019,2,2,Summer 2019,Finance,815717074
+65,Men's soccer,MSOC:66,Ethan Holland,2003,2006,4,4,n/a,Economics,816228733
+66,Men's soccer,MSOC:67,Mason Hughes,2003,2003,1,1,Fall 2004,Supply Chain Management,819984527
+67,Men's soccer,MSOC:68,Seth Hughes,2003,2005,3,3,Summer 2005,Economics,818703836
+68,Men's soccer,MSOC:69,Marcus Ibarra,2020,2020,1,1,Spring 2021,Health Science,810280127
+69,Men's soccer,MSOC:70,Tommy Ibarra,2011,2014,4,4,n/a,Marketing,814451946
+70,Men's soccer,MSOC:71,Grant Jansen,2006,2009,4,4,Summer 2010,Health Science,815761360
+71,Men's soccer,MSOC:72,Jake Jansen,2011,2014,4,4,Summer 2016,Exercise Science,818522783
+72,Men's soccer,MSOC:73,Chris Jordan,2013,2015,3,3,Summer 2015,Health Science,814295184
+73,Men's soccer,MSOC:74,Marcus Jordan,2019,2022,4,4,Spring 2023,Health Science,817333868
+74,Men's soccer,MSOC:75,Mateo Jordan,2008,2008,1,1,n/a,Biology,816886888
+75,Men's soccer,MSOC:76,Zach Jordan,2024,2026,3,3,Spring 2028,Supply Chain Management,815112481
+76,Men's soccer,MSOC:77,Ben Keller,2013,2015,3,3,n/a,Integrated Studies,818471122
+77,Men's soccer,MSOC:78,Chase Keller,2010,2013,4,4,Fall 2015,Economics,819548872
+78,Men's soccer,MSOC:79,David Keller,2023,2025,3,3,Spring 2025,Computer Science,818273141
+79,Men's soccer,MSOC:80,Luis Klein,2003,2004,2,2,n/a,Accounting,814127327
+80,Men's soccer,MSOC:81,Pablo Klein,2020,2023,4,4,Fall 2023,Criminal Justice,816056608
+81,Men's soccer,MSOC:82,Tyler Lambert,2017,2019,3,3,n/a,Supply Chain Management,817379168
+82,Men's soccer,MSOC:83,Felipe Larsen,2000,2003,4,4,Fall 2004,Health Science,812028980
+83,Men's soccer,MSOC:84,Grant Larsen,2002,2003,2,2,Summer 2003,Health Science,NO MATCH
+84,Men's soccer,MSOC:85,Mason Larsen,2010,2011,2,2,n/a,Health Science,815394408
+85,Men's soccer,MSOC:86,Andre Lopez,2000,2003,4,4,Fall 2003,Finance,813430309
+86,Men's soccer,MSOC:87,Ryan Lowe,2022,2024,3,3,Summer 2025,Accounting,813578877
+87,Men's soccer,MSOC:88,Sean Lowe,2017,2018,2,2,Summer 2020,Health Science,818944763
+88,Men's soccer,MSOC:89,Blake Marsh,2025,2026,2,2,Summer 2026,Psychology,818123051
+89,Men's soccer,MSOC:90,Jack Marsh,2008,2009,2,2,Spring 2009,Exercise Science,813841003
+90,Men's soccer,MSOC:91,Jalen Marsh,2001,2004,4,4,Fall 2006,Management,816305450
+91,Men's soccer,MSOC:92,Brandon Martin,2016,2017,2,2,n/a,Marketing,817697151
+92,Men's soccer,MSOC:93,Chase Martin,2012,2015,4,4,Summer 2015,Finance,810296540
+93,Men's soccer,MSOC:94,Cole Medina,2017,2020,4,4,Summer 2020,Psychology,814572461
+94,Men's soccer,MSOC:95,Jordan Medina,2012,2013,2,2,Fall 2014,Health Science,815091416
+95,Men's soccer,MSOC:96,Gabe Meyer,2001,2003,3,3,Fall 2003,Psychology,812976183
+96,Men's soccer,MSOC:97,Seth Miller,2001,2004,4,4,Fall 2004,Exercise Science,815321937
+97,Men's soccer,MSOC:98,Evan Molina,2006,2008,3,3,Summer 2009,Exercise Science,819794198
+98,Men's soccer,MSOC:99,Owen Molina,2023,2023,1,1,Summer 2024,Marketing,817368527
+99,Men's soccer,MSOC:100,Eric Moreno,2014,2016,3,3,Fall 2016,Economics,819792867
+100,Men's soccer,MSOC:101,Nick Moreno,2004,2005,2,2,n/a,Elementary Education,810371251
+101,Men's soccer,MSOC:102,Max Murphy,2006,2007,2,2,Summer 2007,Health Science,815881478
+102,Men's soccer,MSOC:103,Jack Nash,2016,2019,4,4,Summer 2021,Elementary Education,813511839
+103,Men's soccer,MSOC:104,Liam Nash,2015,2015,1,1,Summer 2015,Civil Engineering,812644216
+104,Men's soccer,MSOC:105,Trey Nash,2019,2021,3,3,Spring 2023,Health Science,813157314
+105,Men's soccer,MSOC:106,Noah Nguyen,2005,2008,4,4,Summer 2009,Accounting,814696173
+106,Men's soccer,MSOC:107,Chris Ortiz,2023,2024,2,2,n/a,Finance,818666331
+107,Men's soccer,MSOC:108,Matt Ortiz,2020,2021,2,2,Summer 2022,Management,817266761
+108,Men's soccer,MSOC:109,Blake Owens,2011,2013,3,3,Fall 2013,Supply Chain Management,810901018
+109,Men's soccer,MSOC:110,Jordan Owens,2024,2026,3,3,Spring 2026,Computer Science,811246341
+110,Men's soccer,MSOC:111,Carlos Perez,2009,2011,3,3,n/a,Exercise Science,816903866
+111,Men's soccer,MSOC:112,Kevin Perez,2015,2017,3,3,Fall 2017,Health Science,816937991
+112,Men's soccer,MSOC:113,Gabe Porter,2019,2020,2,2,Summer 2022,Marketing,817293976
+113,Men's soccer,MSOC:114,Aaron Quinn,2016,2018,3,3,Fall 2019,Hospitality Management,815421452
+114,Men's soccer,MSOC:115,Jordan Quinn,2025,2026,2,2,Fall 2026,Communication,CHECK MANUALLY
+115,Men's soccer,MSOC:116,Trey Quinn,2010,2011,2,2,Fall 2011,Civil Engineering,817927812
+116,Men's soccer,MSOC:117,Blake Reed,2002,2005,4,4,Summer 2006,Exercise Science,814102320
+117,Men's soccer,MSOC:118,Parker Reed,2011,2012,2,2,Spring 2013,Nursing,819604119
+118,Men's soccer,MSOC:119,Isaac Reyes,2021,2023,3,3,Fall 2025,Hospitality Management,811646749
+119,Men's soccer,MSOC:120,Jordan Reyes,2022,2022,1,1,Spring 2022,Criminal Justice,810462033
+120,Men's soccer,MSOC:121,Mason Reyes,2015,2018,4,4,n/a,Health Science,816994541
+121,Men's soccer,MSOC:122,Matt Reyes,2006,2006,1,1,Fall 2007,Communication,812583697
+122,Men's soccer,MSOC:123,Alex Rios,2010,2013,4,4,Summer 2013,Exercise Science,817620287
+123,Men's soccer,MSOC:124,Chase Rios,2002,2004,3,3,n/a,Criminal Justice,816876511
+124,Men's soccer,MSOC:125,Isaac Rios,2018,2018,1,1,Summer 2018,Accounting,813529946
+125,Men's soccer,MSOC:126,Zach Rivera,2022,2022,1,1,Spring 2022,Criminal Justice,818757035
+126,Men's soccer,MSOC:127,Brandon Rojas,2024,2024,1,1,Fall 2024,Accounting,811731127
+127,Men's soccer,MSOC:128,Aaron Russo,2018,2018,1,1,Spring 2019,Integrated Studies,811384990
+128,Men's soccer,MSOC:129,Lucas Russo,2003,2005,3,3,Spring 2005,Management,810146537
+129,Men's soccer,MSOC:130,Trey Russo,2003,2004,2,2,Fall 2004,Communication,812154223
+130,Men's soccer,MSOC:131,Cole Sanders,2002,2003,2,2,Spring 2003,Communication,816751078
+131,Men's soccer,MSOC:132,Josh Sanders,2017,2018,2,2,Summer 2018,Criminal Justice,812997542
+132,Men's soccer,MSOC:133,Max Sanders,2010,2012,3,3,n/a,Supply Chain Management,816296079
+133,Men's soccer,MSOC:134,Andre Santos,2009,2009,1,1,Fall 2009,Finance,814549070
+134,Men's soccer,MSOC:135,Grant Santos,2009,2012,4,4,Spring 2013,Nursing,812029849
+135,Men's soccer,MSOC:136,Victor Schmidt,2002,2005,4,4,n/a,Biology,812458412
+136,Men's soccer,MSOC:137,Wes Schmidt,2016,2016,1,1,Summer 2017,Biology,815800499
+137,Men's soccer,MSOC:138,Blake Shaw,2018,2021,4,4,n/a,Management,819664495
+138,Men's soccer,MSOC:139,Parker Shaw,2019,2022,4,4,Fall 2022,Integrated Studies,810939760
+139,Men's soccer,MSOC:140,Felipe Silva,2012,2015,4,4,Fall 2017,Marketing,816091390
+140,Men's soccer,MSOC:141,Jack Silva,2006,2007,2,2,n/a,Civil Engineering,816638289
+141,Men's soccer,MSOC:142,Ethan Soto,2014,2016,3,3,Summer 2017,Elementary Education,817808261
+142,Men's soccer,MSOC:143,Grant Soto,2012,2015,4,4,Fall 2015,Supply Chain Management,816828997
+143,Men's soccer,MSOC:144,David Sullivan,2019,2022,4,4,Summer 2022,Supply Chain Management,815373711
+144,Men's soccer,MSOC:145,Gabe Sullivan,2008,2011,4,4,Fall 2012,Computer Science,816364122
+145,Men's soccer,MSOC:146,Matt Sullivan,2018,2021,4,4,Spring 2023,Hospitality Management,819690272
+146,Men's soccer,MSOC:147,Jalen Tate,2013,2015,3,3,Summer 2015,Finance,810542466
+147,Men's soccer,MSOC:148,Kevin Tate,2022,2022,1,1,Fall 2023,Nursing,813640451
+148,Men's soccer,MSOC:149,Caleb Torres,2015,2015,1,1,Fall 2016,Hospitality Management,817409143
+149,Men's soccer,MSOC:150,Dante Torres,2007,2008,2,2,Spring 2008,Computer Science,816483758
+150,Men's soccer,MSOC:151,Eric Torres,2008,2011,4,4,Spring 2011,Psychology,812657559
+151,Men's soccer,MSOC:152,Tommy Torres,2007,2009,3,3,Spring 2010,Psychology,811185495
+152,Men's soccer,MSOC:153,Wes Torres,2020,2022,3,3,Fall 2023,Integrated Studies,811197137
+153,Men's soccer,MSOC:154,David Vargas,2003,2003,1,1,Summer 2004,Elementary Education,817260647
+154,Men's soccer,MSOC:155,Cameron Vega,2005,2005,1,1,Fall 2007,Management,812574192
+155,Men's soccer,MSOC:156,Liam Vega,2006,2007,2,2,n/a,Nursing,819597962
+156,Men's soccer,MSOC:157,Nick Vega,2008,2009,2,2,Fall 2011,Communication,819215081
+157,Men's soccer,MSOC:158,Carlos Wagner,2009,2010,2,2,n/a,Exercise Science,810396507
+158,Men's soccer,MSOC:159,Ben Walsh,2024,2024,1,1,Spring 2026,Elementary Education,812540357
+159,Men's soccer,MSOC:160,Cameron Walsh,2005,2006,2,2,Spring 2006,Criminal Justice,CHECK MANUALLY
+160,Men's soccer,MSOC:161,Carlos Walsh,2002,2003,2,2,Fall 2003,Psychology,811059701
+161,Men's soccer,MSOC:162,Daniel Walsh,2013,2016,4,4,Summer 2016,Criminal Justice,813630774
+162,Men's soccer,MSOC:163,Logan Ward,2013,2015,3,4,n/a,Economics,810591647
+163,Men's soccer,MSOC:164,Lucas Ward,2012,2015,4,4,Summer 2017,Elementary Education,814872338
+164,Men's soccer,MSOC:165,Dante Weber,2013,2013,1,1,Spring 2014,Civil Engineering,812025808
+165,Men's soccer,MSOC:166,Nate Weber,2016,2019,4,4,Spring 2019,Supply Chain Management,811763698
+166,Men's soccer,MSOC:167,Blake Wells,2012,2014,3,3,Spring 2014,Supply Chain Management,810624292
+167,Men's soccer,MSOC:168,Zach Wells,2009,2011,3,3,Summer 2011,Management,818742599
+168,Men's soccer,MSOC:169,Derek West,2001,2003,3,3,Summer 2005,Computer Science,814385983
+169,Men's soccer,MSOC:170,Jack West,2007,2009,3,3,n/a,Communication,819011419
+170,Men's soccer,MSOC:171,Bryce Wolfe,2018,2021,4,4,Spring 2021,Management,818724983
+171,Men's soccer,MSOC:172,Cameron Wolfe,2003,2004,2,2,Fall 2004,Supply Chain Management,810084713
+172,Men's soccer,MSOC:173,Max Wolfe,2020,2021,2,2,Summer 2022,Accounting,811054587
+173,Men's soccer,MSOC:174,Ryan Wolfe,2006,2008,3,3,Spring 2009,Elementary Education,817625471
+174,Men's soccer,MSOC:175,Reid Young,2011,2014,4,4,Spring 2016,Psychology,814313629
+175,Men's soccer,MSOC:176,Kevin Zimmer,2021,2023,3,3,Fall 2025,Psychology,811129830
+176,Men's soccer,MSOC:177,Reid Zimmer,2000,2003,4,4,Spring 2004,Criminal Justice,816918523
+1685,Men's tennis,MTEN:2,Blake Abbott,2016,2019,4,4,Summer 2019,Supply Chain Management,816064783
+1686,Men's tennis,MTEN:3,Victor Acosta,2021,2022,2,2,Summer 2022,Hospitality Management,816721655
+1687,Men's tennis,MTEN:4,Connor Alvarez,2006,2009,4,4,Fall 2009,Psychology,819306484
+1688,Men's tennis,MTEN:5,Liam Alvarez,2015,2015,1,1,n/a,Elementary Education,817085980
+1689,Men's tennis,MTEN:6,Jake Baker,2012,2013,2,2,Spring 2013,Marketing,812263043
+1690,Men's tennis,MTEN:7,Nate Baker,2009,2012,4,4,n/a,Psychology,817607297
+1691,Men's tennis,MTEN:8,Evan Brooks,2019,2022,4,4,Fall 2024,Marketing,819592172
+1692,Men's tennis,MTEN:9,Jose Brooks,2015,2016,2,2,Summer 2017,Accounting,814884186
+1693,Men's tennis,MTEN:10,Mason Bryant,2002,2004,3,3,n/a,Management,817850500
+1694,Men's tennis,MTEN:11,Nick Bryant,2002,2004,3,3,Spring 2006,Supply Chain Management,814814518
+1695,Men's tennis,MTEN:12,Josh Caldwell,2025,2026,2,2,Summer 2026,Health Science,815949967
+1696,Men's tennis,MTEN:13,Connor Castillo,2013,2014,2,2,Summer 2014,Nursing,817107887
+1697,Men's tennis,MTEN:14,Dante Chen,2017,2017,1,1,Fall 2017,Health Science,812270689
+1698,Men's tennis,MTEN:15,Jose Chen,2009,2009,1,1,n/a,Hospitality Management,815133082
+1699,Men's tennis,MTEN:16,Jose Coleman,2019,2019,1,1,Summer 2019,Elementary Education,810706668
+1700,Men's tennis,MTEN:17,Zach Coleman,2010,2011,2,2,Spring 2013,Psychology,818466881
+1701,Men's tennis,MTEN:18,Kevin Collins,2013,2016,4,4,n/a,Integrated Studies,813635730
+1702,Men's tennis,MTEN:19,Noah Cruz,2009,2012,4,4,Spring 2014,Nursing,815948432
+1703,Men's tennis,MTEN:20,Blake Dalton,2021,2024,4,4,Summer 2025,Supply Chain Management,816108137
+1704,Men's tennis,MTEN:21,Pablo Dalton,2004,2007,4,4,Summer 2009,Biology,818764564
+1705,Men's tennis,MTEN:22,Brandon Dixon,2009,2012,4,4,Spring 2012,Criminal Justice,819461131
+1706,Men's tennis,MTEN:23,Daniel Dixon,2014,2015,2,2,Fall 2015,Communication,817825034
+1707,Men's tennis,MTEN:24,Josh Duarte,2004,2007,4,4,n/a,Nursing,815838565
+1708,Men's tennis,MTEN:25,Reid Duarte,2014,2015,2,2,Summer 2015,Finance,812238396
+1709,Men's tennis,MTEN:26,Brandon Evans,2024,2024,1,1,Fall 2026,Elementary Education,810976306
+1710,Men's tennis,MTEN:27,Felipe Evans,2013,2016,4,4,Fall 2016,Criminal Justice,817216358
+1711,Men's tennis,MTEN:28,Blake Fleming,2023,2025,3,3,n/a,Marketing,817299888
+1712,Men's tennis,MTEN:29,Evan Fleming,2020,2022,3,3,Summer 2022,Exercise Science,817541341
+1713,Men's tennis,MTEN:30,Julian Flores,2020,2020,1,1,Fall 2021,Supply Chain Management,817432816
+1714,Men's tennis,MTEN:31,Seth Flores,2004,2004,1,1,Fall 2006,Biology,811237874
+1715,Men's tennis,MTEN:32,Pablo Foster,2010,2011,2,2,Summer 2011,Exercise Science,811874086
+1716,Men's tennis,MTEN:33,Trey Garcia,2019,2022,4,4,Spring 2023,Exercise Science,816661377
+1717,Men's tennis,MTEN:34,Tyler Gibson,2009,2010,2,2,Summer 2010,Criminal Justice,810259417
+1718,Men's tennis,MTEN:35,Brandon Gomez,2010,2013,4,4,Spring 2014,Exercise Science,819442895
+1719,Men's tennis,MTEN:36,Dylan Grant,2013,2016,4,4,Fall 2018,Finance,812187841
+1720,Men's tennis,MTEN:37,Grant Grant,2019,2021,3,3,Fall 2022,Biology,813079321
+1721,Men's tennis,MTEN:38,Marcus Grant,2015,2018,4,4,Summer 2020,Psychology,819226959
+1722,Men's tennis,MTEN:39,Dylan Hansen,2006,2006,1,1,Fall 2008,Hospitality Management,815204734
+1723,Men's tennis,MTEN:40,Julian Hansen,2002,2005,4,4,Fall 2005,Economics,815910329
+1724,Men's tennis,MTEN:41,Omar Hansen,2001,2004,4,4,Fall 2005,Communication,814048858
+1725,Men's tennis,MTEN:42,Kyle Herrera,2023,2026,4,4,Summer 2026,Management,817309910
+1726,Men's tennis,MTEN:43,Luis Hughes,2006,2009,4,4,Summer 2010,Computer Science,814293600
+1727,Men's tennis,MTEN:44,Isaac Jensen,2006,2009,4,4,n/a,Exercise Science,818098029
+1728,Men's tennis,MTEN:45,Marcus Jensen,2002,2005,4,4,n/a,Criminal Justice,817298944
+1729,Men's tennis,MTEN:46,Alex Keller,2017,2018,2,2,n/a,Computer Science,812537506
+1730,Men's tennis,MTEN:47,Eli Keller,2006,2007,2,2,n/a,Exercise Science,813649000
+1731,Men's tennis,MTEN:48,Andre Kim,2003,2005,3,3,n/a,Nursing,815543935
+1732,Men's tennis,MTEN:49,Lucas Kim,2019,2020,2,2,Fall 2022,Criminal Justice,811977818
+1733,Men's tennis,MTEN:50,Marcus Klein,2018,2021,4,4,Summer 2022,Psychology,816405902
+1734,Men's tennis,MTEN:51,Sam Klein,2005,2006,2,2,Summer 2006,Elementary Education,818899146
+1735,Men's tennis,MTEN:52,Dante Lambert,2021,2021,1,1,Fall 2023,Supply Chain Management,810715626
+1736,Men's tennis,MTEN:53,Parker Larsen,2003,2006,4,4,n/a,Economics,813753490
+1737,Men's tennis,MTEN:54,Daniel Marsh,2012,2013,2,2,Summer 2015,Accounting,811936387
+1738,Men's tennis,MTEN:55,Sam Marsh,2012,2015,4,4,Spring 2015,Civil Engineering,818551857
+1739,Men's tennis,MTEN:56,Jose Medina,2001,2004,4,4,Spring 2004,Supply Chain Management,816505111
+1740,Men's tennis,MTEN:57,Ethan Molina,2014,2016,3,3,Spring 2016,Management,819892077
+1741,Men's tennis,MTEN:58,Connor Moreno,2010,2013,4,4,Spring 2014,Criminal Justice,816513589
+1742,Men's tennis,MTEN:59,Eric Murphy,2004,2007,4,4,n/a,Economics,811521442
+1743,Men's tennis,MTEN:60,Hunter Murphy,2016,2019,4,4,Spring 2020,Finance,812058353
+1744,Men's tennis,MTEN:61,Nick Nash,2021,2024,4,4,Fall 2024,Civil Engineering,816632287
+1745,Men's tennis,MTEN:62,Lucas Nguyen,2019,2019,1,1,n/a,Computer Science,818200867
+1746,Men's tennis,MTEN:63,Sean Nguyen,2011,2014,4,4,Summer 2014,Biology,819683580
+1747,Men's tennis,MTEN:64,David Novak,2007,2010,4,4,Summer 2010,Integrated Studies,818067403
+1748,Men's tennis,MTEN:65,Jalen Ortiz,2010,2012,3,3,Summer 2012,Supply Chain Management,816895686
+1749,Men's tennis,MTEN:66,Alex Owens,2024,2026,3,3,Spring 2027,Supply Chain Management,812758768
+1750,Men's tennis,MTEN:67,Ethan Owens,2017,2018,2,2,Fall 2019,Civil Engineering,816420708
+1751,Men's tennis,MTEN:68,Gabe Owens,2017,2018,2,2,Summer 2018,Integrated Studies,818186666
+1752,Men's tennis,MTEN:69,Jack Patel,2024,2024,1,1,Summer 2025,Civil Engineering,810578928
+1753,Men's tennis,MTEN:70,Ben Perez,2013,2016,4,4,n/a,Civil Engineering,812971440
+1754,Men's tennis,MTEN:71,Josh Porter,2021,2022,2,2,Spring 2023,Criminal Justice,815005791
+1755,Men's tennis,MTEN:72,Brandon Ramos,2014,2016,3,3,Summer 2017,Exercise Science,811675430
+1756,Men's tennis,MTEN:73,Victor Ramos,2004,2005,2,2,n/a,Psychology,818413359
+1757,Men's tennis,MTEN:74,Isaac Reed,2007,2008,2,2,n/a,Biology,810964047
+1758,Men's tennis,MTEN:75,David Rios,2010,2013,4,4,Summer 2015,Civil Engineering,CHECK MANUALLY
+1759,Men's tennis,MTEN:76,Gabe Rojas,2003,2005,3,3,n/a,Communication,818149301
+1760,Men's tennis,MTEN:77,Jordan Russo,2003,2005,3,3,Spring 2006,Civil Engineering,815097499
+1761,Men's tennis,MTEN:78,Josh Santos,2004,2007,4,4,Fall 2007,Psychology,818199347
+1762,Men's tennis,MTEN:79,Daniel Silva,2003,2004,2,2,Fall 2004,Health Science,812667551
+1763,Men's tennis,MTEN:80,Lucas Soto,2008,2009,2,2,Fall 2010,Elementary Education,813609725
+1764,Men's tennis,MTEN:81,Luis Stone,2023,2024,2,2,Fall 2025,Communication,816477407
+1765,Men's tennis,MTEN:82,Liam Tate,2014,2017,4,4,Spring 2018,Integrated Studies,817361324
+1766,Men's tennis,MTEN:83,Tyler Tate,2004,2005,2,2,Summer 2005,Civil Engineering,810201624
+1767,Men's tennis,MTEN:84,Trey Torres,2015,2018,4,4,Spring 2018,Marketing,812726629
+1768,Men's tennis,MTEN:85,Wes Vargas,2010,2012,3,3,Spring 2014,Elementary Education,815981398
+1769,Men's tennis,MTEN:86,Eric Walsh,2015,2016,2,2,n/a,Economics,816314910
+1770,Men's tennis,MTEN:87,Sam Wells,2019,2021,3,3,Summer 2023,Management,816717239
+1771,Men's tennis,MTEN:88,Josh Wolfe,2023,2025,3,3,Spring 2025,Nursing,819350457
+1772,Men's tennis,MTEN:89,Victor Wolfe,2008,2011,4,4,n/a,Elementary Education,815395174
+1773,Men's tennis,MTEN:90,Ethan Zimmer,2010,2013,4,4,Spring 2014,Communication,812553392
+1774,Men's tennis,MTEN:91,Julian Zimmer,2020,2022,3,3,Spring 2022,Psychology,815761650
+308,Men's cross country,MXC:2,Jordan Baker,2004,2004,1,1,Summer 2004,Communication,812288846
+309,Men's cross country,MXC:3,Blake Bennett,2003,2005,3,3,n/a,Elementary Education,815650846
+310,Men's cross country,MXC:4,Cole Bennett,2008,2010,3,3,Spring 2011,Management,819954685
+311,Men's cross country,MXC:5,Nick Brandt,2011,2012,2,2,n/a,Finance,812613385
+312,Men's cross country,MXC:6,Bryce Brooks,2006,2009,4,4,n/a,Finance,818153761
+313,Men's cross country,MXC:7,Connor Brooks,2022,2023,2,2,Summer 2023,Exercise Science,810215303
+314,Men's cross country,MXC:8,Connor Bryant,2011,2013,3,3,n/a,Criminal Justice,818840877
+315,Men's cross country,MXC:9,David Caldwell,2009,2009,1,1,Spring 2009,Communication,812048088
+316,Men's cross country,MXC:10,Hunter Carter,2015,2018,4,4,Summer 2019,Computer Science,817927342
+317,Men's cross country,MXC:11,Isaac Carter,2020,2021,2,2,n/a,Biology,813434061
+318,Men's cross country,MXC:12,Reid Carter,2003,2006,4,4,n/a,Marketing,810848424
+319,Men's cross country,MXC:13,Felipe Castillo,2016,2019,4,4,Spring 2020,Economics,818605637
+320,Men's cross country,MXC:14,Ryan Castillo,2006,2008,3,3,Summer 2008,Management,814171158
+321,Men's cross country,MXC:15,Eli Coleman,2013,2015,3,3,Summer 2015,Criminal Justice,812845180
+322,Men's cross country,MXC:16,Isaac Cruz,2011,2014,4,4,n/a,Nursing,810072314
+323,Men's cross country,MXC:17,Josh Diaz,2022,2023,2,2,Spring 2025,Criminal Justice,819549955
+324,Men's cross country,MXC:18,Dante Duarte,2020,2023,4,4,Fall 2024,Management,814342274
+325,Men's cross country,MXC:19,Jalen Duarte,2017,2020,4,4,Fall 2020,Psychology,818108670
+326,Men's cross country,MXC:20,Julian Duarte,2020,2022,3,3,Spring 2023,Accounting,815221559
+327,Men's cross country,MXC:21,Victor Evans,2025,2025,1,1,Spring 2025,Accounting,810942198
+328,Men's cross country,MXC:22,Alex Foster,2023,2026,4,4,Spring 2028,Hospitality Management,814028360
+329,Men's cross country,MXC:23,Mason Foster,2023,2023,1,1,Spring 2025,Economics,815540342
+330,Men's cross country,MXC:24,Derek Garcia,2010,2011,2,2,Spring 2011,Hospitality Management,812548077
+331,Men's cross country,MXC:25,Cameron Gibson,2009,2012,4,4,Spring 2012,Accounting,813062110
+332,Men's cross country,MXC:26,Josh Gibson,2002,2003,2,2,Spring 2004,Civil Engineering,819560592
+333,Men's cross country,MXC:27,Mason Gibson,2019,2022,4,4,n/a,Civil Engineering,CHECK MANUALLY
+334,Men's cross country,MXC:28,Pablo Gibson,2011,2012,2,2,Fall 2013,Elementary Education,817290451
+335,Men's cross country,MXC:29,Caleb Griffin,2010,2011,2,2,n/a,Management,810175426
+336,Men's cross country,MXC:30,Dante Hansen,2004,2005,2,2,Fall 2006,Economics,CHECK MANUALLY
+337,Men's cross country,MXC:31,Jack Hansen,2012,2012,1,1,Fall 2013,Hospitality Management,812737606
+338,Men's cross country,MXC:32,Caleb Harper,2005,2006,2,2,Spring 2007,Nursing,812702185
+339,Men's cross country,MXC:33,Dylan Ibarra,2019,2020,2,2,Fall 2020,Finance,818653632
+340,Men's cross country,MXC:34,Connor Jensen,2010,2011,2,2,Fall 2012,Marketing,814170338
+341,Men's cross country,MXC:35,Kyle Jensen,2017,2018,2,2,Spring 2018,Elementary Education,813963317
+342,Men's cross country,MXC:36,Sean Jensen,2004,2007,4,4,n/a,Elementary Education,810046361
+343,Men's cross country,MXC:37,Ryan Keller,2008,2009,2,2,Fall 2009,Accounting,819068372
+344,Men's cross country,MXC:38,Diego Klein,2018,2021,4,4,Spring 2022,Marketing,813588138
+345,Men's cross country,MXC:39,Felipe Klein,2010,2010,1,1,Summer 2012,Supply Chain Management,817916572
+346,Men's cross country,MXC:40,Wes Lambert,2012,2012,1,1,Fall 2013,Psychology,815693747
+347,Men's cross country,MXC:41,Logan Medina,2016,2018,3,3,Spring 2018,Finance,813032782
+348,Men's cross country,MXC:42,Brandon Meyer,2005,2008,4,4,Summer 2008,Supply Chain Management,811303272
+349,Men's cross country,MXC:43,Sean Meyer,2005,2008,4,4,Spring 2010,Hospitality Management,815502048
+350,Men's cross country,MXC:44,Luis Molina,2006,2009,4,4,Summer 2010,Elementary Education,813925621
+351,Men's cross country,MXC:45,Ryan Molina,2016,2017,2,2,n/a,Supply Chain Management,818391684
+352,Men's cross country,MXC:46,Caleb Murphy,2021,2021,1,1,Fall 2022,Supply Chain Management,815386782
+353,Men's cross country,MXC:47,Grant Nash,2022,2023,2,2,Summer 2024,Biology,812214082
+354,Men's cross country,MXC:48,Ben Nguyen,2003,2003,1,1,n/a,Marketing,819262004
+355,Men's cross country,MXC:49,Chris Nguyen,2009,2011,3,3,Spring 2012,Biology,816747172
+356,Men's cross country,MXC:50,Jose Nguyen,2007,2007,1,1,Spring 2009,Integrated Studies,812268602
+357,Men's cross country,MXC:51,Marcus Novak,2017,2020,4,4,Summer 2021,Accounting,815073683
+358,Men's cross country,MXC:52,Connor Owens,2005,2005,1,1,Fall 2006,Finance,817733255
+359,Men's cross country,MXC:53,Logan Owens,2021,2023,3,3,Summer 2023,Supply Chain Management,816480012
+360,Men's cross country,MXC:54,Grant Perez,2025,2025,1,1,Spring 2025,Civil Engineering,817606470
+361,Men's cross country,MXC:55,Isaac Perez,2013,2013,1,1,n/a,Nursing,812481291
+362,Men's cross country,MXC:56,Evan Porter,2012,2012,1,1,Summer 2012,Elementary Education,812935425
+363,Men's cross country,MXC:57,Jose Porter,2011,2014,4,4,Fall 2016,Nursing,813179047
+364,Men's cross country,MXC:58,Bryce Ramos,2012,2013,2,2,Fall 2013,Management,815224618
+365,Men's cross country,MXC:59,Pablo Ramos,2023,2026,4,4,Spring 2027,Management,817508031
+366,Men's cross country,MXC:60,Derek Reed,2001,2004,4,4,n/a,Finance,818884117
+367,Men's cross country,MXC:61,Daniel Reyes,2010,2010,1,1,Fall 2011,Civil Engineering,814229143
+368,Men's cross country,MXC:62,Jalen Rivera,2007,2008,2,2,Fall 2010,Psychology,811063473
+369,Men's cross country,MXC:63,Mason Rivera,2013,2014,2,2,Summer 2016,Criminal Justice,814855364
+370,Men's cross country,MXC:64,David Rojas,2004,2007,4,4,Summer 2007,Hospitality Management,810963616
+371,Men's cross country,MXC:65,Cole Schmidt,2009,2011,3,3,Fall 2011,Criminal Justice,813827471
+372,Men's cross country,MXC:66,Marcus Shaw,2014,2017,4,4,Spring 2019,Computer Science,819503415
+373,Men's cross country,MXC:67,Ben Sims,2010,2012,3,3,Spring 2013,Accounting,818126419
+374,Men's cross country,MXC:68,Carlos Sims,2006,2006,1,1,n/a,Psychology,811196962
+375,Men's cross country,MXC:69,Omar Soto,2004,2007,4,4,Fall 2007,Finance,812864981
+376,Men's cross country,MXC:70,Reid Soto,2005,2006,2,2,Spring 2006,Hospitality Management,811575770
+377,Men's cross country,MXC:71,Jake Stone,2013,2015,3,3,Summer 2017,Health Science,816560735
+378,Men's cross country,MXC:72,Ben Sullivan,2012,2015,4,4,Fall 2015,Elementary Education,810541420
+379,Men's cross country,MXC:73,Eli Sullivan,2019,2022,4,4,Spring 2023,Exercise Science,818455925
+380,Men's cross country,MXC:74,Grant Vargas,2010,2013,4,4,Fall 2014,Accounting,811292489
+381,Men's cross country,MXC:75,Noah Vargas,2002,2004,3,3,Spring 2006,Supply Chain Management,819314194
+382,Men's cross country,MXC:76,Miles Wagner,2025,2026,2,2,Fall 2027,Communication,817217971
+383,Men's cross country,MXC:77,Mateo Weber,2004,2004,1,1,Fall 2005,Biology,813121111
+384,Men's cross country,MXC:78,Tyler Weber,2002,2005,4,4,Summer 2005,Exercise Science,815645857
+385,Men's cross country,MXC:79,Trey Wells,2004,2007,4,4,n/a,Computer Science,814409956
+386,Men's cross country,MXC:80,Adrian West,2004,2007,4,4,n/a,Health Science,811779299
+387,Men's cross country,MXC:81,Dylan West,2008,2009,2,2,n/a,Elementary Education,818156563
+388,Men's cross country,MXC:82,Grant West,2009,2012,4,4,n/a,Psychology,813568085
+389,Men's cross country,MXC:83,Liam West,2015,2017,3,3,Fall 2017,Nursing,813420464
+390,Men's cross country,MXC:84,Trey West,2018,2019,2,2,n/a,Accounting,819258252
+391,Men's cross country,MXC:85,Andre Zimmer,2018,2018,1,1,Spring 2018,Supply Chain Management,816036584
+392,Men's cross country,MXC:86,Parker Zimmer,2018,2018,1,1,Spring 2018,Computer Science,816971606
+393,Men's cross country,MXC:87,Zach Zimmer,2008,2010,3,3,Spring 2010,Marketing,818712829
+1310,Softball,SOFT:2,Bailey Abbott,2017,2019,3,3,n/a,Criminal Justice,810011416
+1311,Softball,SOFT:3,Brooke Abbott,2013,2014,2,2,Spring 2014,Management,816828086
+1312,Softball,SOFT:4,Luisa Abbott,2010,2011,2,2,Spring 2011,Finance,811519492
+1313,Softball,SOFT:5,Brooke Acosta,2012,2014,3,3,Fall 2014,Economics,818104550
+1314,Softball,SOFT:6,Emma Acosta,2013,2016,4,4,Summer 2018,Integrated Studies,813537042
+1315,Softball,SOFT:7,Sydney Acosta,2013,2015,3,3,Spring 2015,Biology,817443436
+1316,Softball,SOFT:8,Amanda Alvarez,2012,2012,1,1,Summer 2012,Exercise Science,811106529
+1317,Softball,SOFT:9,Kate Alvarez,2017,2020,4,4,Fall 2020,Management,814727961
+1318,Softball,SOFT:10,Lauren Alvarez,2024,2026,3,3,Spring 2026,Finance,811880392
+1319,Softball,SOFT:11,Megan Alvarez,2008,2008,1,1,Summer 2009,Exercise Science,817354022
+1320,Softball,SOFT:12,Kylie Baker,2019,2022,4,4,Summer 2023,Integrated Studies,810828890
+1321,Softball,SOFT:13,Bailey Brandt,2018,2019,2,2,Spring 2020,Health Science,CHECK MANUALLY
+1322,Softball,SOFT:14,Jess Brandt,2015,2017,3,3,Summer 2018,Health Science,810492699
+1323,Softball,SOFT:15,Grace Brooks,2010,2013,4,4,Summer 2014,Civil Engineering,812033723
+1324,Softball,SOFT:16,Olivia Brooks,2001,2004,4,4,Spring 2005,Exercise Science,814749549
+1325,Softball,SOFT:17,Jenna Bryant,2008,2008,1,1,Summer 2008,Communication,812720195
+1326,Softball,SOFT:18,Luisa Caldwell,2011,2014,4,4,Summer 2014,Nursing,813895753
+1327,Softball,SOFT:19,Mia Caldwell,2006,2008,3,3,Summer 2008,Economics,813928763
+1328,Softball,SOFT:20,Emily Carter,2011,2011,1,1,Spring 2012,Nursing,814431333
+1329,Softball,SOFT:21,Ashley Castillo,2015,2016,2,2,Fall 2017,Supply Chain Management,815392354
+1330,Softball,SOFT:22,Hannah Castillo,2010,2013,4,4,n/a,Accounting,817761825
+1331,Softball,SOFT:23,Bailey Chen,2015,2015,1,1,Summer 2016,Communication,813724190
+1332,Softball,SOFT:24,Carly Chen,2006,2007,2,2,Summer 2008,Accounting,819579136
+1333,Softball,SOFT:25,Sara Chen,2013,2014,2,2,Fall 2016,Health Science,815212978
+1334,Softball,SOFT:26,Bailey Coleman,2014,2017,4,4,Summer 2018,Civil Engineering,814603314
+1335,Softball,SOFT:27,Grace Coleman,2020,2020,1,1,Spring 2020,Supply Chain Management,813851030
+1336,Softball,SOFT:28,Hannah Coleman,2012,2015,4,4,n/a,Integrated Studies,817910532
+1337,Softball,SOFT:29,Kylie Coleman,2019,2021,3,3,n/a,Psychology,819867053
+1338,Softball,SOFT:30,Paige Coleman,2009,2012,4,4,Spring 2013,Biology,818046594
+1339,Softball,SOFT:31,Erin Collins,2020,2022,3,3,Summer 2022,Finance,818347831
+1340,Softball,SOFT:32,Gabby Collins,2021,2021,1,1,n/a,Finance,817666232
+1341,Softball,SOFT:33,Kate Collins,2007,2010,4,4,n/a,Civil Engineering,818632729
+1342,Softball,SOFT:34,Leah Cruz,2023,2026,4,4,Fall 2026,Nursing,812423727
+1343,Softball,SOFT:35,Lena Dalton,2004,2004,1,1,Fall 2004,Civil Engineering,815257537
+1344,Softball,SOFT:36,Emma Diaz,2012,2015,4,4,n/a,Exercise Science,815396612
+1345,Softball,SOFT:37,Julia Diaz,2025,2026,2,2,Spring 2027,Finance,819876163
+1346,Softball,SOFT:38,Luisa Diaz,2012,2015,4,4,Summer 2017,Exercise Science,811504174
+1347,Softball,SOFT:39,Claire Dixon,2017,2018,2,2,Fall 2019,Integrated Studies,812942839
+1348,Softball,SOFT:40,Ella Duarte,2022,2024,3,3,Spring 2024,Hospitality Management,818113463
+1349,Softball,SOFT:41,Morgan Duarte,2014,2016,3,3,Spring 2018,Civil Engineering,818916895
+1350,Softball,SOFT:42,Riley Duarte,2010,2013,4,4,n/a,Economics,814893389
+1351,Softball,SOFT:43,Rachel Ellis,2004,2005,2,2,Fall 2005,Criminal Justice,815655961
+1352,Softball,SOFT:44,Reagan Ellis,2010,2012,3,3,n/a,Finance,819840391
+1353,Softball,SOFT:45,Jess Evans,2012,2015,4,4,Fall 2016,Communication,819963852
+1354,Softball,SOFT:46,Brooke Fischer,2004,2006,3,3,n/a,Health Science,816596730
+1355,Softball,SOFT:47,Amber Fleming,2002,2005,4,4,n/a,Communication,818890710
+1356,Softball,SOFT:48,Isabel Flores,2009,2010,2,2,Fall 2010,Hospitality Management,815901100
+1357,Softball,SOFT:49,Sofia Flores,2013,2013,1,1,Summer 2014,Integrated Studies,819334123
+1358,Softball,SOFT:50,Abby Foster,2010,2013,4,4,n/a,Supply Chain Management,810525617
+1359,Softball,SOFT:51,Dani Foster,2013,2013,1,1,Summer 2013,Health Science,813113121
+1360,Softball,SOFT:52,Jess Foster,2024,2024,1,1,Summer 2025,Marketing,816368513
+1361,Softball,SOFT:53,Lena Foster,2014,2017,4,4,Summer 2018,Exercise Science,815932447
+1362,Softball,SOFT:54,Lily Foster,2012,2015,4,4,Fall 2017,Accounting,814629311
+1363,Softball,SOFT:55,Olivia Foster,2019,2019,1,1,Spring 2019,Supply Chain Management,818845561
+1364,Softball,SOFT:56,Amanda Garcia,2019,2019,1,1,n/a,Elementary Education,817344918
+1365,Softball,SOFT:57,Emma Garcia,2007,2010,4,4,n/a,Integrated Studies,816780162
+1366,Softball,SOFT:58,Nina Hale,2008,2008,1,1,Spring 2008,Marketing,811263189
+1367,Softball,SOFT:59,Kayla Hansen,2023,2026,4,4,Summer 2026,Supply Chain Management,819621069
+1368,Softball,SOFT:60,Elena Herrera,2018,2020,3,3,Fall 2020,Elementary Education,813656859
+1369,Softball,SOFT:61,Lily Herrera,2013,2016,4,4,Fall 2017,Integrated Studies,811196373
+1370,Softball,SOFT:62,Hannah Holland,2019,2019,1,1,Spring 2020,Management,817872200
+514,Softball,SOFT:63,Tori Holland,2002,2005,4,4,Summer 2005,Marketing,814534873
+1371,Softball,SOFT:64,Claire Ibarra,2006,2007,2,2,Fall 2008,Biology,816746385
+1372,Softball,SOFT:65,Luisa Ibarra,2014,2017,4,4,Spring 2017,Hospitality Management,819271038
+1373,Softball,SOFT:66,Sydney Ibarra,2005,2008,4,4,n/a,Economics,810377934
+1374,Softball,SOFT:67,Emily Jansen,2007,2009,3,3,n/a,Civil Engineering,818459038
+1375,Softball,SOFT:68,Morgan Jansen,2022,2024,3,3,Spring 2024,Hospitality Management,812316884
+1376,Softball,SOFT:69,Chloe Jensen,2023,2024,2,2,Spring 2026,Psychology,814865238
+1377,Softball,SOFT:70,Elena Jensen,2010,2013,4,4,Summer 2013,Computer Science,810369798
+1378,Softball,SOFT:71,Gabby Jensen,2024,2026,3,3,Summer 2026,Biology,817005756
+1379,Softball,SOFT:72,Camila Keller,2005,2007,3,3,n/a,Communication,CHECK MANUALLY
+1380,Softball,SOFT:73,Kayla Keller,2008,2011,4,4,Fall 2011,Accounting,813247213
+1381,Softball,SOFT:74,Sydney Keller,2020,2021,2,2,Fall 2021,Finance,812401539
+1382,Softball,SOFT:75,Bailey Kim,2004,2007,4,4,n/a,Integrated Studies,811747154
+1383,Softball,SOFT:76,Olivia Kim,2010,2012,3,3,Summer 2012,Supply Chain Management,817553060
+1384,Softball,SOFT:77,Savannah Kim,2002,2005,4,4,Spring 2005,Nursing,818476664
+1385,Softball,SOFT:78,Alexis Klein,2004,2004,1,1,Spring 2005,Supply Chain Management,819606307
+1386,Softball,SOFT:79,Brianna Klein,2000,2003,4,4,n/a,Communication,815950260
+1387,Softball,SOFT:80,Emily Klein,2013,2016,4,4,Fall 2016,Nursing,814534785
+1388,Softball,SOFT:81,Jade Klein,2018,2020,3,3,n/a,Civil Engineering,812605251
+1389,Softball,SOFT:82,Maya Klein,2013,2016,4,4,Fall 2017,Hospitality Management,811459019
+1390,Softball,SOFT:83,Megan Klein,2007,2008,2,2,Spring 2008,Elementary Education,815747425
+1391,Softball,SOFT:84,Emily Larsen,2003,2005,3,3,n/a,Criminal Justice,814649306
+1392,Softball,SOFT:85,Lena Larsen,2001,2003,3,3,Spring 2003,Biology,811820433
+1393,Softball,SOFT:86,Reagan Lopez,2021,2023,3,3,Summer 2024,Computer Science,813279826
+1394,Softball,SOFT:87,Alexis Lowe,2006,2009,4,4,n/a,Economics,810214382
+1395,Softball,SOFT:88,Bella Lowe,2006,2007,2,2,Summer 2008,Elementary Education,818878361
+1396,Softball,SOFT:89,Mackenzie Lowe,2002,2003,2,2,Summer 2003,Computer Science,814775521
+1397,Softball,SOFT:90,Reagan Lowe,2004,2007,4,4,n/a,Hospitality Management,819634015
+1398,Softball,SOFT:91,Emily Martin,2025,2025,1,1,Summer 2025,Biology,810372236
+1399,Softball,SOFT:92,Alyssa Medina,2022,2025,4,4,n/a,Criminal Justice,817498460
+1400,Softball,SOFT:93,Jenna Medina,2010,2010,1,1,Fall 2011,Accounting,818040864
+1401,Softball,SOFT:94,Madison Medina,2021,2023,3,3,Summer 2024,Accounting,817549698
+1402,Softball,SOFT:95,Luisa Meyer,2005,2006,2,2,n/a,Integrated Studies,812571542
+1403,Softball,SOFT:96,Ella Moreno,2015,2016,2,2,Spring 2016,Biology,814442027
+1404,Softball,SOFT:97,Leah Moreno,2006,2008,3,3,Fall 2009,Supply Chain Management,819344077
+1405,Softball,SOFT:98,Zoe Moreno,2024,2024,1,1,Summer 2025,Nursing,812885952
+1406,Softball,SOFT:99,Bella Nash,2018,2018,1,1,Fall 2018,Psychology,814452700
+1407,Softball,SOFT:100,Kendall Nash,2008,2011,4,4,Fall 2012,Computer Science,814487474
+1408,Softball,SOFT:101,Lily Nguyen,2007,2009,3,3,Spring 2010,Nursing,815942168
+1409,Softball,SOFT:102,Brooke Ortiz,2020,2020,1,1,Fall 2020,Elementary Education,811670031
+1410,Softball,SOFT:103,Erin Ortiz,2021,2021,1,1,Summer 2022,Exercise Science,819567650
+1411,Softball,SOFT:104,Mackenzie Ortiz,2010,2013,4,4,Fall 2013,Exercise Science,813187263
+1412,Softball,SOFT:105,Zoe Ortiz,2024,2026,3,3,Summer 2026,Computer Science,810608981
+1413,Softball,SOFT:106,Alexis Owens,2018,2020,3,3,Fall 2022,Biology,CHECK MANUALLY
+1414,Softball,SOFT:107,Kate Owens,2002,2005,4,4,n/a,Communication,811602819
+1415,Softball,SOFT:108,Abby Perez,2004,2004,1,1,Summer 2005,Hospitality Management,814500253
+1416,Softball,SOFT:109,Emma Porter,2014,2017,4,4,Spring 2019,Supply Chain Management,810625700
+1417,Softball,SOFT:110,Kara Porter,2022,2025,4,4,Spring 2025,Civil Engineering,812642733
+1418,Softball,SOFT:111,Carly Quinn,2005,2005,1,1,n/a,Criminal Justice,813530664
+1419,Softball,SOFT:112,Hannah Quinn,2022,2023,2,2,Spring 2024,Exercise Science,810591643
+1420,Softball,SOFT:113,Isabel Quinn,2017,2018,2,2,Summer 2020,Health Science,811296826
+1421,Softball,SOFT:114,Sara Quinn,2017,2019,3,3,Summer 2019,Integrated Studies,816856531
+1422,Softball,SOFT:115,Camila Ramos,2008,2009,2,2,Summer 2010,Accounting,819133248
+1423,Softball,SOFT:116,Hannah Ramos,2017,2020,4,4,Fall 2020,Nursing,817614022
+1424,Softball,SOFT:117,Ana Reed,2013,2016,4,4,n/a,Exercise Science,817641765
+1425,Softball,SOFT:118,Leah Reyes,2008,2008,1,1,Spring 2009,Criminal Justice,814751881
+1426,Softball,SOFT:119,Nina Reyes,2017,2017,1,1,Fall 2017,Biology,812165738
+1427,Softball,SOFT:120,Dani Rios,2023,2026,4,4,Spring 2026,Hospitality Management,812262050
+1428,Softball,SOFT:121,Hailey Rios,2005,2007,3,3,Spring 2007,Finance,817857612
+1429,Softball,SOFT:122,Maya Rios,2002,2003,2,2,Summer 2003,Accounting,815529956
+1430,Softball,SOFT:123,Ella Rivera,2003,2003,1,1,Summer 2003,Biology,817617835
+1431,Softball,SOFT:124,Julia Rivera,2021,2022,2,2,Summer 2024,Marketing,815777987
+1432,Softball,SOFT:125,Kara Rivera,2017,2020,4,4,Spring 2022,Economics,819904364
+1433,Softball,SOFT:126,Lauren Rivera,2013,2013,1,1,n/a,Elementary Education,811831039
+1434,Softball,SOFT:127,Luisa Rojas,2009,2012,4,4,Fall 2012,Communication,818118380
+1435,Softball,SOFT:128,Nina Rojas,2003,2005,3,3,Summer 2007,Criminal Justice,813506079
+1436,Softball,SOFT:129,Jess Russo,2004,2007,4,4,Summer 2008,Criminal Justice,816251319
+1437,Softball,SOFT:130,Leah Sanders,2025,2025,1,1,Fall 2026,Exercise Science,813485886
+1438,Softball,SOFT:131,Lily Santos,2006,2006,1,1,Spring 2007,Management,818897646
+1439,Softball,SOFT:132,Amanda Schmidt,2011,2012,2,2,Fall 2014,Civil Engineering,810170551
+1440,Softball,SOFT:133,Camila Schmidt,2015,2018,4,4,Fall 2019,Hospitality Management,813769028
+547,Softball,SOFT:134,Elena Schmidt,2000,2003,4,4,Summer 2003,Supply Chain Management,813965938
+1441,Softball,SOFT:135,Emily Schmidt,2011,2014,4,4,Summer 2014,Health Science,815015447
+1442,Softball,SOFT:136,Luisa Schmidt,2008,2011,4,4,n/a,Communication,813905170
+1443,Softball,SOFT:137,Mackenzie Shaw,2024,2024,1,1,Fall 2024,Management,811284318
+1444,Softball,SOFT:138,Olivia Silva,2018,2018,1,1,Summer 2019,Biology,812447513
+1445,Softball,SOFT:139,Riley Silva,2018,2021,4,4,Spring 2021,Communication,819033646
+1446,Softball,SOFT:140,Tori Silva,2016,2019,4,4,Summer 2020,Management,812656289
+1447,Softball,SOFT:141,Natalie Soto,2020,2023,4,4,Fall 2023,Computer Science,814300222
+1448,Softball,SOFT:142,Camila Stone,2017,2017,1,1,Fall 2017,Health Science,819908699
+557,Softball,SOFT:143,Ella Stone,2003,2005,3,3,Spring 2005,Integrated Studies,817050624
+1449,Softball,SOFT:144,Erin Stone,2018,2020,3,3,Summer 2020,Civil Engineering,814592215
+1450,Softball,SOFT:145,Mia Stone,2018,2019,2,2,Summer 2020,Civil Engineering,818066818
+1451,Softball,SOFT:146,Amanda Sullivan,2012,2015,4,4,Spring 2017,Accounting,815032469
+1452,Softball,SOFT:147,Brooke Sullivan,2019,2020,2,2,Spring 2022,Exercise Science,816566634
+1453,Softball,SOFT:148,Tori Sullivan,2014,2016,3,3,Spring 2016,Computer Science,815828577
+1454,Softball,SOFT:149,Zoe Sullivan,2002,2004,3,3,n/a,Accounting,810794129
+1455,Softball,SOFT:150,Brooke Tate,2004,2005,2,2,n/a,Supply Chain Management,811957057
+1456,Softball,SOFT:151,Brooke Torres,2018,2019,2,2,n/a,Psychology,819536245
+1457,Softball,SOFT:152,Leah Torres,2013,2015,3,3,Fall 2015,Exercise Science,818091000
+1458,Softball,SOFT:153,Lauren Tucker,2010,2011,2,2,Spring 2011,Accounting,819874090
+1459,Softball,SOFT:154,Lena Tucker,2007,2010,4,4,Fall 2012,Marketing,811158016
+1460,Softball,SOFT:155,Olivia Tucker,2018,2021,4,4,Fall 2021,Civil Engineering,819724134
+1461,Softball,SOFT:156,Paige Tucker,2013,2013,1,1,n/a,Elementary Education,817989332
+1462,Softball,SOFT:157,Ana Vargas,2009,2010,2,2,Summer 2011,Civil Engineering,818436787
+1463,Softball,SOFT:158,Chloe Vega,2002,2004,3,3,Spring 2005,Psychology,812243410
+1464,Softball,SOFT:159,Hailey Vega,2006,2008,3,3,Fall 2008,Marketing,815338790
+1465,Softball,SOFT:160,Hannah Vega,2012,2015,4,4,Fall 2017,Criminal Justice,815309560
+1466,Softball,SOFT:161,Sofia Vega,2004,2006,3,3,n/a,Criminal Justice,812672347
+1467,Softball,SOFT:162,Lauren Wagner,2011,2013,3,3,n/a,Psychology,815952864
+1468,Softball,SOFT:163,Amber Walsh,2023,2026,4,4,Spring 2026,Computer Science,810617510
+1469,Softball,SOFT:164,Brianna Walsh,2016,2018,3,4,Summer 2019,Psychology,CHECK MANUALLY
+1470,Softball,SOFT:165,Carly Walsh,2004,2004,1,1,Summer 2004,Accounting,814670399
+1471,Softball,SOFT:166,Abby Ward,2021,2023,3,3,Fall 2023,Civil Engineering,816660697
+1472,Softball,SOFT:167,Ella Ward,2017,2019,3,3,Fall 2019,Health Science,812827232
+1473,Softball,SOFT:168,Morgan Ward,2019,2020,2,2,Summer 2020,Hospitality Management,813849364
+1474,Softball,SOFT:169,Riley Weber,2017,2019,3,3,Summer 2020,Economics,811729095
+1475,Softball,SOFT:170,Tessa Weber,2025,2026,2,2,Fall 2027,Economics,811773555
+1476,Softball,SOFT:171,Bailey Wells,2018,2018,1,1,Fall 2018,Psychology,811731795
+1477,Softball,SOFT:172,Isabel Wells,2021,2024,4,4,Fall 2024,Psychology,816070924
+1478,Softball,SOFT:173,Reagan Wells,2010,2011,2,2,n/a,Communication,815238469
+1479,Softball,SOFT:174,Sara Wells,2011,2012,2,2,Fall 2012,Criminal Justice,816784788
+1480,Softball,SOFT:175,Alyssa West,2018,2020,3,3,Summer 2021,Communication,819360550
+1481,Softball,SOFT:176,Brooke West,2010,2013,4,4,Fall 2014,Exercise Science,810365255
+1482,Softball,SOFT:177,Jess West,2015,2015,1,1,Fall 2017,Communication,818367784
+1483,Softball,SOFT:178,Kate West,2016,2019,4,4,Fall 2019,Nursing,815934963
+1484,Softball,SOFT:179,Mia West,2021,2021,1,1,Fall 2022,Biology,813049694
+1485,Softball,SOFT:180,Alexis Wolfe,2024,2025,2,2,Fall 2025,Communication,815075513
+1486,Softball,SOFT:181,Hannah Young,2020,2023,4,4,Summer 2023,Economics,810443994
+1487,Softball,SOFT:182,Kayla Young,2000,2003,4,4,n/a,Integrated Studies,819906296
+1488,Softball,SOFT:183,Olivia Young,2008,2010,3,3,Spring 2010,Elementary Education,813552203
+1489,Softball,SOFT:184,Bella Zimmer,2020,2020,1,1,Summer 2022,Computer Science,813239012
+1490,Softball,SOFT:185,Emma Zimmer,2011,2013,3,3,Summer 2013,Criminal Justice,817004696
+837,Swimming & diving,SWIM:2,Chloe Abbott,2022,2023,2,2,Spring 2024,Integrated Studies,811074750
+838,Swimming & diving,SWIM:3,Claire Abbott,2010,2011,2,2,Summer 2011,Criminal Justice,810371148
+839,Swimming & diving,SWIM:4,Erin Abbott,2007,2008,2,2,Spring 2009,Hospitality Management,813411781
+840,Swimming & diving,SWIM:5,Brianna Acosta,2004,2007,4,4,Spring 2009,Economics,817667078
+841,Swimming & diving,SWIM:6,Claire Acosta,2021,2024,4,4,Summer 2025,Accounting,814726775
+842,Swimming & diving,SWIM:7,Leah Alvarez,2017,2017,1,1,Summer 2017,Hospitality Management,814017869
+843,Swimming & diving,SWIM:8,Madison Alvarez,2009,2009,1,1,n/a,Economics,810551997
+844,Swimming & diving,SWIM:9,Claire Baker,2024,2026,3,3,Summer 2026,Computer Science,816441198
+845,Swimming & diving,SWIM:10,Jess Baker,2017,2018,2,2,Spring 2019,Communication,814968716
+846,Swimming & diving,SWIM:11,Maya Brandt,2015,2018,4,4,Fall 2019,Exercise Science,811847867
+847,Swimming & diving,SWIM:12,Sara Brandt,2011,2014,4,4,n/a,Exercise Science,816629588
+848,Swimming & diving,SWIM:13,Brianna Bryant,2022,2023,2,2,Summer 2025,Health Science,813889394
+849,Swimming & diving,SWIM:14,Grace Bryant,2012,2015,4,4,Spring 2015,Psychology,815712691
+850,Swimming & diving,SWIM:15,Jess Bryant,2017,2018,2,2,Summer 2019,Criminal Justice,818364573
+851,Swimming & diving,SWIM:16,Paige Bryant,2015,2018,4,4,Summer 2020,Accounting,816275174
+852,Swimming & diving,SWIM:17,Chloe Caldwell,2014,2015,2,2,Summer 2017,Accounting,814511672
+853,Swimming & diving,SWIM:18,Tessa Carter,2018,2018,1,1,Summer 2018,Computer Science,816453528
+854,Swimming & diving,SWIM:19,Julia Chen,2006,2007,2,2,n/a,Computer Science,813930105
+855,Swimming & diving,SWIM:20,Lily Chen,2005,2008,4,4,Fall 2008,Nursing,815899838
+856,Swimming & diving,SWIM:21,Emma Coleman,2010,2011,2,2,Spring 2011,Economics,819030156
+857,Swimming & diving,SWIM:22,Jade Coleman,2020,2020,1,1,Summer 2021,Hospitality Management,CHECK MANUALLY
+858,Swimming & diving,SWIM:23,Reagan Coleman,2008,2010,3,3,Summer 2011,Civil Engineering,816653306
+859,Swimming & diving,SWIM:24,Alexis Cruz,2019,2021,3,3,Spring 2021,Integrated Studies,819344089
+860,Swimming & diving,SWIM:25,Sara Cruz,2005,2008,4,4,Spring 2008,Economics,813455747
+861,Swimming & diving,SWIM:26,Bella Dalton,2005,2006,2,2,Summer 2007,Health Science,817354140
+862,Swimming & diving,SWIM:27,Kayla Dalton,2022,2023,2,2,n/a,Management,810070733
+863,Swimming & diving,SWIM:28,Lily Dalton,2009,2009,1,1,Fall 2009,Supply Chain Management,814901980
+864,Swimming & diving,SWIM:29,Mia Dalton,2014,2016,3,3,Fall 2016,Supply Chain Management,812730626
+865,Swimming & diving,SWIM:30,Olivia Dalton,2009,2011,3,3,Spring 2011,Economics,818508960
+866,Swimming & diving,SWIM:31,Ana Diaz,2023,2026,4,4,Fall 2026,Biology,813828952
+867,Swimming & diving,SWIM:32,Megan Diaz,2023,2026,4,4,Spring 2027,Computer Science,813559921
+868,Swimming & diving,SWIM:33,Mia Diaz,2022,2025,4,4,Summer 2025,Elementary Education,813587789
+869,Swimming & diving,SWIM:34,Alexis Dixon,2008,2011,4,4,Spring 2011,Elementary Education,812575642
+870,Swimming & diving,SWIM:35,Bella Duarte,2013,2015,3,3,Fall 2017,Accounting,819831259
+871,Swimming & diving,SWIM:36,Leah Duarte,2005,2008,4,4,Spring 2008,Computer Science,814834333
+872,Swimming & diving,SWIM:37,Amanda Ellis,2023,2023,1,1,n/a,Accounting,818986067
+873,Swimming & diving,SWIM:38,Jade Ellis,2014,2017,4,4,Fall 2017,Civil Engineering,813430028
+874,Swimming & diving,SWIM:39,Emma Fleming,2013,2015,3,3,n/a,Economics,817712266
+875,Swimming & diving,SWIM:40,Hailey Fleming,2016,2018,3,3,Spring 2018,Integrated Studies,818963793
+876,Swimming & diving,SWIM:41,Savannah Fleming,2007,2007,1,1,Fall 2007,Psychology,817636372
+877,Swimming & diving,SWIM:42,Grace Foster,2021,2021,1,1,Fall 2022,Computer Science,813386946
+878,Swimming & diving,SWIM:43,Madison Foster,2007,2008,2,2,Summer 2010,Hospitality Management,816763422
+879,Swimming & diving,SWIM:44,Lauren Garcia,2023,2024,2,2,n/a,Criminal Justice,812154429
+880,Swimming & diving,SWIM:45,Maya Garcia,2007,2007,1,1,Summer 2007,Marketing,816931563
+881,Swimming & diving,SWIM:46,Sydney Garcia,2008,2011,4,4,Spring 2011,Criminal Justice,815956359
+882,Swimming & diving,SWIM:47,Kara Gibson,2018,2018,1,1,Summer 2018,Supply Chain Management,812370914
+416,Swimming & diving,SWIM:48,Paige Gomez,2004,2007,4,4,Summer 2007,Civil Engineering,812614387
+883,Swimming & diving,SWIM:49,Riley Gomez,2015,2016,2,2,n/a,Integrated Studies,812636191
+884,Swimming & diving,SWIM:50,Valentina Gomez,2023,2026,4,4,Spring 2027,Integrated Studies,818965679
+885,Swimming & diving,SWIM:51,Amanda Grant,2018,2020,3,3,Summer 2020,Finance,810617920
+886,Swimming & diving,SWIM:52,Kara Grant,2013,2013,1,1,Fall 2014,Exercise Science,811193294
+887,Swimming & diving,SWIM:53,Madison Grant,2005,2006,2,2,Fall 2008,Computer Science,817934289
+888,Swimming & diving,SWIM:54,Tori Grant,2013,2015,3,3,Spring 2017,Integrated Studies,815548274
+889,Swimming & diving,SWIM:55,Alexis Griffin,2009,2012,4,4,Fall 2013,Marketing,810617067
+890,Swimming & diving,SWIM:56,Jenna Griffin,2003,2006,4,4,Fall 2007,Biology,811123561
+891,Swimming & diving,SWIM:57,Tori Griffin,2009,2012,4,4,Summer 2012,Criminal Justice,817677021
+892,Swimming & diving,SWIM:58,Leah Hale,2018,2019,2,2,Fall 2020,Elementary Education,812077159
+893,Swimming & diving,SWIM:59,Chloe Harper,2025,2026,2,2,Fall 2027,Communication,817807845
+894,Swimming & diving,SWIM:60,Jenna Hayes,2009,2009,1,1,Fall 2010,Elementary Education,816341889
+895,Swimming & diving,SWIM:61,Ella Herrera,2023,2026,4,4,Fall 2026,Health Science,813154150
+896,Swimming & diving,SWIM:62,Gabby Herrera,2015,2016,2,2,Summer 2017,Finance,815969217
+421,Swimming & diving,SWIM:63,Nina Herrera,2004,2007,4,4,Summer 2007,Finance,819900152
+897,Swimming & diving,SWIM:64,Paige Herrera,2020,2022,3,3,Spring 2023,Marketing,817206159
+898,Swimming & diving,SWIM:65,Maya Holland,2013,2015,3,3,Spring 2017,Finance,815630870
+899,Swimming & diving,SWIM:66,Emma Hughes,2007,2009,3,3,n/a,Finance,CHECK MANUALLY
+900,Swimming & diving,SWIM:67,Jess Hughes,2016,2016,1,1,Fall 2016,Finance,812571603
+901,Swimming & diving,SWIM:68,Emma Ibarra,2019,2021,3,3,Spring 2021,Computer Science,810632171
+902,Swimming & diving,SWIM:69,Kayla Ibarra,2003,2006,4,4,n/a,Exercise Science,819295370
+903,Swimming & diving,SWIM:70,Emma Jansen,2017,2020,4,4,Summer 2020,Economics,819648509
+904,Swimming & diving,SWIM:71,Erin Jansen,2024,2024,1,1,Summer 2025,Finance,811106663
+905,Swimming & diving,SWIM:72,Jenna Jordan,2007,2010,4,4,Fall 2010,Civil Engineering,815075074
+906,Swimming & diving,SWIM:73,Alyssa Keller,2024,2026,3,3,Spring 2026,Civil Engineering,815823625
+907,Swimming & diving,SWIM:74,Megan Keller,2012,2012,1,1,Spring 2013,Supply Chain Management,818697226
+908,Swimming & diving,SWIM:75,Natalie Keller,2013,2014,2,2,Summer 2016,Civil Engineering,816163125
+909,Swimming & diving,SWIM:76,Riley Keller,2009,2011,3,3,Fall 2011,Computer Science,814398949
+910,Swimming & diving,SWIM:77,Alexis Kim,2022,2023,2,2,Spring 2024,Nursing,811335800
+911,Swimming & diving,SWIM:78,Hailey Kim,2008,2008,1,1,Summer 2008,Elementary Education,818831267
+912,Swimming & diving,SWIM:79,Lena Kim,2009,2011,3,3,Summer 2011,Economics,814024747
+913,Swimming & diving,SWIM:80,Kara Klein,2022,2025,4,4,Fall 2025,Economics,CHECK MANUALLY
+914,Swimming & diving,SWIM:81,Hailey Larsen,2018,2020,3,3,Spring 2022,Integrated Studies,814698538
+915,Swimming & diving,SWIM:82,Riley Larsen,2021,2022,2,2,Summer 2022,Accounting,810658509
+916,Swimming & diving,SWIM:83,Alyssa Lopez,2020,2023,4,4,n/a,Marketing,814761010
+917,Swimming & diving,SWIM:84,Amber Lopez,2008,2008,1,1,n/a,Finance,818608892
+918,Swimming & diving,SWIM:85,Brooke Lopez,2013,2013,1,1,n/a,Criminal Justice,816969200
+919,Swimming & diving,SWIM:86,Maya Lopez,2005,2007,3,3,Summer 2007,Hospitality Management,810553663
+920,Swimming & diving,SWIM:87,Erin Lowe,2025,2026,2,2,Still enrolled,Biology,814577261
+921,Swimming & diving,SWIM:88,Mia Lowe,2017,2020,4,4,Spring 2021,Communication,813875690
+922,Swimming & diving,SWIM:89,Emily Marsh,2015,2018,4,4,Fall 2019,Psychology,813999352
+923,Swimming & diving,SWIM:90,Emma Marsh,2009,2009,1,1,Summer 2009,Accounting,811704820
+924,Swimming & diving,SWIM:91,Leah Marsh,2020,2023,4,4,Fall 2023,Elementary Education,816342084
+925,Swimming & diving,SWIM:92,Claire Martin,2008,2008,1,1,n/a,Health Science,813821489
+926,Swimming & diving,SWIM:93,Lily Martin,2019,2022,4,4,Summer 2022,Accounting,813218402
+927,Swimming & diving,SWIM:94,Tessa Martin,2012,2014,3,3,n/a,Psychology,819086867
+928,Swimming & diving,SWIM:95,Brooke Meyer,2006,2008,3,3,n/a,Marketing,810226486
+929,Swimming & diving,SWIM:96,Lily Meyer,2021,2023,3,3,Fall 2025,Civil Engineering,817086139
+930,Swimming & diving,SWIM:97,Olivia Meyer,2019,2022,4,4,Fall 2023,Supply Chain Management,811274876
+931,Swimming & diving,SWIM:98,Sydney Meyer,2016,2018,3,3,Spring 2020,Hospitality Management,810313631
+932,Swimming & diving,SWIM:99,Valentina Meyer,2018,2021,4,4,Spring 2022,Exercise Science,817823319
+933,Swimming & diving,SWIM:100,Claire Miller,2005,2008,4,4,Summer 2008,Finance,817061248
+934,Swimming & diving,SWIM:101,Elena Miller,2022,2022,1,1,Spring 2023,Exercise Science,810434267
+935,Swimming & diving,SWIM:102,Amanda Molina,2006,2008,3,3,Spring 2008,Criminal Justice,812124414
+936,Swimming & diving,SWIM:103,Rachel Molina,2023,2026,4,4,Summer 2026,Civil Engineering,NO MATCH
+937,Swimming & diving,SWIM:104,Carly Moreno,2004,2007,4,4,n/a,Accounting,813265755
+938,Swimming & diving,SWIM:105,Gabby Nash,2025,2025,1,1,n/a,Hospitality Management,818169685
+939,Swimming & diving,SWIM:106,Nina Nash,2019,2020,2,2,Summer 2021,Civil Engineering,812895074
+940,Swimming & diving,SWIM:107,Dani Nguyen,2008,2009,2,2,Spring 2011,Exercise Science,813245372
+941,Swimming & diving,SWIM:108,Bella Novak,2015,2016,2,2,Spring 2016,Nursing,817879551
+942,Swimming & diving,SWIM:109,Brooke Novak,2008,2009,2,2,Spring 2010,Accounting,811395808
+943,Swimming & diving,SWIM:110,Carly Novak,2003,2006,4,4,Summer 2006,Management,810032692
+944,Swimming & diving,SWIM:111,Chloe Novak,2026,2026,1,1,Summer 2026,Psychology,817705880
+945,Swimming & diving,SWIM:112,Dani Novak,2006,2008,3,3,Fall 2008,Computer Science,813127501
+946,Swimming & diving,SWIM:113,Sydney Novak,2010,2010,1,1,n/a,Hospitality Management,817236562
+947,Swimming & diving,SWIM:114,Camila Ortiz,2008,2008,1,1,n/a,Nursing,810634966
+948,Swimming & diving,SWIM:115,Julia Ortiz,2024,2025,2,2,Fall 2025,Exercise Science,812679802
+949,Swimming & diving,SWIM:116,Camila Owens,2015,2016,2,2,Fall 2016,Biology,810974303
+950,Swimming & diving,SWIM:117,Brooke Patel,2012,2015,4,4,Spring 2015,Criminal Justice,813806549
+951,Swimming & diving,SWIM:118,Valentina Patel,2013,2014,2,2,Spring 2014,Psychology,815434953
+952,Swimming & diving,SWIM:119,Hailey Perez,2017,2018,2,2,Fall 2020,Computer Science,813405540
+953,Swimming & diving,SWIM:120,Kate Perez,2021,2023,3,3,Summer 2023,Biology,811419769
+954,Swimming & diving,SWIM:121,Elena Porter,2012,2012,1,1,Fall 2013,Psychology,814289110
+955,Swimming & diving,SWIM:122,Carly Reyes,2013,2016,4,5,Spring 2017,Economics,811917102
+956,Swimming & diving,SWIM:123,Hannah Reyes,2005,2006,2,2,Spring 2007,Management,815686873
+957,Swimming & diving,SWIM:124,Tori Rios,2012,2013,2,2,Spring 2013,Criminal Justice,810775422
+958,Swimming & diving,SWIM:125,Grace Rivera,2017,2018,2,2,Summer 2020,Nursing,819798577
+959,Swimming & diving,SWIM:126,Grace Santos,2020,2023,4,4,Fall 2023,Elementary Education,812439884
+960,Swimming & diving,SWIM:127,Jade Santos,2007,2010,4,4,Spring 2010,Integrated Studies,811462093
+961,Swimming & diving,SWIM:128,Morgan Schmidt,2013,2016,4,4,Spring 2017,Management,814098000
+962,Swimming & diving,SWIM:129,Tessa Schmidt,2021,2024,4,4,Fall 2025,Hospitality Management,818379651
+963,Swimming & diving,SWIM:130,Amber Silva,2022,2025,4,4,Fall 2026,Accounting,811007146
+964,Swimming & diving,SWIM:131,Grace Silva,2018,2019,2,2,Fall 2021,Management,819507933
+965,Swimming & diving,SWIM:132,Mia Silva,2019,2022,4,4,Summer 2024,Health Science,814866849
+966,Swimming & diving,SWIM:133,Abby Soto,2017,2017,1,1,Fall 2017,Nursing,818416501
+967,Swimming & diving,SWIM:134,Kara Soto,2012,2012,1,1,Summer 2013,Elementary Education,813452673
+968,Swimming & diving,SWIM:135,Morgan Soto,2018,2020,3,3,Fall 2020,Hospitality Management,810050530
+969,Swimming & diving,SWIM:136,Bella Stone,2021,2022,2,2,Spring 2022,Marketing,811606805
+970,Swimming & diving,SWIM:137,Emma Stone,2016,2019,4,4,Fall 2021,Communication,811199836
+971,Swimming & diving,SWIM:138,Kate Stone,2015,2016,2,2,Spring 2016,Health Science,816732377
+972,Swimming & diving,SWIM:139,Paige Sullivan,2009,2011,3,3,Summer 2012,Computer Science,810786509
+973,Swimming & diving,SWIM:140,Chloe Tate,2004,2007,4,4,Fall 2008,Health Science,814754979
+974,Swimming & diving,SWIM:141,Dani Tate,2024,2026,3,3,Fall 2027,Civil Engineering,819681201
+975,Swimming & diving,SWIM:142,Tori Tate,2017,2020,4,4,Spring 2020,Finance,819722111
+976,Swimming & diving,SWIM:143,Alexis Torres,2010,2013,4,4,Spring 2013,Economics,817094553
+977,Swimming & diving,SWIM:144,Erin Torres,2020,2021,2,2,Spring 2022,Nursing,815723424
+978,Swimming & diving,SWIM:145,Hailey Torres,2014,2015,2,2,Summer 2017,Computer Science,819294949
+979,Swimming & diving,SWIM:146,Paige Torres,2013,2013,1,1,n/a,Finance,818101091
+980,Swimming & diving,SWIM:147,Sara Torres,2006,2008,3,3,Summer 2010,Nursing,815464119
+981,Swimming & diving,SWIM:148,Nina Tucker,2015,2015,1,1,Spring 2016,Management,810387329
+982,Swimming & diving,SWIM:149,Isabel Vargas,2010,2013,4,4,Fall 2015,Elementary Education,814457017
+983,Swimming & diving,SWIM:150,Maya Vargas,2006,2009,4,4,n/a,Nursing,816414998
+984,Swimming & diving,SWIM:151,Madison Vega,2008,2011,4,4,Summer 2013,Psychology,815317938
+985,Swimming & diving,SWIM:152,Morgan Vega,2017,2020,4,4,Fall 2022,Economics,813049754
+986,Swimming & diving,SWIM:153,Kylie Wagner,2019,2022,4,4,Summer 2023,Criminal Justice,813776659
+987,Swimming & diving,SWIM:154,Reagan Wagner,2014,2014,1,1,Spring 2016,Health Science,817567701
+988,Swimming & diving,SWIM:155,Isabel Weber,2025,2026,2,2,Fall 2026,Exercise Science,814909064
+989,Swimming & diving,SWIM:156,Natalie Weber,2011,2012,2,2,Fall 2012,Exercise Science,813953840
+990,Swimming & diving,SWIM:157,Julia West,2016,2018,3,3,n/a,Health Science,816159552
+991,Swimming & diving,SWIM:158,Amanda Young,2016,2019,4,4,Summer 2020,Exercise Science,812875323
+992,Swimming & diving,SWIM:159,Ana Young,2014,2017,4,4,Summer 2018,Biology,814408201
+993,Swimming & diving,SWIM:160,Bella Young,2004,2006,3,3,Spring 2006,Economics,812811301
+466,Volleyball,VB:2,Isabel Abbott,2012,2015,4,4,Spring 2015,Economics,813793126
+467,Volleyball,VB:3,Elena Acosta,2023,2024,2,2,Fall 2024,Integrated Studies,819898643
+468,Volleyball,VB:4,Amber Alvarez,2005,2007,3,3,Fall 2007,Hospitality Management,816450221
+469,Volleyball,VB:5,Jenna Baker,2002,2004,3,3,n/a,Integrated Studies,819286139
+470,Volleyball,VB:6,Maya Baker,2008,2011,4,4,n/a,Exercise Science,816217232
+471,Volleyball,VB:7,Ella Bennett,2004,2007,4,4,Spring 2007,Computer Science,813697698
+472,Volleyball,VB:8,Megan Brandt,2020,2022,3,3,Summer 2022,Civil Engineering,813630910
+473,Volleyball,VB:9,Bella Brooks,2021,2022,2,2,Fall 2023,Accounting,816695124
+474,Volleyball,VB:10,Kylie Brooks,2019,2019,1,1,n/a,Biology,815281773
+475,Volleyball,VB:11,Leah Bryant,2004,2005,2,2,Fall 2006,Supply Chain Management,815161076
+476,Volleyball,VB:12,Brianna Caldwell,2026,2026,1,1,Spring 2026,Nursing,818309711
+477,Volleyball,VB:13,Morgan Caldwell,2006,2007,2,2,Fall 2008,Civil Engineering,812464907
+478,Volleyball,VB:14,Jenna Carter,2007,2007,1,1,Fall 2007,Nursing,819601441
+479,Volleyball,VB:15,Carly Castillo,2018,2020,3,3,Fall 2021,Economics,816636876
+480,Volleyball,VB:16,Zoe Castillo,2017,2020,4,4,Spring 2021,Hospitality Management,812406090
+481,Volleyball,VB:17,Claire Chen,2009,2010,2,2,Summer 2010,Economics,818178255
+482,Volleyball,VB:18,Kara Chen,2008,2011,4,4,Summer 2011,Criminal Justice,810502214
+483,Volleyball,VB:19,Alyssa Coleman,2015,2017,3,3,Summer 2018,Management,814419579
+484,Volleyball,VB:20,Kylie Collins,2015,2018,4,4,Fall 2018,Supply Chain Management,813917885
+485,Volleyball,VB:21,Sydney Collins,2020,2022,3,3,Fall 2023,Elementary Education,816603621
+486,Volleyball,VB:22,Sofia Cruz,2018,2019,2,2,Summer 2020,Nursing,811080686
+487,Volleyball,VB:23,Jess Dalton,2007,2009,3,3,Spring 2010,Health Science,810267178
+488,Volleyball,VB:24,Sofia Diaz,2015,2017,3,3,n/a,Finance,810206033
+489,Volleyball,VB:25,Kate Dixon,2024,2025,2,2,Fall 2025,Elementary Education,815345756
+490,Volleyball,VB:26,Amber Duarte,2024,2024,1,1,Summer 2024,Criminal Justice,819219576
+491,Volleyball,VB:27,Kendall Duarte,2021,2024,4,4,Fall 2025,Exercise Science,817548130
+492,Volleyball,VB:28,Rachel Duarte,2016,2016,1,1,n/a,Computer Science,817723762
+493,Volleyball,VB:29,Amber Evans,2016,2017,2,2,Fall 2017,Criminal Justice,818183688
+494,Volleyball,VB:30,Zoe Evans,2019,2022,4,4,Summer 2023,Communication,817547819
+495,Volleyball,VB:31,Kara Fischer,2014,2017,4,4,Summer 2017,Exercise Science,816162797
+496,Volleyball,VB:32,Kylie Fleming,2011,2013,3,3,n/a,Elementary Education,812842907
+497,Volleyball,VB:33,Morgan Foster,2015,2015,1,1,Summer 2016,Psychology,810673111
+498,Volleyball,VB:34,Natalie Foster,2012,2013,2,2,n/a,Economics,817703199
+499,Volleyball,VB:35,Amber Garcia,2016,2019,4,4,Summer 2021,Marketing,818241735
+500,Volleyball,VB:36,Grace Garcia,2007,2010,4,4,Summer 2010,Criminal Justice,819523070
+501,Volleyball,VB:37,Kayla Gibson,2015,2018,4,4,n/a,Psychology,811289412
+502,Volleyball,VB:38,Lily Gomez,2025,2026,2,2,Fall 2026,Integrated Studies,816407838
+503,Volleyball,VB:39,Sydney Grant,2006,2008,3,3,Summer 2009,Exercise Science,810955882
+504,Volleyball,VB:40,Brooke Griffin,2021,2021,1,1,Spring 2022,Marketing,813453459
+505,Volleyball,VB:41,Nina Griffin,2023,2023,1,1,Spring 2023,Supply Chain Management,817752043
+506,Volleyball,VB:42,Sofia Griffin,2023,2025,3,3,Summer 2026,Biology,813259312
+507,Volleyball,VB:43,Hailey Hansen,2008,2008,1,1,Fall 2008,Finance,819918975
+508,Volleyball,VB:44,Morgan Hansen,2003,2006,4,4,Summer 2007,Civil Engineering,810472905
+509,Volleyball,VB:45,Brooke Harper,2020,2020,1,1,Fall 2020,Criminal Justice,818444814
+510,Volleyball,VB:46,Gabby Harper,2013,2016,4,4,Spring 2016,Communication,814346186
+511,Volleyball,VB:47,Morgan Harper,2013,2014,2,2,Fall 2015,Finance,813610867
+512,Volleyball,VB:48,Abby Hayes,2015,2017,3,3,Fall 2018,Marketing,813031455
+513,Volleyball,VB:49,Valentina Hayes,2017,2018,2,2,Summer 2018,Integrated Studies,816300743
+514,Volleyball,VB:50,Tori Holland,2002,2005,4,4,Summer 2005,Marketing,814534873
+515,Volleyball,VB:51,Olivia Hughes,2014,2017,4,4,n/a,Integrated Studies,812717113
+516,Volleyball,VB:52,Kendall Jansen,2021,2023,3,3,Fall 2025,Computer Science,812091976
+517,Volleyball,VB:53,Elena Keller,2013,2015,3,3,n/a,Hospitality Management,819089123
+518,Volleyball,VB:54,Rachel Kim,2012,2014,3,3,Spring 2014,Elementary Education,812309117
+519,Volleyball,VB:55,Abby Klein,2025,2025,1,1,Fall 2025,Computer Science,812370864
+520,Volleyball,VB:56,Taylor Lambert,2011,2014,4,4,Fall 2014,Elementary Education,815710279
+521,Volleyball,VB:57,Alexis Lopez,2019,2022,4,4,Spring 2023,Biology,812811480
+522,Volleyball,VB:58,Camila Lopez,2017,2019,3,3,Fall 2019,Finance,812240946
+523,Volleyball,VB:59,Chloe Lowe,2016,2016,1,1,Summer 2016,Integrated Studies,819362879
+524,Volleyball,VB:60,Hannah Marsh,2014,2017,4,4,Spring 2019,Finance,817254733
+525,Volleyball,VB:61,Luisa Marsh,2022,2024,3,3,n/a,Management,811106055
+526,Volleyball,VB:62,Valentina Martin,2013,2016,4,4,Fall 2017,Accounting,812524517
+527,Volleyball,VB:63,Hailey Murphy,2006,2008,3,3,n/a,Biology,813584402
+528,Volleyball,VB:64,Jade Novak,2018,2019,2,2,Summer 2020,Integrated Studies,814257622
+529,Volleyball,VB:65,Leah Novak,2014,2014,1,1,Summer 2015,Exercise Science,814977698
+530,Volleyball,VB:66,Mia Novak,2020,2023,4,4,Summer 2024,Civil Engineering,810040001
+531,Volleyball,VB:67,Isabel Ortiz,2017,2018,2,2,Spring 2018,Supply Chain Management,816615795
+532,Volleyball,VB:68,Valentina Ortiz,2021,2022,2,2,Fall 2022,Elementary Education,810580904
+533,Volleyball,VB:69,Julia Owens,2022,2025,4,4,Spring 2026,Economics,815003503
+534,Volleyball,VB:70,Riley Owens,2007,2009,3,3,n/a,Health Science,816402103
+535,Volleyball,VB:71,Bella Porter,2024,2024,1,1,Summer 2026,Accounting,813358812
+536,Volleyball,VB:72,Erin Porter,2018,2019,2,2,Summer 2019,Finance,812236583
+537,Volleyball,VB:73,Lauren Porter,2022,2024,3,3,Fall 2024,Economics,816760602
+538,Volleyball,VB:74,Savannah Porter,2003,2003,1,1,Spring 2005,Accounting,815127942
+539,Volleyball,VB:75,Mia Quinn,2021,2022,2,2,Summer 2022,Communication,813718904
+540,Volleyball,VB:76,Sydney Ramos,2021,2021,1,1,Summer 2022,Hospitality Management,811378904
+541,Volleyball,VB:77,Sara Reed,2010,2013,4,4,Fall 2014,Criminal Justice,819315274
+542,Volleyball,VB:78,Natalie Reyes,2015,2015,1,1,Fall 2015,Hospitality Management,811928986
+543,Volleyball,VB:79,Alyssa Rios,2020,2020,1,1,Fall 2020,Exercise Science,815712225
+544,Volleyball,VB:80,Gabby Rojas,2014,2015,2,2,n/a,Health Science,813479262
+545,Volleyball,VB:81,Luisa Russo,2022,2023,2,2,Fall 2023,Nursing,818033452
+546,Volleyball,VB:82,Amanda Santos,2005,2006,2,2,n/a,Finance,813237745
+547,Volleyball,VB:83,Elena Schmidt,2000,2003,4,4,Summer 2003,Supply Chain Management,813965938
+548,Volleyball,VB:84,Ella Schmidt,2013,2014,2,2,Fall 2015,Exercise Science,812046758
+549,Volleyball,VB:85,Kylie Schmidt,2021,2024,4,4,Summer 2024,Accounting,817806927
+550,Volleyball,VB:86,Megan Shaw,2022,2025,4,4,Summer 2026,Hospitality Management,812558025
+551,Volleyball,VB:87,Natalie Shaw,2010,2011,2,2,Fall 2012,Supply Chain Management,815979828
+552,Volleyball,VB:88,Emma Silva,2018,2021,4,4,Spring 2021,Exercise Science,813447136
+553,Volleyball,VB:89,Morgan Silva,2020,2021,2,2,Summer 2022,Management,819381223
+554,Volleyball,VB:90,Sara Sims,2010,2010,1,1,Summer 2010,Psychology,811410270
+555,Volleyball,VB:91,Hannah Soto,2017,2019,3,3,Spring 2020,Supply Chain Management,811585149
+556,Volleyball,VB:92,Brianna Stone,2013,2015,3,3,Summer 2016,Elementary Education,812787205
+557,Volleyball,VB:93,Ella Stone,2003,2005,3,3,Spring 2005,Integrated Studies,817050624
+558,Volleyball,VB:94,Kate Vargas,2012,2012,1,1,Spring 2012,Computer Science,815149143
+559,Volleyball,VB:95,Alyssa Wagner,2010,2013,4,4,Spring 2014,Psychology,819296921
+560,Volleyball,VB:96,Julia Wagner,2012,2014,3,3,Summer 2014,Biology,813960730
+561,Volleyball,VB:97,Bailey Walsh,2002,2004,3,3,Spring 2005,Economics,818807932
+562,Volleyball,VB:98,Ella West,2000,2003,4,4,n/a,Marketing,814345584
+563,Volleyball,VB:99,Morgan Wolfe,2017,2018,2,2,n/a,Health Science,812580209
+564,Volleyball,VB:100,Emma Young,2003,2006,4,4,Fall 2008,Accounting,818314014
+707,Women's basketball,WBB:2,Tori Abbott,2021,2022,2,2,Summer 2022,Marketing,812826058
+708,Women's basketball,WBB:3,Lily Acosta,2001,2004,4,4,Spring 2006,Accounting,819347255
+709,Women's basketball,WBB:4,Tori Acosta,2004,2005,2,2,Summer 2005,Psychology,815849335
+710,Women's basketball,WBB:5,Brianna Alvarez,2012,2015,4,4,Fall 2017,Finance,815867252
+711,Women's basketball,WBB:6,Julia Baker,2004,2004,1,1,Spring 2004,Exercise Science,814168423
+712,Women's basketball,WBB:7,Lauren Baker,2008,2008,1,1,Spring 2009,Civil Engineering,813338894
+713,Women's basketball,WBB:8,Carly Bennett,2004,2005,2,2,Summer 2005,Finance,812284928
+714,Women's basketball,WBB:9,Erin Bennett,2013,2016,4,4,Summer 2018,Supply Chain Management,814579592
+715,Women's basketball,WBB:10,Isabel Bennett,2013,2015,3,3,n/a,Psychology,810751823
+716,Women's basketball,WBB:11,Mia Brandt,2009,2009,1,1,Spring 2011,Accounting,814662638
+717,Women's basketball,WBB:12,Sydney Brooks,2022,2024,3,3,Spring 2025,Communication,814549056
+718,Women's basketball,WBB:13,Taylor Brooks,2007,2008,2,2,n/a,Supply Chain Management,811595418
+478,Women's basketball,WBB:14,Jenna Carter,2007,2007,1,1,Fall 2007,Nursing,819601441
+480,Women's basketball,WBB:15,Zoe Castillo,2017,2020,4,4,Spring 2021,Hospitality Management,812406090
+719,Women's basketball,WBB:16,Alexis Chen,2010,2011,2,2,Summer 2011,Computer Science,815592079
+720,Women's basketball,WBB:17,Brianna Chen,2002,2004,3,3,Summer 2004,Health Science,819816757
+721,Women's basketball,WBB:18,Brianna Coleman,2014,2016,3,3,Spring 2016,Management,813659084
+722,Women's basketball,WBB:19,Jess Cruz,2011,2012,2,2,Fall 2012,Integrated Studies,810871948
+723,Women's basketball,WBB:20,Lily Cruz,2010,2013,4,4,Summer 2013,Criminal Justice,814360007
+724,Women's basketball,WBB:21,Natalie Cruz,2023,2025,3,3,Fall 2025,Management,816251106
+725,Women's basketball,WBB:22,Brianna Diaz,2024,2025,2,2,Fall 2025,Nursing,813025172
+726,Women's basketball,WBB:23,Kate Diaz,2013,2013,1,1,Spring 2013,Supply Chain Management,816949077
+727,Women's basketball,WBB:24,Julia Dixon,2002,2005,4,4,Fall 2007,Psychology,816500858
+728,Women's basketball,WBB:25,Mia Dixon,2021,2021,1,1,Fall 2021,Exercise Science,811345499
+729,Women's basketball,WBB:26,Tori Dixon,2003,2006,4,4,Summer 2007,Elementary Education,819367046
+730,Women's basketball,WBB:27,Alexis Duarte,2011,2014,4,4,Summer 2014,Accounting,814967450
+731,Women's basketball,WBB:28,Hannah Duarte,2019,2020,2,2,Summer 2020,Economics,815388173
+732,Women's basketball,WBB:29,Jess Duarte,2008,2011,4,4,Fall 2011,Integrated Studies,812383350
+733,Women's basketball,WBB:30,Kylie Duarte,2008,2008,1,1,n/a,Communication,817918502
+734,Women's basketball,WBB:31,Olivia Ellis,2021,2021,1,1,Spring 2021,Integrated Studies,817326861
+735,Women's basketball,WBB:32,Savannah Evans,2012,2015,4,4,Fall 2016,Integrated Studies,815541175
+736,Women's basketball,WBB:33,Gabby Fischer,2007,2009,3,3,n/a,Civil Engineering,819857106
+737,Women's basketball,WBB:34,Sara Fleming,2014,2017,4,4,n/a,Marketing,818433491
+738,Women's basketball,WBB:35,Mia Flores,2006,2009,4,4,n/a,Biology,818775014
+739,Women's basketball,WBB:36,Leah Garcia,2023,2023,1,1,Fall 2023,Elementary Education,815034755
+740,Women's basketball,WBB:37,Tori Garcia,2006,2008,3,3,n/a,Integrated Studies,812561497
+741,Women's basketball,WBB:38,Amber Gibson,2000,2003,4,4,n/a,Psychology,817758967
+742,Women's basketball,WBB:39,Jenna Gibson,2025,2026,2,2,Fall 2026,Management,818175264
+743,Women's basketball,WBB:40,Maya Gibson,2009,2010,2,2,Spring 2010,Nursing,811424404
+744,Women's basketball,WBB:41,Isabel Griffin,2016,2019,4,4,Summer 2020,Integrated Studies,817523069
+745,Women's basketball,WBB:42,Ashley Hansen,2017,2020,4,4,Summer 2021,Health Science,819176643
+746,Women's basketball,WBB:43,Alyssa Hayes,2004,2006,3,3,n/a,Nursing,818382363
+747,Women's basketball,WBB:44,Nina Hayes,2020,2020,1,1,Fall 2021,Management,815779485
+748,Women's basketball,WBB:45,Ashley Holland,2008,2010,3,3,Summer 2010,Elementary Education,811712141
+749,Women's basketball,WBB:46,Julia Hughes,2017,2018,2,2,Summer 2018,Integrated Studies,818564049
+750,Women's basketball,WBB:47,Tessa Hughes,2019,2021,3,3,Spring 2022,Elementary Education,817009736
+751,Women's basketball,WBB:48,Lena Ibarra,2009,2012,4,4,Fall 2013,Nursing,816821053
+752,Women's basketball,WBB:49,Dani Jansen,2023,2024,2,2,Spring 2024,Marketing,818030132
+753,Women's basketball,WBB:50,Jess Jensen,2026,2026,1,1,Summer 2026,Psychology,818641454
+754,Women's basketball,WBB:51,Elena Jordan,2003,2005,3,3,Spring 2005,Management,812876313
+755,Women's basketball,WBB:52,Isabel Jordan,2014,2017,4,4,n/a,Civil Engineering,812357914
+756,Women's basketball,WBB:53,Julia Jordan,2008,2008,1,1,Spring 2010,Accounting,813080000
+757,Women's basketball,WBB:54,Ashley Kim,2010,2013,4,4,Fall 2014,Biology,813493950
+758,Women's basketball,WBB:55,Sara Klein,2013,2014,2,2,Spring 2014,Supply Chain Management,810211024
+759,Women's basketball,WBB:56,Emily Lambert,2014,2014,1,1,Summer 2015,Economics,818977126
+760,Women's basketball,WBB:57,Jess Lambert,2016,2017,2,2,Summer 2017,Nursing,814036184
+761,Women's basketball,WBB:58,Kara Lambert,2009,2012,4,4,Summer 2012,Marketing,815498511
+762,Women's basketball,WBB:59,Kayla Lambert,2012,2013,2,2,Spring 2013,Hospitality Management,813645121
+763,Women's basketball,WBB:60,Ella Lowe,2022,2023,2,2,Fall 2023,Health Science,811663601
+764,Women's basketball,WBB:61,Jess Lowe,2025,2026,2,2,Spring 2027,Elementary Education,810151816
+765,Women's basketball,WBB:62,Natalie Martin,2007,2009,3,3,Spring 2009,Computer Science,810467889
+766,Women's basketball,WBB:63,Rachel Martin,2018,2020,3,3,Fall 2021,Communication,812307310
+767,Women's basketball,WBB:64,Alyssa Meyer,2023,2025,3,3,Fall 2025,Economics,818471953
+768,Women's basketball,WBB:65,Kara Miller,2019,2021,3,3,Fall 2023,Communication,813236490
+769,Women's basketball,WBB:66,Madison Miller,2025,2026,2,2,n/a,Finance,810261832
+770,Women's basketball,WBB:67,Taylor Miller,2013,2015,3,3,Summer 2015,Hospitality Management,811688617
+771,Women's basketball,WBB:68,Abby Molina,2015,2016,2,2,Spring 2017,Integrated Studies,813080440
+772,Women's basketball,WBB:69,Kendall Molina,2019,2019,1,1,Fall 2020,Elementary Education,814892366
+773,Women's basketball,WBB:70,Kylie Molina,2016,2019,4,4,Fall 2021,Finance,811125466
+774,Women's basketball,WBB:71,Tori Molina,2016,2016,1,1,n/a,Integrated Studies,810243260
+775,Women's basketball,WBB:72,Isabel Moreno,2006,2009,4,4,Spring 2009,Accounting,815785548
+776,Women's basketball,WBB:73,Kate Moreno,2006,2006,1,1,Spring 2007,Psychology,818299998
+777,Women's basketball,WBB:74,Kayla Moreno,2016,2019,4,4,Spring 2019,Integrated Studies,810118600
+778,Women's basketball,WBB:75,Sofia Moreno,2008,2008,1,1,Summer 2010,Computer Science,812169996
+779,Women's basketball,WBB:76,Kylie Nash,2019,2021,3,3,Fall 2021,Criminal Justice,812618411
+780,Women's basketball,WBB:77,Taylor Novak,2015,2015,1,1,Spring 2017,Economics,812816059
+781,Women's basketball,WBB:78,Kylie Owens,2017,2020,4,4,Spring 2020,Economics,818055234
+782,Women's basketball,WBB:79,Sofia Patel,2011,2011,1,1,Summer 2011,Communication,811915574
+783,Women's basketball,WBB:80,Erin Perez,2018,2020,3,3,Spring 2020,Finance,816922961
+784,Women's basketball,WBB:81,Julia Perez,2018,2020,3,3,Spring 2020,Marketing,812339990
+785,Women's basketball,WBB:82,Megan Perez,2013,2015,3,3,n/a,Elementary Education,819748597
+786,Women's basketball,WBB:83,Sydney Perez,2008,2010,3,3,Fall 2011,Management,812187707
+787,Women's basketball,WBB:84,Taylor Porter,2009,2012,4,4,Fall 2012,Accounting,819080447
+788,Women's basketball,WBB:85,Paige Reed,2020,2023,4,4,Fall 2023,Integrated Studies,816402474
+789,Women's basketball,WBB:86,Taylor Reed,2013,2014,2,2,Spring 2014,Integrated Studies,817102575
+790,Women's basketball,WBB:87,Paige Reyes,2016,2018,3,3,Spring 2018,Biology,810156560
+791,Women's basketball,WBB:88,Tessa Rios,2012,2014,3,3,n/a,Criminal Justice,812717528
+792,Women's basketball,WBB:89,Sydney Rivera,2024,2024,1,1,n/a,Economics,817338455
+793,Women's basketball,WBB:90,Sara Rojas,2007,2008,2,2,Spring 2008,Finance,812559515
+794,Women's basketball,WBB:91,Abby Russo,2021,2021,1,1,Fall 2021,Hospitality Management,814881535
+795,Women's basketball,WBB:92,Reagan Sanders,2014,2014,1,1,Fall 2015,Computer Science,CHECK MANUALLY
+796,Women's basketball,WBB:93,Sydney Sanders,2019,2020,2,2,Summer 2021,Criminal Justice,812111023
+797,Women's basketball,WBB:94,Taylor Sanders,2010,2011,2,2,Summer 2011,Elementary Education,816988837
+798,Women's basketball,WBB:95,Tori Sanders,2000,2003,4,4,Spring 2003,Nursing,818214135
+799,Women's basketball,WBB:96,Chloe Santos,2018,2020,3,3,Summer 2020,Computer Science,818509972
+550,Women's basketball,WBB:97,Megan Shaw,2022,2025,4,4,Summer 2026,Hospitality Management,812558025
+800,Women's basketball,WBB:98,Savannah Shaw,2008,2010,3,3,Spring 2011,Finance,818813121
+801,Women's basketball,WBB:99,Kate Silva,2016,2017,2,2,n/a,Elementary Education,812985163
+802,Women's basketball,WBB:100,Jess Sims,2011,2011,1,1,Fall 2012,Economics,817186630
+803,Women's basketball,WBB:101,Lauren Sims,2006,2009,4,4,Fall 2010,Hospitality Management,817579786
+804,Women's basketball,WBB:102,Julia Stone,2020,2021,2,2,Fall 2021,Nursing,815507482
+805,Women's basketball,WBB:103,Leah Stone,2008,2011,4,4,Spring 2012,Finance,811350687
+806,Women's basketball,WBB:104,Nina Stone,2015,2016,2,2,Summer 2016,Marketing,818158073
+807,Women's basketball,WBB:105,Olivia Stone,2019,2020,2,2,Spring 2021,Management,814220363
+808,Women's basketball,WBB:106,Sofia Stone,2003,2005,3,3,n/a,Nursing,817820265
+809,Women's basketball,WBB:107,Mackenzie Sullivan,2001,2003,3,3,Summer 2003,Psychology,818356125
+810,Women's basketball,WBB:108,Nina Sullivan,2025,2025,1,1,n/a,Economics,817756519
+811,Women's basketball,WBB:109,Alyssa Tate,2019,2022,4,4,Fall 2022,Elementary Education,815643484
+812,Women's basketball,WBB:110,Valentina Tate,2003,2006,4,4,n/a,Hospitality Management,810824973
+813,Women's basketball,WBB:111,Tessa Torres,2019,2022,4,4,Summer 2022,Elementary Education,813640089
+814,Women's basketball,WBB:112,Isabel Tucker,2023,2026,4,4,Summer 2026,Supply Chain Management,811442960
+815,Women's basketball,WBB:113,Kendall Tucker,2024,2025,2,2,Spring 2026,Nursing,814037223
+816,Women's basketball,WBB:114,Taylor Tucker,2005,2005,1,1,Fall 2007,Management,816950260
+558,Women's basketball,WBB:115,Kate Vargas,2012,2012,1,1,Spring 2012,Computer Science,815149143
+817,Women's basketball,WBB:116,Claire Wagner,2008,2010,3,3,Spring 2011,Exercise Science,819362217
+818,Women's basketball,WBB:117,Kate Wagner,2023,2024,2,2,Fall 2025,Economics,815820719
+819,Women's basketball,WBB:118,Olivia Wagner,2009,2009,1,1,n/a,Computer Science,816559237
+820,Women's basketball,WBB:119,Leah Walsh,2014,2016,3,3,n/a,Biology,816475230
+821,Women's basketball,WBB:120,Brooke Ward,2014,2017,4,4,Summer 2017,Economics,819973265
+822,Women's basketball,WBB:121,Sara Ward,2007,2007,1,1,Summer 2007,Economics,812514890
+823,Women's basketball,WBB:122,Kate Weber,2005,2007,3,3,Spring 2007,Management,819216727
+824,Women's basketball,WBB:123,Morgan Weber,2019,2021,3,3,Fall 2021,Integrated Studies,814301524
+825,Women's basketball,WBB:124,Olivia Weber,2021,2022,2,2,Fall 2022,Marketing,819378346
+826,Women's basketball,WBB:125,Rachel Weber,2021,2023,3,3,Fall 2025,Communication,815210938
+827,Women's basketball,WBB:126,Hannah Wells,2017,2020,4,4,Spring 2020,Integrated Studies,816304990
+828,Women's basketball,WBB:127,Emma West,2018,2019,2,2,Spring 2019,Psychology,813128730
+829,Women's basketball,WBB:128,Mackenzie West,2010,2011,2,2,Spring 2011,Finance,819552295
+830,Women's basketball,WBB:129,Ashley Wolfe,2014,2014,1,1,Spring 2015,Hospitality Management,819256627
+831,Women's basketball,WBB:130,Rachel Wolfe,2018,2020,3,3,Summer 2021,Computer Science,817611442
+832,Women's basketball,WBB:131,Abby Young,2017,2018,2,2,Summer 2018,Psychology,811197880
+833,Women's basketball,WBB:132,Hailey Young,2006,2009,4,4,n/a,Supply Chain Management,815859734
+834,Women's basketball,WBB:133,Julia Young,2003,2004,2,2,n/a,Criminal Justice,812370691
+835,Women's basketball,WBB:134,Grace Zimmer,2015,2017,3,3,Summer 2019,Communication,816207711
+836,Women's basketball,WBB:135,Rachel Zimmer,2021,2024,4,4,Spring 2024,Psychology,811380022
+1624,Women's golf,WGOLF:2,Jade Alvarez,2016,2018,3,3,Summer 2018,Nursing,817042608
+1625,Women's golf,WGOLF:3,Emily Brandt,2015,2015,1,1,Fall 2017,Integrated Studies,811047834
+1626,Women's golf,WGOLF:4,Paige Brandt,2007,2010,4,4,Spring 2012,Criminal Justice,811306978
+1627,Women's golf,WGOLF:5,Jade Bryant,2017,2020,4,4,n/a,Integrated Studies,814678822
+1628,Women's golf,WGOLF:6,Savannah Carter,2019,2020,2,2,Spring 2020,Economics,813282530
+1629,Women's golf,WGOLF:7,Paige Castillo,2015,2017,3,3,Fall 2017,Marketing,818459042
+1630,Women's golf,WGOLF:8,Maya Duarte,2015,2017,3,4,Fall 2017,Hospitality Management,813602227
+1631,Women's golf,WGOLF:9,Gabby Evans,2025,2025,1,1,Spring 2026,Management,817171433
+1632,Women's golf,WGOLF:10,Jess Fischer,2021,2023,3,3,Fall 2024,Computer Science,813984938
+1633,Women's golf,WGOLF:11,Kara Fleming,2012,2013,2,2,n/a,Marketing,812278816
+1634,Women's golf,WGOLF:12,Lauren Gibson,2008,2008,1,1,Summer 2008,Hospitality Management,818839408
+1635,Women's golf,WGOLF:13,Ella Grant,2004,2007,4,4,Fall 2007,Computer Science,811506494
+1636,Women's golf,WGOLF:14,Hailey Grant,2006,2008,3,3,Spring 2008,Civil Engineering,CHECK MANUALLY
+1637,Women's golf,WGOLF:15,Jenna Hale,2008,2011,4,4,Fall 2011,Communication,819722111
+1638,Women's golf,WGOLF:16,Isabel Hansen,2020,2023,4,4,Spring 2023,Criminal Justice,818930960
+1639,Women's golf,WGOLF:17,Emily Harper,2018,2020,3,3,n/a,Accounting,815346163
+1640,Women's golf,WGOLF:18,Jenna Harper,2018,2018,1,1,Fall 2020,Communication,815198770
+1641,Women's golf,WGOLF:19,Mia Harper,2012,2014,3,3,Summer 2015,Elementary Education,819427774
+1642,Women's golf,WGOLF:20,Amber Herrera,2015,2018,4,4,Fall 2018,Finance,813106531
+1643,Women's golf,WGOLF:21,Camila Herrera,2018,2020,3,3,Summer 2020,Elementary Education,813087167
+1644,Women's golf,WGOLF:22,Jenna Herrera,2022,2023,2,2,Summer 2023,Elementary Education,817023915
+1645,Women's golf,WGOLF:23,Rachel Herrera,2024,2026,3,3,Spring 2026,Management,810347608
+1646,Women's golf,WGOLF:24,Amanda Holland,2007,2010,4,4,Summer 2010,Criminal Justice,816269390
+1647,Women's golf,WGOLF:25,Lily Holland,2011,2014,4,4,Spring 2015,Management,819009420
+1648,Women's golf,WGOLF:26,Amanda Ibarra,2014,2015,2,2,Fall 2015,Accounting,816964210
+1649,Women's golf,WGOLF:27,Julia Jansen,2008,2008,1,1,n/a,Marketing,814271773
+1650,Women's golf,WGOLF:28,Kate Jansen,2021,2022,2,2,Summer 2022,Integrated Studies,810217356
+1651,Women's golf,WGOLF:29,Luisa Jensen,2004,2006,3,3,n/a,Psychology,819589208
+1652,Women's golf,WGOLF:30,Dani Keller,2014,2015,2,2,n/a,Health Science,811896379
+1653,Women's golf,WGOLF:31,Abby Lambert,2010,2010,1,1,Fall 2010,Supply Chain Management,817434738
+1654,Women's golf,WGOLF:32,Sara Lopez,2011,2011,1,1,n/a,Nursing,814909795
+1655,Women's golf,WGOLF:33,Bella Marsh,2019,2020,2,2,Spring 2021,Accounting,818664911
+1656,Women's golf,WGOLF:34,Ana Martin,2014,2014,1,1,Fall 2014,Accounting,812644970
+1657,Women's golf,WGOLF:35,Ella Medina,2020,2021,2,2,Fall 2021,Marketing,818852874
+1658,Women's golf,WGOLF:36,Ashley Meyer,2006,2009,4,4,Summer 2011,Civil Engineering,815278067
+1659,Women's golf,WGOLF:37,Lily Miller,2017,2017,1,1,Summer 2018,Marketing,811180665
+1660,Women's golf,WGOLF:38,Luisa Molina,2020,2022,3,3,Spring 2022,Health Science,814395005
+1661,Women's golf,WGOLF:39,Ana Nguyen,2004,2007,4,4,Spring 2007,Supply Chain Management,819165543
+1662,Women's golf,WGOLF:40,Valentina Nguyen,2023,2026,4,4,Spring 2026,Biology,819162266
+1663,Women's golf,WGOLF:41,Tessa Ortiz,2022,2022,1,1,Summer 2022,Biology,815374946
+1664,Women's golf,WGOLF:42,Morgan Owens,2025,2026,2,2,Summer 2026,Nursing,810629726
+1665,Women's golf,WGOLF:43,Grace Porter,2015,2018,4,4,Summer 2018,Communication,811381912
+1666,Women's golf,WGOLF:44,Kendall Rojas,2020,2022,3,3,Spring 2022,Biology,817047699
+1667,Women's golf,WGOLF:45,Lily Rojas,2015,2015,1,1,n/a,Nursing,813535224
+1668,Women's golf,WGOLF:46,Ashley Russo,2023,2023,1,1,Fall 2023,Management,815847007
+1669,Women's golf,WGOLF:47,Megan Russo,2016,2018,3,3,Spring 2019,Psychology,812196156
+1670,Women's golf,WGOLF:48,Sofia Santos,2023,2026,4,4,Spring 2027,Supply Chain Management,814703764
+1671,Women's golf,WGOLF:49,Taylor Santos,2025,2026,2,2,Spring 2027,Marketing,816621374
+1672,Women's golf,WGOLF:50,Claire Silva,2003,2006,4,4,Spring 2006,Criminal Justice,NO MATCH
+1673,Women's golf,WGOLF:51,Sofia Silva,2004,2007,4,4,n/a,Economics,818174099
+1674,Women's golf,WGOLF:52,Camila Soto,2024,2025,2,2,Summer 2026,Nursing,819718048
+1675,Women's golf,WGOLF:53,Kylie Stone,2011,2012,2,2,Summer 2013,Management,813943973
+1676,Women's golf,WGOLF:54,Chloe Tucker,2016,2016,1,1,Summer 2018,Management,815144494
+1677,Women's golf,WGOLF:55,Sara Vargas,2008,2010,3,3,Summer 2011,Economics,810707941
+1678,Women's golf,WGOLF:56,Brooke Walsh,2012,2013,2,2,Fall 2013,Economics,819124897
+1679,Women's golf,WGOLF:57,Megan Walsh,2006,2009,4,4,Summer 2010,Biology,815775808
+1680,Women's golf,WGOLF:58,Erin Ward,2017,2019,3,3,Spring 2019,Finance,818973046
+1681,Women's golf,WGOLF:59,Zoe Ward,2011,2013,3,3,n/a,Management,818809328
+1682,Women's golf,WGOLF:60,Kayla West,2008,2011,4,4,Fall 2013,Computer Science,819767556
+1683,Women's golf,WGOLF:61,Emily Wolfe,2020,2023,4,4,n/a,Hospitality Management,CHECK MANUALLY
+1684,Women's golf,WGOLF:62,Valentina Young,2023,2024,2,2,Spring 2024,Communication,819564551
+177,Women's soccer,WSOC:2,Erin Acosta,2019,2022,4,4,Spring 2022,Economics,817011309
+178,Women's soccer,WSOC:3,Riley Alvarez,2015,2016,2,2,Spring 2017,Marketing,813932968
+179,Women's soccer,WSOC:4,Emma Baker,2016,2018,3,3,Summer 2018,Nursing,819907292
+180,Women's soccer,WSOC:5,Gabby Baker,2021,2024,4,4,Summer 2024,Hospitality Management,810395899
+181,Women's soccer,WSOC:6,Tori Baker,2007,2007,1,1,Fall 2007,Civil Engineering,818922354
+182,Women's soccer,WSOC:7,Bella Bennett,2022,2024,3,3,Fall 2024,Health Science,811995183
+183,Women's soccer,WSOC:8,Bella Brandt,2018,2021,4,4,Summer 2022,Hospitality Management,813154843
+184,Women's soccer,WSOC:9,Ella Brandt,2002,2003,2,2,n/a,Economics,815539569
+185,Women's soccer,WSOC:10,Valentina Brandt,2025,2025,1,1,Summer 2026,Exercise Science,818254245
+186,Women's soccer,WSOC:11,Lena Bryant,2012,2015,4,4,Summer 2017,Finance,812768100
+187,Women's soccer,WSOC:12,Grace Caldwell,2020,2022,3,3,Summer 2022,Civil Engineering,813023263
+188,Women's soccer,WSOC:13,Kara Caldwell,2017,2017,1,1,Fall 2018,Finance,812099541
+189,Women's soccer,WSOC:14,Paige Caldwell,2008,2011,4,4,Fall 2013,Nursing,811867564
+190,Women's soccer,WSOC:15,Sydney Caldwell,2017,2017,1,1,Summer 2019,Accounting,812716806
+191,Women's soccer,WSOC:16,Dani Carter,2008,2011,4,4,Summer 2011,Computer Science,812943333
+192,Women's soccer,WSOC:17,Sydney Carter,2016,2018,3,3,Fall 2018,Nursing,810080100
+193,Women's soccer,WSOC:18,Olivia Castillo,2015,2016,2,2,Summer 2016,Supply Chain Management,811412653
+194,Women's soccer,WSOC:19,Erin Coleman,2009,2011,3,3,Fall 2011,Exercise Science,816349484
+195,Women's soccer,WSOC:20,Kayla Coleman,2017,2020,4,4,Spring 2021,Computer Science,810796739
+196,Women's soccer,WSOC:21,Kendall Collins,2019,2021,3,3,Summer 2021,Communication,814899678
+197,Women's soccer,WSOC:22,Savannah Collins,2022,2023,2,2,Summer 2024,Nursing,810903015
+198,Women's soccer,WSOC:23,Emily Cruz,2020,2021,2,2,Summer 2021,Hospitality Management,810398284
+199,Women's soccer,WSOC:24,Jade Cruz,2007,2009,3,3,n/a,Elementary Education,810879138
+200,Women's soccer,WSOC:25,Ana Dalton,2013,2013,1,1,n/a,Hospitality Management,817176005
+201,Women's soccer,WSOC:26,Elena Dalton,2007,2008,2,2,n/a,Marketing,814735881
+202,Women's soccer,WSOC:27,Grace Diaz,2009,2011,3,3,Summer 2011,Health Science,811115243
+203,Women's soccer,WSOC:28,Emma Dixon,2012,2014,3,3,Fall 2014,Integrated Studies,818590439
+204,Women's soccer,WSOC:29,Jade Dixon,2019,2020,2,2,Summer 2020,Criminal Justice,815679142
+205,Women's soccer,WSOC:30,Maya Dixon,2006,2009,4,4,Summer 2010,Health Science,817356655
+206,Women's soccer,WSOC:31,Chloe Duarte,2021,2024,4,4,Fall 2024,Computer Science,819068717
+207,Women's soccer,WSOC:32,Emily Duarte,2015,2015,1,1,Summer 2017,Biology,810728172
+208,Women's soccer,WSOC:33,Hailey Duarte,2022,2022,1,1,Spring 2023,Civil Engineering,816639953
+209,Women's soccer,WSOC:34,Lena Ellis,2007,2008,2,2,Summer 2009,Nursing,814099582
+210,Women's soccer,WSOC:35,Mackenzie Ellis,2001,2004,4,4,Summer 2005,Supply Chain Management,819390824
+211,Women's soccer,WSOC:36,Maya Evans,2004,2007,4,4,Fall 2007,Supply Chain Management,814913013
+212,Women's soccer,WSOC:37,Maya Fischer,2012,2013,2,2,Summer 2013,Exercise Science,819070513
+213,Women's soccer,WSOC:38,Olivia Fischer,2014,2015,2,2,Summer 2017,Health Science,814957039
+214,Women's soccer,WSOC:39,Zoe Fleming,2025,2026,2,2,Summer 2026,Elementary Education,810869828
+215,Women's soccer,WSOC:40,Alyssa Flores,2015,2018,4,4,n/a,Management,817070297
+216,Women's soccer,WSOC:41,Carly Flores,2021,2021,1,1,Summer 2021,Elementary Education,811467197
+217,Women's soccer,WSOC:42,Elena Foster,2018,2020,3,3,Summer 2020,Civil Engineering,813222155
+218,Women's soccer,WSOC:43,Megan Garcia,2004,2005,2,2,Summer 2006,Management,815818673
+219,Women's soccer,WSOC:44,Reagan Garcia,2022,2024,3,3,Fall 2026,Biology,812247088
+220,Women's soccer,WSOC:45,Emily Gibson,2005,2007,3,3,n/a,Integrated Studies,815371276
+221,Women's soccer,WSOC:46,Natalie Gibson,2004,2005,2,2,n/a,Management,815325127
+222,Women's soccer,WSOC:47,Taylor Gibson,2012,2012,1,1,Spring 2013,Psychology,814602359
+223,Women's soccer,WSOC:48,Sydney Gomez,2002,2003,2,2,n/a,Accounting,816177060
+224,Women's soccer,WSOC:49,Mackenzie Grant,2014,2017,4,4,Spring 2017,Exercise Science,810420308
+225,Women's soccer,WSOC:50,Olivia Griffin,2015,2016,2,2,Summer 2018,Civil Engineering,819316377
+226,Women's soccer,WSOC:51,Emma Hale,2011,2011,1,1,Spring 2012,Accounting,818728595
+227,Women's soccer,WSOC:52,Jade Hale,2019,2021,3,3,Spring 2022,Finance,812381720
+228,Women's soccer,WSOC:53,Mia Hale,2014,2016,3,3,Fall 2016,Economics,816840993
+229,Women's soccer,WSOC:54,Jess Harper,2017,2019,3,3,Fall 2019,Exercise Science,811546839
+230,Women's soccer,WSOC:55,Kelli Harper,2006,2006,1,1,Spring 2008,Communication,815448188
+231,Women's soccer,WSOC:56,Sofia Holland,2013,2015,3,3,Summer 2017,Biology,814371754
+232,Women's soccer,WSOC:57,Nina Hughes,2017,2018,2,2,Spring 2018,Exercise Science,813989746
+233,Women's soccer,WSOC:58,Rachel Jansen,2004,2006,3,3,Fall 2007,Psychology,815615819
+234,Women's soccer,WSOC:59,Brianna Jensen,2020,2023,4,4,Spring 2023,Integrated Studies,813589170
+235,Women's soccer,WSOC:60,Kendall Jensen,2020,2023,4,4,Fall 2025,Elementary Education,815766648
+236,Women's soccer,WSOC:61,Brianna Jordan,2004,2005,2,2,Summer 2005,Civil Engineering,813966016
+237,Women's soccer,WSOC:62,Madison Kim,2006,2007,2,2,Spring 2008,Psychology,819024404
+238,Women's soccer,WSOC:63,Chloe Klein,2009,2012,4,4,Fall 2013,Health Science,818176939
+239,Women's soccer,WSOC:64,Gabby Lambert,2025,2026,2,2,Spring 2028,Nursing,810039121
+240,Women's soccer,WSOC:65,Lauren Lambert,2021,2021,1,1,Fall 2021,Finance,813310051
+241,Women's soccer,WSOC:66,Grace Larsen,2019,2022,4,4,Fall 2022,Economics,819030124
+242,Women's soccer,WSOC:67,Kate Larsen,2011,2014,4,4,Summer 2014,Exercise Science,812097371
+243,Women's soccer,WSOC:68,Lena Lopez,2019,2019,1,1,Fall 2020,Management,819471399
+244,Women's soccer,WSOC:69,Lily Marsh,2025,2025,1,1,Spring 2025,Management,811631612
+245,Women's soccer,WSOC:70,Kayla Medina,2007,2008,2,2,n/a,Supply Chain Management,819888399
+246,Women's soccer,WSOC:71,Alexis Meyer,2003,2006,4,4,n/a,Marketing,819826302
+247,Women's soccer,WSOC:72,Maya Meyer,2002,2003,2,2,Fall 2005,Communication,814514332
+248,Women's soccer,WSOC:73,Jade Miller,2012,2013,2,2,Fall 2014,Biology,816429415
+249,Women's soccer,WSOC:74,Amber Molina,2018,2021,4,4,Summer 2022,Psychology,819925152
+250,Women's soccer,WSOC:75,Brianna Molina,2022,2025,4,4,Spring 2026,Marketing,CHECK MANUALLY
+251,Women's soccer,WSOC:76,Emily Murphy,2004,2005,2,2,Summer 2005,Computer Science,816503619
+252,Women's soccer,WSOC:77,Maya Murphy,2017,2020,4,4,Spring 2020,Health Science,819108736
+253,Women's soccer,WSOC:78,Rachel Nash,2003,2006,4,4,Spring 2008,Biology,815368609
+254,Women's soccer,WSOC:79,Amanda Owens,2002,2005,4,4,n/a,Communication,813743533
+255,Women's soccer,WSOC:80,Sydney Owens,2014,2015,2,2,Summer 2017,Nursing,813278728
+256,Women's soccer,WSOC:81,Dani Patel,2012,2013,2,2,Summer 2014,Accounting,816009771
+257,Women's soccer,WSOC:82,Gabby Perez,2002,2003,2,2,n/a,Finance,CHECK MANUALLY
+258,Women's soccer,WSOC:83,Nina Perez,2004,2005,2,2,Fall 2005,Biology,815486350
+259,Women's soccer,WSOC:84,Dani Quinn,2013,2016,4,4,Fall 2017,Health Science,812443962
+260,Women's soccer,WSOC:85,Jess Quinn,2002,2004,3,3,Spring 2004,Accounting,811515847
+261,Women's soccer,WSOC:86,Reagan Quinn,2010,2011,2,2,Summer 2011,Accounting,814901147
+262,Women's soccer,WSOC:87,Sofia Quinn,2022,2025,4,4,Summer 2025,Communication,812569604
+263,Women's soccer,WSOC:88,Taylor Quinn,2011,2013,3,3,Spring 2013,Elementary Education,819137701
+264,Women's soccer,WSOC:89,Elena Ramos,2004,2006,3,3,n/a,Psychology,811914733
+265,Women's soccer,WSOC:90,Jess Ramos,2020,2022,3,3,Spring 2022,Finance,810271175
+266,Women's soccer,WSOC:91,Riley Ramos,2011,2014,4,4,Spring 2014,Civil Engineering,815873465
+267,Women's soccer,WSOC:92,Isabel Reed,2012,2013,2,2,n/a,Supply Chain Management,817178613
+268,Women's soccer,WSOC:93,Ana Reyes,2024,2025,2,2,Fall 2025,Nursing,813131141
+269,Women's soccer,WSOC:94,Emma Reyes,2006,2007,2,2,Summer 2008,Supply Chain Management,814718220
+270,Women's soccer,WSOC:95,Kendall Reyes,2018,2020,3,3,Fall 2020,Hospitality Management,818572462
+271,Women's soccer,WSOC:96,Madison Reyes,2021,2021,1,1,Fall 2022,Criminal Justice,817148358
+272,Women's soccer,WSOC:97,Sofia Reyes,2015,2017,3,3,Summer 2018,Finance,816740342
+273,Women's soccer,WSOC:98,Hannah Rios,2018,2021,4,4,Fall 2022,Criminal Justice,811712834
+274,Women's soccer,WSOC:99,Kylie Rivera,2009,2009,1,1,Summer 2009,Psychology,811743547
+275,Women's soccer,WSOC:100,Alyssa Rojas,2017,2019,3,3,Fall 2020,Finance,817041359
+276,Women's soccer,WSOC:101,Ana Rojas,2006,2006,1,1,Fall 2008,Nursing,819154199
+277,Women's soccer,WSOC:102,Mia Russo,2021,2021,1,1,n/a,Elementary Education,812438602
+278,Women's soccer,WSOC:103,Morgan Russo,2007,2009,3,3,Summer 2009,Psychology,810681171
+279,Women's soccer,WSOC:104,Tessa Russo,2010,2013,4,4,n/a,Biology,815006540
+280,Women's soccer,WSOC:105,Ashley Sanders,2006,2009,4,4,Fall 2010,Management,810006260
+281,Women's soccer,WSOC:106,Bella Schmidt,2007,2010,4,4,n/a,Exercise Science,812905374
+282,Women's soccer,WSOC:107,Rachel Shaw,2009,2010,2,2,Fall 2010,Computer Science,814293218
+283,Women's soccer,WSOC:108,Bella Sims,2023,2026,4,4,Still enrolled,Hospitality Management,819120186
+284,Women's soccer,WSOC:109,Elena Sims,2002,2004,3,3,Summer 2006,Health Science,815339995
+285,Women's soccer,WSOC:110,Erin Sims,2004,2006,3,3,Summer 2008,Health Science,815108607
+286,Women's soccer,WSOC:111,Sydney Sims,2007,2007,1,1,Spring 2007,Criminal Justice,814012244
+287,Women's soccer,WSOC:112,Tessa Sims,2012,2014,3,3,n/a,Health Science,813790580
+288,Women's soccer,WSOC:113,Zoe Sims,2016,2017,2,2,Fall 2017,Psychology,810735492
+289,Women's soccer,WSOC:114,Natalie Stone,2006,2009,4,4,n/a,Accounting,810045175
+290,Women's soccer,WSOC:115,Rachel Stone,2009,2011,3,3,Summer 2011,Accounting,812337937
+291,Women's soccer,WSOC:116,Julia Sullivan,2018,2019,2,2,n/a,Marketing,813632828
+292,Women's soccer,WSOC:117,Amber Tate,2011,2014,4,4,n/a,Communication,812638610
+293,Women's soccer,WSOC:118,Jenna Torres,2014,2015,2,2,Fall 2015,Accounting,816099955
+294,Women's soccer,WSOC:119,Reagan Torres,2011,2013,3,3,Fall 2015,Computer Science,819732121
+295,Women's soccer,WSOC:120,Amber Vargas,2005,2005,1,1,Fall 2005,Health Science,813333576
+296,Women's soccer,WSOC:121,Hannah Vargas,2011,2013,3,3,Fall 2014,Biology,810905295
+297,Women's soccer,WSOC:122,Kendall Vargas,2016,2016,1,1,Summer 2017,Finance,812136350
+298,Women's soccer,WSOC:123,Valentina Vega,2021,2022,2,2,Summer 2023,Civil Engineering,818845608
+299,Women's soccer,WSOC:124,Nina Wagner,2005,2006,2,2,n/a,Marketing,815100394
+300,Women's soccer,WSOC:125,Sofia Walsh,2011,2013,3,3,Spring 2014,Elementary Education,818877875
+301,Women's soccer,WSOC:126,Kate Ward,2019,2022,4,4,Fall 2023,Communication,812484103
+302,Women's soccer,WSOC:127,Natalie Ward,2002,2003,2,2,n/a,Exercise Science,818342517
+303,Women's soccer,WSOC:128,Megan Wells,2010,2011,2,2,Summer 2012,Exercise Science,810017704
+304,Women's soccer,WSOC:129,Madison West,2006,2007,2,2,Summer 2007,Supply Chain Management,816454742
+305,Women's soccer,WSOC:130,Camila Wolfe,2013,2013,1,1,Summer 2013,Psychology,810713590
+306,Women's soccer,WSOC:131,Carly Wolfe,2021,2024,4,4,Summer 2025,Supply Chain Management,816713772
+307,Women's soccer,WSOC:132,Kate Wolfe,2014,2016,3,3,n/a,Finance,811994298
+1775,Women's tennis,WTEN:2,Kayla Abbott,2024,2026,3,3,Summer 2026,Marketing,817254166
+1776,Women's tennis,WTEN:3,Savannah Abbott,2003,2006,4,4,Summer 2006,Economics,812241237
+1777,Women's tennis,WTEN:4,Carly Acosta,2017,2017,1,1,Fall 2019,Nursing,811073489
+1778,Women's tennis,WTEN:5,Luisa Acosta,2004,2007,4,4,n/a,Supply Chain Management,810239276
+1779,Women's tennis,WTEN:6,Alexis Alvarez,2015,2017,3,3,Spring 2018,Exercise Science,813218837
+1780,Women's tennis,WTEN:7,Jess Alvarez,2023,2024,2,2,Fall 2024,Nursing,814733491
+1781,Women's tennis,WTEN:8,Megan Brooks,2005,2007,3,3,Fall 2007,Computer Science,814115174
+1782,Women's tennis,WTEN:9,Alexis Carter,2016,2019,4,4,Summer 2020,Finance,814861285
+1783,Women's tennis,WTEN:10,Chloe Carter,2003,2005,3,3,n/a,Integrated Studies,812275226
+1784,Women's tennis,WTEN:11,Emma Carter,2018,2020,3,3,Fall 2022,Health Science,810816961
+1785,Women's tennis,WTEN:12,Kate Carter,2012,2013,2,2,Fall 2013,Biology,815357347
+1786,Women's tennis,WTEN:13,Kayla Carter,2002,2005,4,4,n/a,Computer Science,811111713
+1787,Women's tennis,WTEN:14,Luisa Castillo,2017,2018,2,2,Summer 2019,Criminal Justice,811069598
+1788,Women's tennis,WTEN:15,Taylor Collins,2015,2017,3,3,Fall 2018,Accounting,814331832
+1789,Women's tennis,WTEN:16,Lauren Cruz,2026,2026,1,1,Still enrolled,Accounting,816695741
+1790,Women's tennis,WTEN:17,Sydney Cruz,2007,2010,4,4,Fall 2011,Finance,811310980
+1791,Women's tennis,WTEN:18,Alyssa Dixon,2020,2023,4,4,Fall 2023,Nursing,815521168
+1792,Women's tennis,WTEN:19,Ashley Duarte,2017,2017,1,1,Summer 2019,Biology,817073672
+1793,Women's tennis,WTEN:20,Lily Duarte,2023,2025,3,3,Spring 2026,Finance,811188618
+1794,Women's tennis,WTEN:21,Sara Ellis,2023,2026,4,4,Fall 2026,Supply Chain Management,817519103
+1795,Women's tennis,WTEN:22,Alyssa Evans,2007,2010,4,4,Spring 2012,Biology,818663699
+1796,Women's tennis,WTEN:23,Kate Evans,2002,2005,4,4,Spring 2005,Psychology,811539767
+1797,Women's tennis,WTEN:24,Carly Fleming,2016,2016,1,1,Spring 2016,Hospitality Management,817846709
+1798,Women's tennis,WTEN:25,Bailey Garcia,2008,2010,3,3,Spring 2010,Criminal Justice,814005327
+1799,Women's tennis,WTEN:26,Natalie Hale,2003,2005,3,3,n/a,Civil Engineering,810535635
+1800,Women's tennis,WTEN:27,Bailey Hansen,2003,2005,3,3,n/a,Management,811312952
+1801,Women's tennis,WTEN:28,Claire Hansen,2018,2020,3,3,n/a,Finance,811512366
+1802,Women's tennis,WTEN:29,Brianna Hayes,2014,2014,1,1,Summer 2015,Criminal Justice,813703492
+1803,Women's tennis,WTEN:30,Luisa Hayes,2018,2021,4,4,Summer 2023,Supply Chain Management,812991530
+1804,Women's tennis,WTEN:31,Valentina Holland,2018,2018,1,1,Spring 2019,Criminal Justice,810733151
+1805,Women's tennis,WTEN:32,Megan Hughes,2022,2024,3,3,Fall 2024,Psychology,816945605
+1806,Women's tennis,WTEN:33,Sydney Hughes,2009,2010,2,2,Fall 2011,Management,815882584
+1807,Women's tennis,WTEN:34,Tori Jansen,2021,2023,3,3,Fall 2023,Marketing,810789641
+1808,Women's tennis,WTEN:35,Ashley Jensen,2017,2020,4,4,Fall 2020,Economics,811959097
+1809,Women's tennis,WTEN:36,Leah Jensen,2019,2021,3,3,Summer 2022,Computer Science,819054792
+1810,Women's tennis,WTEN:37,Jade Jordan,2007,2010,4,4,Spring 2011,Finance,810023145
+1811,Women's tennis,WTEN:38,Kayla Jordan,2014,2017,4,4,Fall 2018,Health Science,817350108
+1812,Women's tennis,WTEN:39,Zoe Jordan,2006,2008,3,3,Spring 2008,Hospitality Management,811376902
+1813,Women's tennis,WTEN:40,Lena Keller,2016,2016,1,1,n/a,Finance,814742034
+1814,Women's tennis,WTEN:41,Sara Kim,2018,2020,3,3,Spring 2021,Management,819766895
+1815,Women's tennis,WTEN:42,Ella Klein,2015,2018,4,4,Summer 2018,Elementary Education,814171663
+1816,Women's tennis,WTEN:43,Amber Lambert,2026,2026,1,1,Spring 2028,Civil Engineering,813378182
+1817,Women's tennis,WTEN:44,Valentina Lopez,2012,2015,4,4,Summer 2015,Nursing,816027242
+1818,Women's tennis,WTEN:45,Hannah Lowe,2012,2014,3,3,Fall 2015,Elementary Education,813514049
+1819,Women's tennis,WTEN:46,Ashley Marsh,2026,2026,1,1,Fall 2027,Communication,819062605
+1820,Women's tennis,WTEN:47,Morgan Marsh,2014,2016,3,3,n/a,Marketing,816552867
+1821,Women's tennis,WTEN:48,Carly Martin,2015,2015,1,1,n/a,Hospitality Management,816775795
+1822,Women's tennis,WTEN:49,Chloe Meyer,2002,2005,4,4,Spring 2005,Marketing,810718725
+1823,Women's tennis,WTEN:50,Zoe Miller,2006,2006,1,1,Spring 2006,Civil Engineering,811424518
+1824,Women's tennis,WTEN:51,Morgan Molina,2024,2026,3,3,Summer 2026,Integrated Studies,816942040
+1825,Women's tennis,WTEN:52,Brianna Moreno,2003,2005,3,3,Spring 2005,Accounting,813230731
+1826,Women's tennis,WTEN:53,Luisa Moreno,2009,2012,4,4,n/a,Biology,811287821
+1827,Women's tennis,WTEN:54,Megan Murphy,2004,2004,1,1,Spring 2006,Elementary Education,817011402
+1828,Women's tennis,WTEN:55,Sofia Murphy,2013,2013,1,1,Fall 2014,Psychology,815364227
+1829,Women's tennis,WTEN:56,Sofia Nash,2009,2009,1,1,Fall 2009,Health Science,815110809
+1830,Women's tennis,WTEN:57,Alexis Nguyen,2007,2008,2,2,Summer 2008,Elementary Education,814696654
+1831,Women's tennis,WTEN:58,Luisa Novak,2025,2025,1,1,Spring 2026,Nursing,810924130
+1832,Women's tennis,WTEN:59,Grace Ortiz,2021,2022,2,2,Summer 2023,Marketing,813240076
+1833,Women's tennis,WTEN:60,Lauren Ortiz,2012,2012,1,1,Spring 2012,Biology,812203238
+1834,Women's tennis,WTEN:61,Kate Owens,2022,2025,4,4,Spring 2026,Supply Chain Management,819143515
+1835,Women's tennis,WTEN:62,Valentina Owens,2018,2018,1,1,Summer 2018,Nursing,811435029
+1836,Women's tennis,WTEN:63,Ana Patel,2020,2023,4,4,Fall 2024,Biology,815968337
+1837,Women's tennis,WTEN:64,Natalie Porter,2009,2012,4,4,Fall 2013,Exercise Science,814471476
+1838,Women's tennis,WTEN:65,Bailey Quinn,2015,2017,3,3,Fall 2017,Management,818845985
+1839,Women's tennis,WTEN:66,Lena Reed,2008,2011,4,4,Spring 2011,Accounting,812866491
+1840,Women's tennis,WTEN:67,Luisa Reed,2004,2005,2,2,Summer 2005,Biology,813614810
+1841,Women's tennis,WTEN:68,Emily Rios,2007,2009,3,3,Spring 2010,Management,817439734
+1842,Women's tennis,WTEN:69,Olivia Rios,2001,2004,4,4,n/a,Integrated Studies,817515302
+1843,Women's tennis,WTEN:70,Riley Rojas,2019,2020,2,2,Summer 2020,Accounting,818130675
+1844,Women's tennis,WTEN:71,Camila Russo,2016,2018,3,3,Fall 2018,Finance,818176026
+1845,Women's tennis,WTEN:72,Gabby Russo,2016,2017,2,2,Spring 2017,Hospitality Management,818462948
+1846,Women's tennis,WTEN:73,Taylor Russo,2024,2025,2,2,n/a,Elementary Education,819485973
+1847,Women's tennis,WTEN:74,Rachel Sanders,2009,2011,3,3,Spring 2011,Hospitality Management,815255597
+1848,Women's tennis,WTEN:75,Alyssa Soto,2013,2015,3,3,Fall 2017,Biology,811614185
+1849,Women's tennis,WTEN:76,Leah Soto,2010,2011,2,2,Spring 2011,Accounting,813817890
+1850,Women's tennis,WTEN:77,Zoe Soto,2011,2011,1,1,Spring 2012,Civil Engineering,812089593
+1851,Women's tennis,WTEN:78,Kate Sullivan,2001,2004,4,4,Spring 2004,Elementary Education,816770087
+1852,Women's tennis,WTEN:79,Bella Torres,2007,2007,1,1,Spring 2008,Hospitality Management,816070885
+1853,Women's tennis,WTEN:80,Madison Tucker,2010,2010,1,1,Spring 2010,Supply Chain Management,812188137
+1854,Women's tennis,WTEN:81,Mia Tucker,2014,2015,2,2,Spring 2017,Hospitality Management,813088620
+1855,Women's tennis,WTEN:82,Erin Vargas,2019,2022,4,4,Spring 2023,Management,817960840
+1856,Women's tennis,WTEN:83,Lena Vargas,2010,2011,2,2,Fall 2012,Integrated Studies,814076625
+1857,Women's tennis,WTEN:84,Ana Vega,2017,2018,2,2,Fall 2018,Integrated Studies,814420708
+1858,Women's tennis,WTEN:85,Bailey Vega,2011,2011,1,1,Fall 2012,Exercise Science,815135833
+1859,Women's tennis,WTEN:86,Claire Vega,2026,2026,1,1,Fall 2026,Marketing,812690010
+1860,Women's tennis,WTEN:87,Grace Vega,2024,2026,3,3,Fall 2026,Accounting,818448782
+1861,Women's tennis,WTEN:88,Gabby Wagner,2015,2017,3,3,Fall 2018,Exercise Science,818189844
+1862,Women's tennis,WTEN:89,Claire Walsh,2020,2020,1,1,Fall 2021,Communication,810097444
+1863,Women's tennis,WTEN:90,Ashley Ward,2007,2008,2,2,Fall 2010,Finance,814613674
+1864,Women's tennis,WTEN:91,Amanda Weber,2013,2014,2,2,Spring 2016,Integrated Studies,819396396
+1865,Women's tennis,WTEN:92,Nina Weber,2006,2006,1,1,Fall 2006,Communication,813425616
+1866,Women's tennis,WTEN:93,Zoe Weber,2023,2025,3,3,Fall 2025,Finance,816787545
+1867,Women's tennis,WTEN:94,Ashley Young,2005,2007,3,3,Fall 2007,Economics,819829190
+394,Women's cross country,WXC:2,Morgan Abbott,2009,2009,1,2,Spring 2010,Criminal Justice,811832736
+395,Women's cross country,WXC:3,Jade Brooks,2019,2022,4,4,Fall 2022,Integrated Studies,811421099
+396,Women's cross country,WXC:4,Tessa Caldwell,2004,2005,2,2,Summer 2007,Exercise Science,818114807
+397,Women's cross country,WXC:5,Bailey Carter,2020,2022,3,3,Fall 2022,Biology,816276889
+193,Women's cross country,WXC:6,Olivia Castillo,2015,2016,2,2,Summer 2016,Supply Chain Management,811412653
+398,Women's cross country,WXC:7,Madison Chen,2015,2017,3,3,n/a,Management,819815453
+399,Women's cross country,WXC:8,Riley Chen,2018,2020,3,3,Spring 2021,Elementary Education,811867092
+400,Women's cross country,WXC:9,Ashley Dalton,2023,2026,4,4,Spring 2026,Nursing,818043597
+401,Women's cross country,WXC:10,Emily Dixon,2010,2013,4,4,Fall 2013,Civil Engineering,816099132
+402,Women's cross country,WXC:11,Mackenzie Dixon,2009,2010,2,2,Fall 2010,Elementary Education,813403860
+403,Women's cross country,WXC:12,Sara Dixon,2009,2011,3,3,Fall 2012,Biology,811084136
+404,Women's cross country,WXC:13,Elena Duarte,2004,2007,4,4,n/a,Computer Science,817849707
+405,Women's cross country,WXC:14,Ana Ellis,2012,2014,3,3,Spring 2014,Accounting,812685687
+406,Women's cross country,WXC:15,Claire Ellis,2001,2003,3,3,n/a,Management,813624317
+215,Women's cross country,WXC:16,Alyssa Flores,2015,2018,4,4,n/a,Management,817070297
+407,Women's cross country,WXC:17,Kate Flores,2012,2014,3,3,Fall 2015,Nursing,815997090
+408,Women's cross country,WXC:18,Lena Flores,2010,2011,2,2,Spring 2012,Economics,814320677
+409,Women's cross country,WXC:19,Amanda Foster,2007,2009,3,3,Spring 2011,Hospitality Management,819831877
+410,Women's cross country,WXC:20,Jenna Foster,2000,2003,4,4,Spring 2003,Elementary Education,811782420
+411,Women's cross country,WXC:21,Maya Foster,2006,2008,3,3,Fall 2008,Elementary Education,819278218
+412,Women's cross country,WXC:22,Mia Foster,2008,2009,2,2,n/a,Finance,818402535
+413,Women's cross country,WXC:23,Erin Garcia,2019,2022,4,4,n/a,Civil Engineering,813806053
+220,Women's cross country,WXC:24,Emily Gibson,2005,2007,3,3,n/a,Integrated Studies,815371276
+414,Women's cross country,WXC:25,Julia Gibson,2017,2017,1,1,Summer 2018,Marketing,813923839
+415,Women's cross country,WXC:26,Rachel Gibson,2012,2015,4,4,Fall 2016,Economics,812060460
+416,Women's cross country,WXC:27,Paige Gomez,2004,2007,4,4,Summer 2007,Civil Engineering,812614387
+417,Women's cross country,WXC:28,Bailey Grant,2025,2026,2,2,Fall 2026,Computer Science,815069156
+224,Women's cross country,WXC:29,Mackenzie Grant,2014,2017,4,4,Spring 2017,Exercise Science,810420308
+418,Women's cross country,WXC:30,Sofia Grant,2007,2008,2,2,n/a,Psychology,812740421
+419,Women's cross country,WXC:31,Amanda Hansen,2016,2018,3,3,Summer 2018,Finance,816923634
+230,Women's cross country,WXC:32,Keli Harper,2006,2006,1,1,Spring 2008,Communication,815448188
+420,Women's cross country,WXC:33,Bailey Herrera,2024,2025,2,2,Fall 2026,Nursing,819049366
+421,Women's cross country,WXC:34,Nina Herrera,2004,2007,4,4,Summer 2007,Finance,819900152
+422,Women's cross country,WXC:35,Mia Holland,2010,2010,1,1,Fall 2010,Economics,814450215
+232,Women's cross country,WXC:36,Nina Hughes,2017,2018,2,2,Spring 2018,Exercise Science,813989746
+423,Women's cross country,WXC:37,Hannah Jansen,2015,2016,2,2,Summer 2018,Finance,817596944
+424,Women's cross country,WXC:38,Riley Jansen,2005,2007,3,3,Summer 2007,Psychology,813547873
+425,Women's cross country,WXC:39,Emily Jordan,2007,2007,1,1,Summer 2008,Psychology,815464570
+426,Women's cross country,WXC:40,Bailey Keller,2021,2023,3,3,Spring 2023,Accounting,812924617
+427,Women's cross country,WXC:41,Ella Keller,2021,2023,3,3,Spring 2024,Economics,814628281
+428,Women's cross country,WXC:42,Sydney Lambert,2006,2008,3,3,Spring 2010,Communication,813102316
+429,Women's cross country,WXC:43,Amber Larsen,2012,2013,2,2,Summer 2014,Psychology,817556779
+243,Women's cross country,WXC:44,Lena Lopez,2019,2019,1,1,Fall 2020,Management,819471399
+430,Women's cross country,WXC:45,Tessa Lopez,2012,2012,1,1,Fall 2012,Civil Engineering,817285364
+431,Women's cross country,WXC:46,Zoe Lopez,2017,2018,2,2,Summer 2019,Civil Engineering,810874939
+432,Women's cross country,WXC:47,Tori Lowe,2022,2023,2,2,Fall 2023,Health Science,819857474
+433,Women's cross country,WXC:48,Madison Marsh,2021,2021,1,1,Fall 2021,Biology,812210556
+434,Women's cross country,WXC:49,Camila Martin,2023,2026,4,4,Summer 2026,Integrated Studies,816830890
+435,Women's cross country,WXC:50,Hannah Martin,2002,2003,2,2,Summer 2005,Communication,815166597
+436,Women's cross country,WXC:51,Reagan Medina,2002,2005,4,4,Summer 2005,Health Science,815032692
+437,Women's cross country,WXC:52,Emma Miller,2016,2017,2,2,Spring 2017,Nursing,818265453
+438,Women's cross country,WXC:53,Morgan Miller,2022,2023,2,2,n/a,Civil Engineering,814035578
+439,Women's cross country,WXC:54,Amber Patel,2019,2022,4,4,Summer 2022,Criminal Justice,818126770
+440,Women's cross country,WXC:55,Lily Porter,2023,2026,4,4,Spring 2026,Communication,810294726
+441,Women's cross country,WXC:56,Paige Porter,2010,2012,3,3,n/a,Marketing,819462169
+442,Women's cross country,WXC:57,Bella Quinn,2010,2010,1,1,Fall 2010,Biology,811042525
+443,Women's cross country,WXC:58,Hailey Ramos,2009,2011,3,3,n/a,Civil Engineering,816506262
+268,Women's cross country,WXC:59,Ana Reyes,2024,2025,2,2,Fall 2025,Nursing,813131141
+444,Women's cross country,WXC:60,Erin Reyes,2013,2013,1,1,Summer 2015,Criminal Justice,810834146
+445,Women's cross country,WXC:61,Julia Reyes,2001,2003,3,3,n/a,Economics,811591401
+446,Women's cross country,WXC:62,Morgan Rios,2017,2020,4,4,Spring 2022,Economics,813742318
+447,Women's cross country,WXC:63,Reagan Rivera,2007,2007,1,1,n/a,Finance,814147127
+448,Women's cross country,WXC:64,Valentina Sanders,2009,2009,1,1,Spring 2009,Hospitality Management,814710448
+449,Women's cross country,WXC:65,Kylie Santos,2022,2024,3,3,Fall 2026,Integrated Studies,818212891
+450,Women's cross country,WXC:66,Paige Santos,2013,2014,2,2,Fall 2015,Accounting,813090814
+451,Women's cross country,WXC:67,Lena Shaw,2012,2013,2,2,Summer 2013,Elementary Education,817413160
+452,Women's cross country,WXC:68,Tessa Silva,2020,2022,3,3,Fall 2022,Nursing,816506638
+453,Women's cross country,WXC:69,Savannah Stone,2015,2018,4,4,Summer 2018,Criminal Justice,814801102
+454,Women's cross country,WXC:70,Lena Tate,2021,2022,2,2,Fall 2022,Biology,817415853
+455,Women's cross country,WXC:71,Claire Tucker,2014,2015,2,2,n/a,Economics,814147605
+456,Women's cross country,WXC:72,Leah Vargas,2016,2018,3,3,Fall 2018,Computer Science,815525959
+457,Women's cross country,WXC:73,Camila Vega,2026,2026,1,1,Spring 2026,Criminal Justice,815463868
+458,Women's cross country,WXC:74,Paige Wagner,2022,2023,2,2,Spring 2025,Computer Science,811856039
+459,Women's cross country,WXC:75,Riley Wagner,2006,2007,2,2,Fall 2008,Management,817838353
+460,Women's cross country,WXC:76,Julia Walsh,2012,2012,1,1,Summer 2013,Health Science,815233814
+461,Women's cross country,WXC:77,Ella Weber,2021,2024,4,4,Spring 2024,Supply Chain Management,CHECK MANUALLY
+462,Women's cross country,WXC:78,Emily Weber,2005,2008,4,4,Spring 2008,Supply Chain Management,816593180
+463,Women's cross country,WXC:79,Taylor Wolfe,2003,2006,4,4,n/a,Management,819123899
+464,Women's cross country,WXC:80,Tori Wolfe,2017,2018,2,2,Spring 2019,Marketing,814883414
+465,Women's cross country,WXC:81,Kendall Zimmer,2013,2015,3,3,Summer 2015,Hospitality Management,818810792

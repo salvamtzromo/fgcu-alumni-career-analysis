@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+:root {
+  --color-fg: #1d1d1b; --color-fg-muted: #67655f; --color-bg: #f5f4f0; --color-panel: #ffffff;
+  --color-border-line: #e2dfd8; --color-ok: #2e7d4f; --color-warn: #b7791f; --color-bad: #b42318;
+  --font-serif: Georgia, 'Times New Roman', serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --cds-font-size-caption: 12.5px; --cds-font-size-body: 14px; --cds-font-size-heading: 17px; --cds-font-size-title: 30px;
+  --cds-font-weight-medium: 600;
+  --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 14px; --cds-gap-lg: 22px; --cds-gap-xl: 32px;
+  --cds-pad-xs: 4px; --cds-pad-sm: 8px; --cds-pad-md: 12px; --cds-pad-lg: 18px; --cds-pad-xl: 24px;
+  --cds-radius: 10px;
+  --cds-chart-muted: #d6d2c9; --cds-chart-reference: #7d7a73; --cds-chart-grid: #ece9e3; --cds-chart-axis: #c9c5bc;
+  --cds-text-secondary: #67655f;
+  --cds-surface-popover: #ffffff; --cds-border: #dcd8d0; --cds-shadow-popover: 0 6px 20px rgba(0, 0, 0, .12);
+  --series-1: #2c6e9b; --series-2: #d08a2f; --series-3: #5f8f5a;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-fg: #ecebe6; --color-fg-muted: #a8a59d; --color-bg: #1c1c1a; --color-panel: #262624;
+    --color-border-line: #3a3936; --color-bad: #f07167;
+    --cds-chart-muted: #4a4844; --cds-chart-reference: #a8a59d; --cds-text-secondary: #a8a59d;
+    --cds-surface-popover: #2f2e2b; --cds-border: #44423e; --cds-shadow-popover: 0 6px 20px rgba(0, 0, 0, .5);
+    --series-1: #6fa8d6; --series-2: #e3a35a; --series-3: #8fbf88;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--color-bg); color: var(--color-fg); font-family: var(--font-sans); font-size: var(--cds-font-size-body); line-height: 1.45; }
+.app-root { max-width: 1120px; margin: 0 auto; padding: 28px 20px 40px; }
+.app-select { font: inherit; font-size: var(--cds-font-size-body); color: var(--color-fg); background-color: var(--color-panel);
+  border: 1px solid var(--color-border-line); border-radius: 8px; padding: 6px 10px; }
+@media print { body { background: #fff; } .app-root { max-width: none; padding: 0; } }
+
+.demo-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 12.5px; color: var(--color-fg-muted);
+  border: 1px dashed var(--color-border-line); border-radius: 8px; padding: 8px 12px; margin-bottom: 22px; }
+.demo-bar a { color: var(--color-fg); }
+</style>
+<style>
+.wge { display: flex; flex-direction: column; gap: var(--cds-gap-lg); font-variant-numeric: tabular-nums; }
+.wge-head h1 { font-family: var(--font-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-xs); }
+.wge-lede { font-size: var(--cds-font-size-heading); margin: 0 0 var(--cds-gap-xs); }
+.wge-meta { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0; }
+.wge-controls { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cds-gap-sm); }
+.wge-controls label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.wge-clear { font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg); background-color: transparent; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 4px 10px; cursor: pointer; }
+.wge-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--cds-gap-md); }
+.wge-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+.wge-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+.wge-big { font-family: var(--font-serif); font-weight: 400; font-size: var(--cds-font-size-title); line-height: 1.15; margin-top: var(--cds-gap-xs); min-height: 1.15em; white-space: nowrap; }
+.wge-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-xs); }
+.wge-card h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.wge-hint { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-md); }
+.wge-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-sm) 0 0; }
+.wge-chart { position: relative; min-height: 300px; }
+.wge-regions { position: relative; min-height: 120px; }
+.wge-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-md); }
+.wge-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 10px; font-size: var(--cds-font-size-caption); max-width: 260px; z-index: 2; white-space: normal; }
+.wge-tip b { display: block; }
+.wge-tip span { display: block; color: var(--cds-text-secondary); }
+.wge-lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-md); }
+.wge-lists h3 { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); margin: 0 0 6px; }
+.wge-rank { list-style: none; margin: 0; padding: 0; font-size: var(--cds-font-size-body); }
+.wge-rank li { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; border-bottom: 1px solid var(--color-border-line); }
+.wge-rank li:last-child { border-bottom: none; }
+.wge-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.wge-chips li { border: 1px solid var(--color-border-line); border-radius: 999px; padding: 4px 10px; font-size: var(--cds-font-size-body); display: inline-flex; gap: 6px; align-items: baseline; }
+.wge-chips b { font-weight: 600; }
+.wge-table-wrap { overflow-x: auto; }
+.wge-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-body); }
+.wge-table th { text-align: left; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); border-bottom: 1px solid var(--color-border-line); padding: 6px 8px; white-space: nowrap; }
+.wge-table td { border-bottom: 1px solid var(--color-border-line); padding: 8px; vertical-align: top; }
+.wge-paths td:first-child { font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
+.wge-paths tbody tr { cursor: pointer; }
+.wge-paths tbody tr:hover td { background-color: var(--color-bg); }
+.wge-paths tr.wge-on td { background-color: var(--color-bg); box-shadow: inset 0 -2px 0 var(--color-fg-muted); }
+.wge-details summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-body); }
+.wge-details dl { margin: var(--cds-gap-sm) 0 0; font-size: var(--cds-font-size-body); }
+.wge-details dt { font-weight: var(--cds-font-weight-medium); margin-top: var(--cds-gap-sm); }
+.wge-details dd { margin: 2px 0 0; color: var(--color-fg-muted); }
+.wge-details p { margin: var(--cds-gap-sm) 0 0; font-size: var(--cds-font-size-body); }
+.wge-src { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; }
+.wge svg text { font-family: var(--font-sans); }
+.wge-row { outline: none; }
+.wge-fail { font-size: var(--cds-font-size-caption); color: var(--color-bad); }
+</style>
+</head>
+<body>
+<main class="app-root">
+<div class="demo-bar"><span>Demo with synthetic data: made-up people, same structure as the real FGCU file.</span>
+<span><a href="./">All dashboards</a> · <a href="https://github.com/salvamtzromo/fgcu-alumni-career-analysis">Code on GitHub</a></span></div>
+<div class="wge">
+  <header class="wge-head" id="overview">
+    <h1>Where Eagles Go After FGCU</h1>
+    <p class="wge-lede"><span class="wge-if-all">Across all sports</span><span class="wge-if-one" hidden>In <span data-draw="scope-sport">—</span></span>, we know what <b data-draw="lede-known">—</b> former athletes do now. <span class="wge-top-one">The most common path is <b data-draw="top-names">—</b> (<b data-draw="top-pct">—</b>%).</span><span class="wge-top-many" hidden>The most common paths are <b data-draw="top-names">—</b> (<b data-draw="top-pct">—</b>% each).</span> <b data-draw="lede-fl">—</b>% live in Florida.</p>
+    <p class="wge-meta">FGCU Letterwinners demo · Built by Salvador Martinez · Generated {{GENERATED}}</p>
+  </header>
+
+  <div class="wge-controls" id="filters">
+    <label for="wge-sport">Show</label>
+    <select id="wge-sport" class="app-select" data-draw="sport-picker" aria-label="Sport" data-source="summary"></select>
+    <button type="button" class="wge-clear" hidden>Show all sports</button>
+  </div>
+
+  <section class="wge-tiles" id="headline">
+    <div class="wge-card" id="tile-known" data-embeddable>
+      <div class="wge-label">Career path known</div>
+      <div class="wge-big app-skeleton" data-draw="k-known">—</div>
+      <div class="wge-sub">of <span data-draw="k-athletes">—</span> athletes (<span data-draw="k-known-pct">—</span>%)</div>
+    </div>
+    <div class="wge-card" id="tile-sports" data-embeddable>
+      <div class="wge-label">Still in sports or fitness</div>
+      <div class="wge-big"><span class="app-skeleton" data-draw="k-sports-pct">—</span>%</div>
+      <div class="wge-sub"><span data-draw="k-sports">—</span> playing, coaching or working in sports</div>
+    </div>
+    <div class="wge-card" id="tile-florida" data-embeddable>
+      <div class="wge-label">Live in Florida</div>
+      <div class="wge-big"><span class="app-skeleton" data-draw="k-fl-pct">—</span>%</div>
+      <div class="wge-sub"><span data-draw="k-swfl-pct">—</span>% in Southwest Florida</div>
+    </div>
+  </section>
+
+  <section class="wge-card" id="careers" data-embeddable>
+    <h2>What they do now</h2>
+    <p class="wge-hint">Share of former athletes with a known job, by type of work. Showing <span class="wge-if-all">all sports</span><span class="wge-if-one" hidden><span data-draw="scope-sport">—</span></span>.</p>
+    <div class="wge-chart app-skeleton" data-draw="group-chart" data-source="groups group_share summary"></div>
+    <p class="wge-note">Based on <span data-draw="n-counted">—</span> people with a known job. Students aren’t counted.</p>
+  </section>
+
+  <section class="wge-card" id="by-sport" data-embeddable>
+    <h2>Top paths by sport</h2>
+    <p class="wge-hint">The two most common types of work for each sport. Click a sport to see its full picture.</p>
+    <div class="wge-table-wrap">
+      <table class="wge-table wge-paths" data-source="top_paths" data-row-key="sport">
+        <thead><tr><th data-field="sport">Sport</th><th data-field="first">Most common</th><th data-field="second">Second</th></tr></thead>
+        <tbody data-draw="paths-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="wge-grid2">
+    <section class="wge-card" id="where" data-embeddable>
+      <h2>Where they live now</h2>
+      <p class="wge-hint">Showing <span class="wge-if-all">all sports</span><span class="wge-if-one" hidden><span data-draw="scope-sport">—</span></span></p>
+      <div class="wge-regions app-skeleton" data-draw="region-chart" data-source="regions region_share"></div>
+      <p class="wge-note">Based on <span data-draw="n-located">—</span> people with a location listed.</p>
+    </section>
+
+    <section class="wge-card" id="places" data-embeddable>
+      <h2>Top states and countries</h2>
+      <p class="wge-hint">Outside Florida. Showing <span class="wge-if-all">all sports</span><span class="wge-if-one" hidden><span data-draw="scope-sport">—</span></span></p>
+      <div class="wge-lists">
+        <div>
+          <h3>Other U.S. states</h3>
+          <ul class="wge-rank" data-draw="states-list" data-source="places"></ul>
+        </div>
+        <div>
+          <h3>Outside the U.S.</h3>
+          <ul class="wge-rank" data-draw="countries-list" data-source="places"></ul>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="wge-card" id="employers" data-embeddable>
+    <h2>Where the most Eagles work</h2>
+    <p class="wge-hint">Companies that have hired the most former athletes, across all sports.</p>
+    <ul class="wge-chips" data-draw="employer-chips" data-source="employers"></ul>
+  </section>
+
+
+  <details class="wge-details" id="about">
+    <summary>How the jobs were sorted</summary>
+    <p>Each person counts once, in the group that best fits the first job on their profile. Two-sport athletes count in both of their sports, and once in All sports. In the real project, jobs and locations came from LinkedIn and other public profiles, so the numbers describe the people we found, not every letterwinner. This demo uses made-up people.</p>
+    <dl>
+      <dt>Sales</dt><dd>Account executives, sales reps, territory managers, business development and customer success, including medical device and drug sales.</dd>
+      <dt>Finance &amp; insurance</dt><dd>Financial advisors, wealth management, banking, accounting, tax, audit, insurance and mortgages.</dd>
+      <dt>Business &amp; operations</dt><dd>Managers and operations roles, consulting, project management, logistics and office administration, plus business owners whose field isn’t clear.</dd>
+      <dt>Healthcare &amp; science</dt><dd>Nurses, physical and occupational therapists, physician assistants, doctors, medical and lab techs, clinic staff and researchers.</dd>
+      <dt>Coaching &amp; fitness</dt><dd>Coaches at any level, strength and performance coaches, personal trainers, and golf, tennis or pickleball pros.</dd>
+      <dt>Playing pro sports</dt><dd>Playing professionally or on a national team.</dd>
+      <dt>Real estate &amp; construction</dt><dd>Agents, brokers, property managers, commercial real estate, builders and contractors.</dd>
+      <dt>Marketing &amp; media</dt><dd>Marketing, social media, content creation, communications, video, photography and design.</dd>
+      <dt>Hospitality &amp; retail</dt><dd>Hotels, restaurants, stores, events, travel and service businesses.</dd>
+      <dt>Education</dt><dd>Teachers, and school or college staff outside athletics.</dd>
+      <dt>Law &amp; government</dt><dd>Lawyers and paralegals, police, fire and EMS, the military, and government offices.</dd>
+      <dt>Sports business &amp; media</dt><dd>Jobs with teams, leagues, athletic departments and sports groups other than coaching, plus sports media and agents.</dd>
+      <dt>Engineering &amp; tech</dt><dd>Engineers, software, data and IT.</dd>
+      <dt>HR &amp; recruiting</dt><dd>Recruiters, talent acquisition and human resources.</dd>
+    </dl>
+    <p>Southwest Florida is the Fort Myers, Cape Coral, Naples, Estero, Bonita Springs and Punta Gorda area. When a profile lists two places, the first one counts.</p>
+  </details>
+  <p class="wge-src">Source: synthetic data from scripts/generate_all_sports_data.py. No real people.</p>
+</div>
+</main>
+<script type="application/json" id="app-data">{{DATA}}</script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script>
+window.app = (function () {
+  var sources = JSON.parse(document.getElementById('app-data').textContent);
+  var calcs = {}, draws = [], listeners = [], params = { sport: '' };
+  var api = {
+    colors: ['var(--series-1)', 'var(--series-2)', 'var(--series-3)'],
+    params: function () { return Object.assign({}, params); },
+    setParams: function (p) { Object.keys(p).forEach(function (k) { params[k] = p[k] === null ? '' : p[k]; }); render(); },
+    data: function (id) {
+      if (sources[id]) return { status: 'ok', data: sources[id] };
+      if (calcs[id]) {
+        var c = calcs[id];
+        if (!('value' in c)) c.value = c.fn.apply(null, c.inputs.map(function (i) { return api.data(i).data; }));
+        return { status: 'ok', data: c.value };
+      }
+      return { status: 'missing', data: [] };
+    },
+    calc: function (id, spec) { calcs[id] = spec; },
+    draw: function (name, fn) { draws.push([name, fn]); },
+    onData: function (fn) { listeners.push(fn); },
+    start: function () {
+      render();
+      var t;
+      window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(render, 120); });
+    }
+  };
+  function shown(el) { for (var e = el; e; e = e.parentElement) { if (e.hidden) return false; } return true; }
+  function render() {
+    listeners.forEach(function (fn) { fn(); });
+    draws.forEach(function (d) {
+      document.querySelectorAll('[data-draw="' + d[0] + '"]').forEach(function (el) { if (shown(el)) d[1](el); });
+    });
+  }
+  return api;
+})();
+</script>
+<script>
+const ALL = 'All sports';
+const fmt = d3.format(',');
+const enc = (v) => String(v).replace(/%/g, '%25').replace(/&/g, '%26').replace(/=/g, '%3D');
+const picked = () => app.params().sport || '';
+const scopeName = () => picked() || ALL;
+const lowerFirst = (s) => s.charAt(0).toLowerCase() + s.slice(1);
+
+app.calc('shares', {
+  inputs: ['summary'],
+  title: 'Percents for the headline numbers',
+  description: 'For each sport: share with a known job, share in sports or fitness, and share living in Florida and Southwest Florida',
+  fn: (summary) => summary.map((r) => ({
+    sport: r.sport,
+    pct_known: r.athletes ? Math.round(100 * r.counted / r.athletes) : null,
+    pct_sports: r.counted ? Math.round(100 * r.sports_or_fitness / r.counted) : null,
+    pct_florida: r.located ? Math.round(100 * r.in_florida / r.located) : null,
+    pct_swfl: r.located ? Math.round(100 * r.in_swfl / r.located) : null
+  }))
+});
+
+app.calc('group_share', {
+  inputs: ['groups', 'summary'],
+  title: 'Percent in each type of work',
+  description: 'People in each group as a whole percent of everyone with a known job in that sport',
+  fn: (groups, summary) => {
+    const counted = new Map(summary.map((r) => [r.sport, r.counted]));
+    return groups.map((g) => ({
+      sport: g.sport,
+      group: g.group,
+      pct: counted.get(g.sport) ? Math.round(100 * g.people / counted.get(g.sport)) : null
+    }));
+  }
+});
+
+app.calc('region_share', {
+  inputs: ['regions', 'summary'],
+  title: 'Percent living in each area',
+  description: 'People in each area as a whole percent of everyone with a location listed in that sport',
+  fn: (regions, summary) => {
+    const located = new Map(summary.map((r) => [r.sport, r.located]));
+    return regions.map((g) => ({
+      sport: g.sport,
+      region: g.region,
+      pct: located.get(g.sport) ? Math.round(100 * g.people / located.get(g.sport)) : null
+    }));
+  }
+});
+
+app.calc('top_paths', {
+  inputs: ['groups', 'summary'],
+  title: 'Top two types of work per sport',
+  description: 'For each sport, the two highest whole percents among groups with at least 2 people, groups with the same percent listed together',
+  fn: (groups, summary) => summary.map((s) => {
+    const mine = groups
+      .filter((g) => g.sport === s.sport && g.people >= 2)
+      .map((g) => ({ group: g.group, people: g.people, pct: Math.round(100 * g.people / s.counted) }))
+      .sort((a, b) => b.people - a.people);
+    const levels = [...new Set(mine.map((g) => g.pct))].sort((a, b) => b - a).slice(0, 2);
+    const namesAt = (p) => mine.filter((g) => g.pct === p).map((g) => g.group);
+    const joinAnd = (xs) => (xs.length < 2 ? xs.join('') : xs.slice(0, -1).join(', ') + ' and ' + xs[xs.length - 1]);
+    const cell = (p) => (p === undefined ? '—' : namesAt(p).join(', ') + ' · ' + p + '%' + (namesAt(p).length > 1 ? ' each' : ''));
+    return {
+      sport: s.sport,
+      first: cell(levels[0]),
+      second: cell(levels[1]),
+      first_names: levels.length ? joinAnd(namesAt(levels[0])) : null,
+      first_pct: levels.length ? levels[0] : null,
+      first_tied: levels.length ? namesAt(levels[0]).length : 0
+    };
+  })
+});
+
+function stateOf(...sources) {
+  const s = sources.map((id) => app.data(id).status);
+  if (s.every((x) => x === 'ok')) return 'ok';
+  if (s.includes('error') || s.includes('missing')) return 'fail';
+  if (s.includes('loading')) return 'loading';
+  return 'wait';
+}
+
+function settle(el, state) {
+  if (state !== 'loading') el.classList.remove('app-skeleton');
+}
+
+function failNote(text) {
+  const f = document.createElement('span');
+  f.className = 'wge-fail';
+  f.textContent = text;
+  return f;
+}
+
+function chartReady(el, ...sources) {
+  const st = stateOf(...sources);
+  settle(el, st);
+  if (st === 'ok') return true;
+  if (st === 'fail') el.replaceChildren(failNote('This part couldn’t load.'));
+  else if (st === 'loading') el.replaceChildren();
+  else el.replaceChildren('—');
+  return false;
+}
+
+function listReady(ul, ...sources) {
+  const st = stateOf(...sources);
+  if (st === 'ok') return true;
+  if (st === 'loading') { ul.replaceChildren(); return false; }
+  const li = document.createElement('li');
+  li.append(st === 'fail' ? failNote('This list couldn’t load.') : '—');
+  ul.replaceChildren(li);
+  return false;
+}
+
+function markEl(source, field, where, text) {
+  const e = document.createElement('span');
+  e.dataset.source = source;
+  e.dataset.field = field;
+  e.dataset.where = where;
+  e.textContent = text;
+  return e;
+}
+
+function tipIn(el) {
+  const tip = document.createElement('div');
+  tip.className = 'wge-tip';
+  tip.hidden = true;
+  el.appendChild(tip);
+  return {
+    show(clientX, clientY, title, line, note) {
+      const head = document.createElement('b');
+      head.textContent = title;
+      const l1 = document.createElement('div');
+      l1.textContent = line;
+      const parts = [head, l1];
+      if (note) {
+        const n = document.createElement('span');
+        n.textContent = note;
+        parts.push(n);
+      }
+      tip.replaceChildren(...parts);
+      tip.hidden = false;
+      const box = el.getBoundingClientRect();
+      const px = clientX - box.left, py = clientY - box.top;
+      tip.style.left = Math.min(Math.max(0, px + 12), Math.max(0, el.clientWidth - tip.offsetWidth)) + 'px';
+      let top = py + 16;
+      if (top + tip.offsetHeight > el.clientHeight) top = Math.max(0, py - tip.offsetHeight - 10);
+      tip.style.top = top + 'px';
+    },
+    hide() { tip.hidden = true; }
+  };
+}
+
+function numberDraw(name, source, field) {
+  app.draw(name, (el) => {
+    const st = stateOf(source);
+    settle(el, st);
+    const sport = scopeName();
+    const r = st === 'ok' ? app.data(source).data.find((x) => x.sport === sport) : null;
+    if (!r || r[field] === null || r[field] === undefined) { el.replaceChildren('—'); return; }
+    const text = source === 'summary' ? fmt(r[field]) : String(r[field]);
+    el.replaceChildren(markEl(source, field, 'sport=' + enc(sport), text));
+  });
+}
+
+numberDraw('lede-known', 'summary', 'counted');
+numberDraw('lede-fl', 'shares', 'pct_florida');
+numberDraw('k-known', 'summary', 'counted');
+numberDraw('k-athletes', 'summary', 'athletes');
+numberDraw('k-known-pct', 'shares', 'pct_known');
+numberDraw('k-sports-pct', 'shares', 'pct_sports');
+numberDraw('k-sports', 'summary', 'sports_or_fitness');
+numberDraw('k-fl-pct', 'shares', 'pct_florida');
+numberDraw('k-swfl-pct', 'shares', 'pct_swfl');
+numberDraw('n-counted', 'summary', 'counted');
+numberDraw('n-located', 'summary', 'located');
+
+app.draw('scope-sport', (el) => {
+  const sport = picked();
+  el.textContent = sport ? lowerFirst(sport) : '—';
+});
+
+app.draw('top-names', (el) => {
+  const st = stateOf('top_paths');
+  const r = st === 'ok' ? app.data('top_paths').data.find((x) => x.sport === scopeName()) : null;
+  el.textContent = r && r.first_names ? r.first_names : '—';
+});
+numberDraw('top-pct', 'top_paths', 'first_pct');
+
+app.draw('sport-picker', (sel) => {
+  const d = app.data('summary');
+  const names = d.status === 'ok'
+    ? d.data.map((r) => r.sport).filter((s) => s !== ALL).sort((a, b) => a.localeCompare(b))
+    : [];
+  sel.replaceChildren(new Option('All sports', ''), ...names.map((n) => new Option(n, n)));
+  sel.value = picked();
+  sel.onchange = () => app.setParams({ sport: sel.value || null });
+});
+
+function hbars(el, rows, opts) {
+  const W = Math.max(260, el.clientWidth);
+  const wide = W >= 520;
+  const rowH = 26, y0 = 4;
+  const H = y0 + rows.length * rowH + 4;
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg')
+    .attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+    .attr('role', 'img').attr('aria-label', opts.label);
+  const probe = svg.append('text').attr('font-size', 13);
+  let labelW = 0;
+  rows.forEach((r) => { probe.text(r.name); labelW = Math.max(labelW, probe.node().getComputedTextLength()); });
+  probe.text(wide ? '100% · 999' : '100%');
+  const valW = probe.node().getComputedTextLength();
+  probe.remove();
+  const x0 = Math.ceil(labelW) + 12;
+  const bw = Math.max(40, W - x0 - Math.ceil(valW) - 22);
+  const max = d3.max(rows, (r) => r.people) || 1;
+  const g = svg.selectAll('g.wge-row').data(rows).join('g')
+    .attr('class', 'wge-row')
+    .attr('transform', (d, i) => `translate(0,${y0 + i * rowH})`);
+  g.append('rect').attr('x', 0).attr('y', 0).attr('width', W).attr('height', rowH).style('fill', 'transparent');
+  g.append('text').attr('x', x0 - 10).attr('y', 17).attr('text-anchor', 'end').attr('font-size', 13)
+    .style('fill', 'var(--color-fg)').text((d) => d.name);
+  g.append('rect').attr('x', x0).attr('y', 6).attr('height', 15).attr('rx', 2)
+    .attr('width', (d) => Math.max(d.people > 0 ? 2 : 0, (d.people / max) * bw))
+    .style('fill', (d) => d.color);
+  const val = g.append('text').attr('x', (d) => x0 + Math.max(d.people > 0 ? 2 : 0, (d.people / max) * bw) + 8).attr('y', 17)
+    .attr('font-size', 13).style('fill', 'var(--color-fg)');
+  val.append('tspan').attr('font-weight', 600).text((d) => (d.pct === null || d.pct === undefined ? '—' : `${d.pct}%`));
+  if (wide) val.append('tspan').style('fill', 'var(--color-fg-muted)').text((d) => ` · ${fmt(d.people)}`);
+  const tip = tipIn(el);
+  g.on('mousemove', (event, d) => tip.show(event.clientX, event.clientY, d.name, opts.line(d), opts.note ? opts.note(d) : null))
+    .on('mouseleave', () => tip.hide());
+}
+
+app.draw('group-chart', (el) => {
+  if (!chartReady(el, 'groups', 'group_share', 'summary')) return;
+  const sport = scopeName();
+  const total = (app.data('summary').data.find((r) => r.sport === sport) || {}).counted || 0;
+  const pctOf = new Map(app.data('group_share').data.filter((r) => r.sport === sport).map((r) => [r.group, r.pct]));
+  const rows = app.data('groups').data
+    .filter((r) => r.sport === sport && r.people > 0)
+    .map((r, i) => ({ name: r.group, people: r.people, pct: pctOf.get(r.group), order: i, color: app.colors[0] }))
+    .sort((a, b) => b.people - a.people || a.order - b.order);
+  if (!rows.length) { el.replaceChildren('—'); return; }
+  hbars(el, rows, {
+    label: `Types of work for former athletes in ${lowerFirst(sport)}, most common first`,
+    line: (d) => `${fmt(d.people)} of ${fmt(total)} people with a known job (${d.pct}%)`
+  });
+});
+
+app.draw('region-chart', (el) => {
+  if (!chartReady(el, 'regions', 'region_share')) return;
+  const sport = scopeName();
+  const pctOf = new Map(app.data('region_share').data.filter((r) => r.sport === sport).map((r) => [r.region, r.pct]));
+  const rows = app.data('regions').data.filter((r) => r.sport === sport)
+    .map((r) => ({ name: r.region, people: r.people, pct: pctOf.get(r.region), color: app.colors[0] }));
+  if (!rows.length) { el.replaceChildren('—'); return; }
+  const located = d3.sum(rows, (r) => r.people);
+  hbars(el, rows, {
+    label: `Where former athletes in ${lowerFirst(sport)} live now`,
+    line: (d) => `${fmt(d.people)} of ${fmt(located)} people with a location (${d.pct}%)`
+  });
+});
+
+function placeList(kind) {
+  return (ul) => {
+    if (!listReady(ul, 'places')) return;
+    const sport = scopeName();
+    const rows = app.data('places').data.filter((r) => r.sport === sport && r.kind === kind).slice(0, 5);
+    if (!rows.length) {
+      const li = document.createElement('li');
+      li.textContent = 'None listed';
+      ul.replaceChildren(li);
+      return;
+    }
+    ul.replaceChildren(...rows.map((r) => {
+      const li = document.createElement('li');
+      const name = document.createElement('span');
+      name.textContent = r.place;
+      const n = markEl('places', 'people', `sport=${enc(sport)}&kind=${enc(kind)}&place=${enc(r.place)}`, fmt(r.people));
+      li.append(name, n);
+      return li;
+    }));
+  };
+}
+app.draw('states-list', placeList('U.S. state'));
+app.draw('countries-list', placeList('Country'));
+
+app.draw('employer-chips', (ul) => {
+  if (!listReady(ul, 'employers')) return;
+  ul.replaceChildren(...app.data('employers').data.map((r) => {
+    const li = document.createElement('li');
+    li.textContent = r.employer;
+    return li;
+  }));
+});
+
+app.draw('paths-rows', (tb) => {
+  const st = stateOf('top_paths');
+  if (st !== 'ok') {
+    if (st === 'fail') {
+      const tr = document.createElement('tr');
+      const td = document.createElement('td');
+      td.colSpan = 3;
+      td.append(failNote('This table couldn’t load.'));
+      tr.appendChild(td);
+      tb.replaceChildren(tr);
+    } else {
+      tb.replaceChildren();
+    }
+    return;
+  }
+  const sel = scopeName();
+  tb.replaceChildren(...app.data('top_paths').data.map((r) => {
+    const tr = document.createElement('tr');
+    if (r.sport === sel) tr.className = 'wge-on';
+    tr.tabIndex = 0;
+    ['sport', 'first', 'second'].forEach((k) => {
+      const td = document.createElement('td');
+      td.textContent = r[k];
+      tr.appendChild(td);
+    });
+    const go = () => app.setParams({ sport: r.sport === ALL || r.sport === picked() ? null : r.sport });
+    tr.addEventListener('click', go);
+    tr.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+    return tr;
+  }));
+});
+
+document.querySelectorAll('.wge-clear').forEach((b) => b.addEventListener('click', () => app.setParams({ sport: null })));
+app.onData(() => {
+  const one = !!picked();
+  const tp = app.data('top_paths');
+  const top = tp.status === 'ok' ? tp.data.find((x) => x.sport === scopeName()) : null;
+  const many = !!top && top.first_tied > 1;
+  document.querySelectorAll('.wge-top-one').forEach((e) => { e.hidden = many; });
+  document.querySelectorAll('.wge-top-many').forEach((e) => { e.hidden = !many; });
+  document.querySelectorAll('.wge-if-all').forEach((e) => { e.hidden = one; });
+  document.querySelectorAll('.wge-if-one').forEach((e) => { e.hidden = !one; });
+  document.querySelectorAll('.wge-clear').forEach((b) => { b.hidden = !one; });
+});
+</script>
+<script>app.start();</script>
+</body>
+</html>

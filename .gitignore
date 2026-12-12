@@ -7,3 +7,4 @@ data/category_lookup.csv
 *.db
 .DS_Store
 __pycache__/
+.pytest_cache/
