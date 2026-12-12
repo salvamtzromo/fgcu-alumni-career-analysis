@@ -1,5 +1,7 @@
 # FGCU Letterwinners: Where Former Athletes Go
 
+[![tests](https://github.com/salvamtzromo/fgcu-alumni-career-analysis/actions/workflows/tests.yml/badge.svg)](https://github.com/salvamtzromo/fgcu-alumni-career-analysis/actions/workflows/tests.yml)
+
 FGCU Athletics kept its former student-athletes in 15 spreadsheets, one per sport, each set up a little differently. The department wanted to answer two questions: **how many of them can we still reach, and what do they do after FGCU?**
 
 I combined the 15 sheets into one clean database of 1,867 people, filled in contact and career information, and built two dashboards for the staff. This repo turns that work into a repeatable Python pipeline. It runs on synthetic data, so no real student information is public.
@@ -136,6 +138,8 @@ psql -d fgcu_letterwinners -f sql/all_sports/11_load.sql
 psql -d fgcu_letterwinners -f sql/all_sports/12_analysis.sql
 PSQL_ARGS="-d fgcu_letterwinners" pytest tests/test_sql.py
 ```
+
+GitHub Actions runs the pipeline and every test, including the SQL checks on PostgreSQL 16, on each push. It also fails if the saved files in `outputs/` don't match what the pipeline produces.
 
 ## About the data in this repo
 
