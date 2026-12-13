@@ -2,9 +2,9 @@
 
 [![tests](https://github.com/salvamtzromo/fgcu-alumni-career-analysis/actions/workflows/tests.yml/badge.svg)](https://github.com/salvamtzromo/fgcu-alumni-career-analysis/actions/workflows/tests.yml)
 
-FGCU Athletics kept its former student-athletes in 15 spreadsheets, one per sport, each set up a little differently. The department wanted to answer two questions: **how many of them can we still reach, and what do they do after FGCU?**
+Information about FGCU's former student-athletes was spread across different spreadsheets and platforms, with no single database. That made two simple questions hard to answer: **how many of them can we still reach, and what do they do after FGCU?**
 
-I combined the 15 sheets into one clean database of 1,867 people, filled in contact and career information, and built two dashboards for the staff. This repo turns that work into a repeatable Python pipeline. It runs on synthetic data, so no real student information is public.
+I pulled the records together into one master workbook with a tab for each of the 15 sports, researched each person's job, location, LinkedIn and contact details by hand, and built two dashboards for the athletics staff. This repo turns the cleanup and analysis into a repeatable Python pipeline. It runs on synthetic data, so no real student information is public.
 
 **Live dashboards (demo data):** [Where Eagles Go](https://salvamtzromo.github.io/fgcu-alumni-career-analysis/careers.html) · [Alumni Reach](https://salvamtzromo.github.io/fgcu-alumni-career-analysis/reach.html)
 
@@ -14,7 +14,7 @@ I combined the 15 sheets into one clean database of 1,867 people, filled in cont
 
 ## What I found (real data)
 
-These are the real totals from the department's file. Counts only, no names.
+These are the real totals from the master workbook. Counts only, no names.
 
 | | |
 |---|---|
@@ -34,7 +34,8 @@ These are the real totals from the department's file. Counts only, no names.
 
 ```mermaid
 flowchart LR
-    A[15 sport sheets<br/>different headers] --> B[One master table<br/>1,914 rows]
+    S[Records spread across<br/>spreadsheets and platforms] -->|gathered by hand| A[Master workbook<br/>one tab per sport]
+    A --> B[One master table<br/>1,914 rows]
     B --> C[Match people<br/>across sports]
     C --> D[13 data quality<br/>checks]
     D --> E[Contact, career and<br/>location per person]
@@ -43,10 +44,10 @@ flowchart LR
     F --> H[(PostgreSQL)]
 ```
 
-`python -m pipeline.run` does every step:
+The first step was done by hand: I gathered the records from the different sources into the workbook and researched each person. Everything after that is code, and `python -m pipeline.run` does every step:
 
-1. **Load** (`pipeline/load.py`). Reads the 15 sheets, maps their different headers (`Grad Year` or `Grad Yr`, `Phone #` or `Phone`) to one set of names, and stacks them into one table with a sport column. A header it doesn't know stops the run instead of being skipped.
-2. **Match people** (`pipeline/people.py`). Two-sport athletes show up on two sheets. Rows are matched by name, and two cases are flagged for a person to decide: the same athlete spelled two ways, and two different people with the same name. The decisions are saved in `data/all_sports/person_overrides.csv`, so they don't get lost the next time the data is updated.
+1. **Load** (`pipeline/load.py`). Reads the workbook's 15 sport tabs, maps their different headers (`Grad Year` or `Grad Yr`, `Phone #` or `Phone`) to one set of names, and stacks them into one table with a sport column. A header it doesn't know stops the run instead of being skipped.
+2. **Match people** (`pipeline/people.py`). Two-sport athletes show up on two tabs. Rows are matched by name, and two cases are flagged for a person to decide: the same athlete spelled two ways, and two different people with the same name. The decisions are saved in `data/all_sports/person_overrides.csv`, so they don't get lost the next time the data is updated.
 3. **Check data quality** (`pipeline/quality.py`). 13 checks, listed below. Nothing is fixed automatically. Every flagged row goes into [a report](outputs/data_quality_report.md) for a person to look at.
 4. **Contact** (`pipeline/contact.py`). Finds the best way to reach each person. A school email doesn't count, and an email counts as personal by its domain, whichever column it was typed in.
 5. **Careers** (`pipeline/careers.py`). Sorts each job title into one of 14 career fields. Clear titles are sorted by rules. Unclear ones like "Analyst" or "Open to new opportunities" go to a review queue instead of being guessed.
@@ -143,7 +144,7 @@ GitHub Actions runs the pipeline and every test, including the SQL checks on Pos
 
 ## About the data in this repo
 
-**Everything in `data/` is synthetic.** The real records include personal phone numbers and emails of former students, so they stay private. `scripts/generate_all_sports_data.py` creates 1,867 made-up people across the same 15 sports, with the same kinds of problems as the real file: different headers on each sheet, two-sport athletes, a name spelled two ways, emails in the wrong column, shared phone numbers, placeholders and a pasted job. Emails use `example.com`, phone numbers use the 555-01xx range set aside for fiction, and a test checks that no real-looking contact info gets in.
+**Everything in `data/` is synthetic.** The real records include personal phone numbers and emails of former students, so they stay private. `scripts/generate_all_sports_data.py` creates 1,867 made-up people across the same 15 sports, with the same kinds of problems as the real file: different headers on each tab, two-sport athletes, a name spelled two ways, emails in the wrong column, shared phone numbers, placeholders and a pasted job. Emails use `example.com`, phone numbers use the 555-01xx range set aside for fiction, and a test checks that no real-looking contact info gets in.
 
 ## Limitations
 

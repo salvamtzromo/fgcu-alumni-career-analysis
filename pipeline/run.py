@@ -95,7 +95,7 @@ def main(argv=None):
     args = ap.parse_args(argv)
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-    # 1. one master table from 15 sheets
+    # 1. one master table from the 15 sport tabs
     spots = load_sheets(RAW_DIR)
     # 2. who is who
     overrides = read_overrides(os.path.join(DATA_DIR, "person_overrides.csv"))

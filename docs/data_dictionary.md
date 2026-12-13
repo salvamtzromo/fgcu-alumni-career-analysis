@@ -3,7 +3,7 @@
 ## Full project: all 15 sports
 
 ### Raw sheets (`data/all_sports/raw/<SPORT>.csv`)
-One file per sport tab, the way the department kept them. The headers are not the same on every sheet
+One file per sport tab of the master workbook. The headers are not the same on every tab
 (`Grad Year` or `Grad Yr`, `Phone #` or `Phone`, `Email` or `Personal Email`) and the contact columns are in a
 different order. `pipeline/load.py` maps every header to one standard name and stops with an error if it
 sees a header it doesn't know.
@@ -33,7 +33,7 @@ Codes: MSOC, WSOC, MXC, WXC, VB, MBB, WBB, SWIM, BASE, SOFT, BVB, MGOLF, WGOLF, 
 | `answer_key_careers.csv` | The reviewer's career group for every job title. Used for titles the rules send to review, and to measure how often the rules agree with the reviewer. |
 
 ### roster_spots (`outputs/roster_spots.csv`)
-The master table: one row per athlete per sport, all 15 sheets stacked.
+The master table: one row per athlete per sport, all 15 sport tabs stacked.
 
 | Column | Meaning |
 |---|---|
